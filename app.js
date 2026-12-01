@@ -53,7 +53,7 @@ async function navigate(event) {
   const route = location.hash;
   const study = publishedStudies.find(target => target.route === route);
   const page = ['#annual', '#topics', '#domains'].includes(route) ? 'annual'
-    : route === '#outlook' ? 'outlook' : 'home';
+    : route === '#outlook' ? 'outlook' : route === '#monthly-tax' ? 'monthly-tax' : 'home';
   document.querySelector('body > header').hidden = !study && page === 'home';
   document.body.dataset.view = study ? 'study' : page;
   if (study) {
@@ -62,6 +62,8 @@ async function navigate(event) {
     addStudyNavigation();
   } else if (page === 'annual') {
     showAnnual();
+  } else if (page === 'monthly-tax') {
+    showMonthlyTax();
   } else if (page === 'outlook') {
     showOutlook();
   } else {

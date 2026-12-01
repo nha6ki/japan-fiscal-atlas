@@ -109,6 +109,8 @@ function showHome() {
     <nav class="atlas-entry-grid" aria-label="分析を選ぶ">
       <a href="#domains"><strong>分野別の年度予測</strong>
         <span>当初予算・計画を補正すると誤差が縮まるか、8分野の検証結果を比較します。</span></a>
+      <a href="#monthly-tax"><strong>月次税収と年度の着地</strong>
+        <span>毎月の税収から年度の着地と当初予算との差を試算し、過去の決算で精度を確かめます。</span></a>
       <a href="#outlook"><strong>財政の中期見通し</strong>
         <span>税収と利払費の2027〜2029年度の試算と、1〜3年度先の予測誤差を確認します。</span></a>
     </nav>

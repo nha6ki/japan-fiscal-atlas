@@ -462,3 +462,55 @@ body[data-view="monthly-tax"] main {max-width:1080px}
   .tax-section details {padding:.65rem}
 }
 @media(max-width:640px) {.tax-chart canvas {height:192px}}
+.atlas-language {font-size:.95rem;font-weight:650;text-decoration:underline;text-underline-offset:.25em;padding:.4rem .2rem}
+body[data-view="home"] .masthead {justify-content:flex-end;min-height:42px}
+body[data-view="home"] .brand {display:none}
+.atlas-entry-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+html[lang="en"] .tax-breakdown li {grid-template-columns:minmax(6.1rem,8rem) minmax(2rem,1fr) 3.75em}
+html[lang="en"] .tax-hero-stats dd,html[lang="en"] .tax-measures b {white-space:normal}
+html[lang="en"] .fiscal-scroll,html[lang="en"] .jra-scroll {max-width:100%}
+html[lang="en"] .fiscal-table caption {text-align:left;white-space:normal}
+html[lang="en"] .comparison th,html[lang="en"] .comparison td {overflow-wrap:anywhere}
+html[lang="en"] .plan-content {grid-template-columns:minmax(0,8rem) minmax(0,1fr)}
+@media(max-width:720px) {
+  .atlas-entry-grid {grid-template-columns:1fr}
+  html[lang="en"] .plan-content {grid-template-columns:1fr}
+}
+
+body[data-view="tax-decisions"] main {max-width:1080px}
+.risk-dates {font-size:.91rem;color:var(--muted);margin:.75rem 0}
+.risk-current {display:grid;grid-template-columns:.95fr 1.05fr;gap:1.8rem;margin:1.2rem 0 2rem}
+.risk-current>div {min-width:0;border:1px solid var(--rule);border-top:3px solid #357063;padding:clamp(1rem,2.4vw,1.7rem)}
+.risk-range {background:#edf4f0}
+.risk-current h2 {font-size:clamp(1.21rem,2vw,1.6rem);margin-bottom:.55rem}
+.risk-current p {margin:.55rem 0}
+.risk-range .risk-range-value {font:600 clamp(1.9rem,3.65vw,3rem)/1.25 Georgia,serif;color:#184738;margin:.7rem 0 .9rem;font-variant-numeric:tabular-nums}
+.risk-range-value small {font:650 .9rem system-ui,sans-serif;display:inline-block;margin-left:.36rem;color:var(--ink)}
+.risk-ruler {position:relative;height:1.25rem;margin:.4rem .2rem}
+.risk-ruler i, .risk-ruler b,.risk-ruler em {position:absolute}
+.risk-ruler i {top:.45rem;height:.4rem;background:#a2bbad}
+.risk-ruler b {width:2px;height:1.25rem;background:#7c4419}
+.risk-ruler em {top:.22rem;width:.85rem;height:.85rem;border-radius:100%;background:#1d5d55;transform:translateX(-50%)}
+.risk-range-key {display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;font-size:.86rem;font-weight:600}
+.risk-range-key span::before {content:"";display:inline-block;margin-right:.35rem;width:2px;height:.85rem;background:#7c4419;vertical-align:middle}
+.risk-range-key span+span::before {width:.6rem;height:.6rem;border-radius:100%;background:#1d5d55}
+.risk-slider {display:flex;align-items:center;gap:.8rem}
+.risk-slider input {min-width:2rem;flex:1;accent-color:#176256}
+.risk-slider output {width:4.3rem;text-align:right;font-weight:650;font-variant-numeric:tabular-nums}
+.risk-scenario label,.risk-controls label {font-size:.94rem;font-weight:650}
+.risk-current .risk-scenario-result {font-weight:650;border-left:3px solid #51776a;padding:.35rem .65rem;background:#f0f4f0}
+.risk-controls {display:flex;gap:1rem 1.8rem;flex-wrap:wrap;background:#edf3ef;padding:.8rem 1rem}
+.risk-controls label {display:grid;grid-template-columns:minmax(0,1fr);min-width:0;gap:.22rem}
+.risk-controls select {min-width:0;max-width:100%;width:100%}
+.risk-subhead {font:700 clamp(1.22rem,2vw,1.5rem)/1.5 var(--display)}
+.risk-history h4 {margin:1.9rem 0 .45rem;padding-top:1.1rem;border-top:1px solid #c5d4cc;font-size:1.08rem}
+.risk-history h3+h4 {margin-top:.2rem}
+.risk-history p {max-width:59rem}
+.risk-history .tax-table {max-width:57rem}
+.risk-history .tax-table th {white-space:normal}
+.risk-history .tax-table thead th {vertical-align:bottom}
+.risk-history .tax-table td {white-space:normal}
+.risk-related {margin:.75rem 0 2rem}
+html[lang="en"] .risk-history .tax-table-wrap {overflow-wrap:normal}
+@media(max-width:760px) {.risk-current {grid-template-columns:1fr;gap:1rem}}
+@media(max-width:420px) {.risk-controls {display:grid;grid-template-columns:minmax(0,1fr);gap:.45rem}}

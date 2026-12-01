@@ -1,11 +1,22 @@
 # Japan Fiscal Atlas | 日本財政アトラス
 
-[Explore the forecasts](https://nha6ki.github.io/japan-fiscal-atlas/) · [Portfolio project](https://nha6ki.github.io/projects/japan-fiscal-atlas/)
+[English edition](https://nha6ki.github.io/japan-fiscal-atlas/en/) · [日本語版](https://nha6ki.github.io/japan-fiscal-atlas/) · [Portfolio project](https://nha6ki.github.io/projects/japan-fiscal-atlas/)
 
-This Japanese-language static site compares the initial budget or plan with statistical adjustments for eight annual fiscal indicators. Each study uses the budget enactment date as its information cutoff. The year-by-year comparisons are historical reconstructions.
+This static site covers monthly general-account tax receipts, the risk of a miss against the initial tax budget, eight annual forecast studies and the medium-term fiscal outlook for revenue and interest. Both editions read the same analytical data. Sources and downloadable figures are linked from the individual studies.
 
-Run `python3 -m http.server 8000` in this directory and open http://localhost:8000/. Pages are selected by URL fragments. Data files, source notes and annual error charts accompany the individual studies. The JRA study includes a Python reproduction script in `jra-data/`.
+Run `python3 -m http.server 8000` here. Open `http://localhost:8000/` for Japanese or `http://localhost:8000/en/` for English. The language link preserves the selected section or study. GitHub Pages serves the root of the main branch without a build step.
 
-The monthly tax nowcast at `#monthly-tax` uses each release’s year-to-date receipts and the prior-year remainder. Its source-linked observations are in `monthly-tax/observations.csv`. Run `python3 monthly-tax/analyze.py` to regenerate the displayed data and the rolling evaluation. Amounts in both files are in millions of yen.
+## Monthly tax analysis
 
-GitHub Pages serves the root of the main branch. No build or external JavaScript dependencies are required. Consult the source and attribution notes in each study before reusing its data.
+The source-linked input is `monthly-tax/observations.csv`. Each row records a fiscal year, report month and tax group. Amounts are in millions of yen. Outturns and realised errors are used for scoring. Fiscal April and the following April settlement period are distinct. The English CSV preserves the amounts and sources and translates the column names and categories.
+
+From the repository root, run:
+
+```sh
+python3 monthly-tax/analyze.py
+python3 monthly-tax/decision_analysis.py
+python3 monthly-tax/model_analysis.py
+python3 monthly-tax/export_english.py
+```
+
+These scripts regenerate the monthly estimates, budget alerts, empirical ranges, tax-specific model comparisons, release-by-release scores and English observations. The site documents the tested periods, data cutoffs and small-sample limits for each analysis. The JRA study includes its own reproduction script in `jra-data/`.

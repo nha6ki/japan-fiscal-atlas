@@ -1,3 +1,6 @@
+const outlookPilotAll = [[2.23, 8.92, 5.27], [2.15, 6.97, 4.34], [2.93, 6.98, 4.77], [4.66, 7.22, 5.82]];
+const outlookPilotCommon = [6.27, 4.98, 4.9, 5.32, 5.19, 5.73];
+const outlookPilotNames = ["政府案を据え置き","GDP連動","GDP連動＋平均ずれ補正","GDP連動＋リッジ回帰","財務省の試算1","財務省の試算2"];
 const outlookMetrics = [
   {
     name: "税収",
@@ -45,17 +48,9 @@ function showOutlook() {
     <section class="panel">
       <h2>税収の1年度先予測に機械学習は役立ったか</h2>
       <p>2014〜2024年度の各政府案を起点に、翌年度の税収を予測し、2015〜2025年度の決算と照合しました。11回全体で決算に最も近かったのは、政府案の税収を名目成長率の仮定（年3％）だけ増やすGDP連動方式でした。</p>
-      <table class="outlook-table"><caption>期間別の平均絶対誤差（兆円）</caption><thead><tr><th scope="col">方式</th><th scope="col">2014〜19年度起点</th><th scope="col">2020〜24年度起点</th><th scope="col">全11回</th></tr></thead><tbody><tr><th scope="row">政府案を据え置き</th><td>2.23</td><td>8.92</td><td>5.27</td></tr>
-<tr><th scope="row">GDP連動</th><td>2.15</td><td>6.97</td><td>4.34</td></tr>
-<tr><th scope="row">GDP連動＋平均ずれ補正</th><td>2.93</td><td>6.98</td><td>4.77</td></tr>
-<tr><th scope="row">GDP連動＋リッジ回帰</th><td>4.66</td><td>7.22</td><td>5.82</td></tr></tbody></table>
+      <table class="outlook-table"><caption>期間別の平均絶対誤差（兆円）</caption><thead><tr><th scope="col">方式</th><th scope="col">2014〜19年度起点</th><th scope="col">2020〜24年度起点</th><th scope="col">全11回</th></tr></thead><tbody>${outlookPilotAll.map((row,i) => `<tr><th scope="row">${outlookPilotNames[i]}</th>${row.map(v=>`<td>${v.toFixed(2)}</td>`).join("")}</tr>`).join("")}</tbody></table>
       <p>平均ずれ補正は、過去の「決算額からGDP連動予測を引いた差」の平均を予測に足します。リッジ回帰は、予測時点で決算が判明していた直近年度の税収の伸び率から補正額を推定します。平均ずれ補正より決算に近づいたのは11回中2回で、今回のリッジ回帰の採用は見送りました。</p>
-      <table class="outlook-table"><caption>財務省の試算もそろう起点での平均絶対誤差（兆円）</caption><thead><tr><th scope="col">方式</th><th scope="col">共通8回</th></tr></thead><tbody><tr><th scope="row">政府案を据え置き</th><td>6.27</td></tr>
-<tr><th scope="row">GDP連動</th><td>4.98</td></tr>
-<tr><th scope="row">GDP連動＋平均ずれ補正</th><td>4.90</td></tr>
-<tr><th scope="row">GDP連動＋リッジ回帰</th><td>5.32</td></tr>
-<tr><th scope="row">財務省の試算1</th><td>5.19</td></tr>
-<tr><th scope="row">財務省の試算2</th><td>5.73</td></tr></tbody></table>
+      <table class="outlook-table"><caption>財務省の試算もそろう起点での平均絶対誤差（兆円）</caption><thead><tr><th scope="col">方式</th><th scope="col">共通8回</th></tr></thead><tbody>${outlookPilotCommon.map((v,i) => `<tr><th scope="row">${outlookPilotNames[i]}</th><td>${v.toFixed(2)}</td></tr>`).join("")}</tbody></table>
       <p>財務省の両試算もそろうのは2016・2017・2019〜2024年度起点の8回です。この期間では平均ずれ補正とGDP連動の誤差の差は約0.08兆円でした。</p>
       <p>学習用の政府案は2008年度から収録し、各起点の2年度前までに終了した年度の決算を使用しました。決算額は後年の集計表などから再構成しており、各年の公表当時の版との照合が残っています。税制改正の増減収見込額は今回のモデルに含めていません。</p>
       <p><a href="tax-ridge-pilot.csv" download>年度別の予測・決算・政府案の出典（CSV）</a></p>

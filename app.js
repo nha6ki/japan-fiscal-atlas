@@ -1,3 +1,19 @@
+const atlasEnglish = document.documentElement.lang === "en";
+const atlasTitle = atlasEnglish ? "Japan Fiscal Atlas" : "日本財政アトラス";
+const atlasStudies = atlasEnglish ? {
+  "#corporate": showCorporateEN, "#jra": showJraEN, "#pension": showPensionEN, "#allocation": showAllocationEN,
+  "#filp": showFilpEN, "#debt": showDebtEN, "#fx": showFxEN, "#patent": showPatentEN
+} : {
+  "#corporate": showCorporate, "#jra": showJra, "#pension": showPension, "#allocation": showAllocation,
+  "#filp": showFilp, "#debt": showDebt, "#fx": showFx, "#patent": showPatent
+};
+const atlasPages = {
+  home: atlasEnglish ? showHomeEN : showHome,
+  annual: atlasEnglish ? showAnnualEN : showAnnual,
+  outlook: atlasEnglish ? showOutlookEN : showOutlook,
+  "monthly-tax": atlasEnglish ? showMonthlyTaxEN : showMonthlyTax,
+  "tax-decisions": showTaxDecisions
+};
 const overflowObserver = new ResizeObserver(entries => {
   for (const {target} of entries) {
     const overflow = target.scrollWidth > target.clientWidth + 1 && target.clientWidth > 0;
@@ -11,11 +27,11 @@ function addStudyNavigation() {
   if (!panels.length) return;
   const nav = document.createElement('nav');
   nav.className = 'section-nav';
-  nav.setAttribute('aria-label', 'ページ内目次');
+  nav.setAttribute('aria-label', (atlasEnglish ? 'On this page' : 'ページ内目次'));
   const label = document.createElement('label');
-  label.textContent = 'ページ内目次';
+  label.textContent = (atlasEnglish ? 'On this page' : 'ページ内目次');
   const select = document.createElement('select');
-  select.add(new Option('セクションを選ぶ', ''));
+  select.add(new Option((atlasEnglish ? 'Select a section' : 'セクションを選ぶ'), ''));
   panels.forEach((panel, index) => {
     const heading = panel.querySelector('h2');
     if (heading) select.add(new Option(heading.textContent, String(index)));
@@ -34,49 +50,44 @@ function addStudyNavigation() {
   app.querySelectorAll('.fiscal-scroll, .jra-scroll').forEach(region => {
     const hint = document.createElement('p');
     hint.className = 'scroll-hint';
-    hint.textContent = region.querySelector('svg') ? '横にスクロールして全年度を表示' : '横にスクロールして全列を表示';
+    hint.textContent = region.querySelector('svg') ? (atlasEnglish ? 'Scroll horizontally to see every fiscal year' : '横にスクロールして全年度を表示') : (atlasEnglish ? 'Scroll horizontally to see all columns' : '横にスクロールして全列を表示');
     hint.hidden = true;
     region.before(hint);
     region.setAttribute('role','region');
-    if (!region.hasAttribute('aria-label')) region.setAttribute('aria-label', region.querySelector('svg') ? '年度別グラフ' : 'データ表');
+    if (!region.hasAttribute('aria-label')) region.setAttribute('aria-label', region.querySelector('svg') ? (atlasEnglish ? 'Chart by fiscal year' : '年度別グラフ') : (atlasEnglish ? 'Data table' : 'データ表'));
     overflowObserver.observe(region);
   });
   const back = document.createElement('a');
   back.className = 'back-to-results';
   back.href = '#domains';
-  back.textContent = '予測結果一覧に戻る';
+  back.textContent = (atlasEnglish ? 'Back to annual forecasts' : '予測結果一覧に戻る');
   app.append(back);
 }
 
 async function navigate(event) {
   overflowObserver.disconnect();
   const route = location.hash;
-  const study = publishedStudies.find(target => target.route === route);
-  const page = ['#annual', '#topics', '#domains'].includes(route) ? 'annual'
-    : route === '#outlook' ? 'outlook' : route === '#monthly-tax' ? 'monthly-tax' : 'home';
-  document.querySelector('body > header').hidden = !study && page === 'home';
-  document.body.dataset.view = study ? 'study' : page;
+  const study = atlasStudies[route];
+  const page = ["#domains", "#annual", "#topics"].includes(route) ? "annual"
+    : Object.hasOwn(atlasPages, route.slice(1)) ? route.slice(1) : "home";
+  const languageLink = document.querySelector(".atlas-language");
+  languageLink.href = (atlasEnglish ? "../" : "en/") + (route || "#home");
+  document.body.dataset.view = study ? "study" : page;
   if (study) {
-    await study.render();
+    await study();
     if (location.hash !== route) return;
     addStudyNavigation();
-  } else if (page === 'annual') {
-    showAnnual();
-  } else if (page === 'monthly-tax') {
-    showMonthlyTax();
-  } else if (page === 'outlook') {
-    showOutlook();
   } else {
-    showHome();
+    atlasPages[page]();
   }
-  const heading = app.querySelector('h1');
-  document.title = page === 'home' && !study ? '日本財政アトラス'
-    : heading.textContent + '｜日本財政アトラス';
-  if (event && !study) {
+  const heading = app.querySelector("h1");
+  document.title = (page === "home" && !study) || !heading ? atlasTitle
+    : heading.textContent + (atlasEnglish ? " | " : "｜") + atlasTitle;
+  if (event && !study && heading) {
     heading.tabIndex = -1;
-    heading.focus({preventScroll: true});
+    heading.focus({preventScroll:true});
   }
-  window.scrollTo(0, 0);
+  window.scrollTo(0,0);
 }
-window.addEventListener('hashchange', navigate);
+window.addEventListener("hashchange", navigate);
 navigate();

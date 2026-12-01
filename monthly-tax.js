@@ -99,6 +99,7 @@ function renderMonthlyTax(host, data) {
         <p class="tax-fine">所得税は源泉分と申告分の合計。その他は総額から3税を引いた額です。端数処理で表示の合計がずれる場合があります。</p>
       </div>
     </section>
+    <p class="risk-related"><a href="#tax-decisions">予算達成に必要な残りの税収と、予測が外れた場合の幅を見る</a></p>
     <section class="panel tax-section"><h2>何月から決算に近づいたか</h2>
       <p>${data.first}〜${data.last}年度の各月末について、同じ${data.years}年度の確定決算と比較しました。線が低いほど、決算とのずれの絶対額が平均して小さいことを示します。</p>
       <p>前年の残りを加える方式の平均絶対誤差は、5月末分で${yen(scores[1].total.seasonal)}兆円、3月末分で${yen(scores[11].total.seasonal)}兆円でした。当初予算をそのまま使った場合は${yen(scores[0].total.initial)}兆円です。</p>

@@ -187,3 +187,13 @@ body main { padding-block: clamp(1.65rem, 3.8vw, 3.25rem) 3.5rem; }
   .mast-tools a { font-size: .79rem; }
   .accounts-nav a { font-size: .88rem; }
 }
+
+.acct-policy h3 { margin: 1.6rem 0 .45rem; }
+.policy-notes { list-style: none; padding: 0; }
+.policy-notes li { border-left: 3px solid var(--rule); padding: .15rem 0 .15rem 1rem; margin: 1rem 0; }
+.policy-notes h4 { margin: 0; }
+.policy-notes p { margin: .35rem 0; }
+.policy-refs { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; font-size: .88rem; }
+@media (max-width: 580px) {
+  .acct-table.policy-stages tbody tr { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}

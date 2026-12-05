@@ -1,0 +1,233 @@
+{
+  "unit": "100 million yen",
+  "years": [
+    {
+      "year": 2016,
+      "initial": 344320,
+      "rounds": [
+        {
+          "after": 344320,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2016/dlpdf/DL201621001.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20160513.html",
+          "date": "2016-05-13",
+          "ja": "熊本地震の被災者の住まいと生活再建を支え、復旧に備える予備費を設けた。国債費を約7,800億円減額して財源を確保し、公債金は据え置いた。",
+          "en": "The government funded housing and livelihood support after the Kumamoto earthquakes and set aside a reserve for recovery. Cutting the debt-service appropriation by about ¥780 billion covered the cost, leaving planned bond proceeds unchanged."
+        },
+        {
+          "after": 371820,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2016/dlpdf/DL201621002.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20160926.html",
+          "date": "2016-09-26",
+          "ja": "インフラ整備、震災復興、防災などを追加した。既定経費の減額、税外収入、前年度剰余金に加え、建設公債2.75兆円を財源とした。",
+          "en": "The package funded infrastructure, earthquake recovery and disaster preparedness. Spending cuts, non-tax revenue and the previous year’s surplus covered part of the cost. Construction bonds supplied ¥2.75 trillion."
+        },
+        {
+          "after": 390346,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2016/dlpdf/DL201621003.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20170120.html",
+          "date": "2017-01-20",
+          "ja": "災害復旧などに建設公債を充てた。税収見込みを約1.74兆円引き下げ、地方交付税の財源不足も補うため、特例公債を約1.75兆円追加した。",
+          "en": "Construction bonds helped finance disaster recovery. With tax receipts revised down by about ¥1.74 trillion and a shortfall in the resources for local allocation tax grants, the government added about ¥1.75 trillion in deficit-financing bonds."
+        }
+      ],
+      "actual": 380346,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2016/dlpdf/DL201672001.pdf",
+      "settlementDataUrl": "https://www.bb.mof.go.jp/server/2016/csv/DL201677001.zip",
+      "deficitBondChange": -10000
+    },
+    {
+      "year": 2017,
+      "initial": 343698,
+      "rounds": [
+        {
+          "after": 355546,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2017/dlpdf/DL201721001.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20180122.html",
+          "date": "2018-01-22",
+          "ja": "人材・生産性への投資や災害復旧・防災などを追加した。既定経費を減らし、剰余金と税外収入を使った上で、建設公債を追加した。",
+          "en": "The budget added investment in skills and productivity, disaster recovery and prevention. Alongside spending cuts, the previous year’s surplus and non-tax revenue, the government used additional construction bonds."
+        }
+      ],
+      "actual": 335546,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2017/dlpdf/DL201772001.pdf",
+      "settlementDataUrl": "https://www.bb.mof.go.jp/server/2017/csv/DL201777001.zip",
+      "deficitBondChange": -20000
+    },
+    {
+      "year": 2018,
+      "initial": 336922,
+      "rounds": [
+        {
+          "after": 343872,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2018/dlpdf/DL201821001.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20181024.html",
+          "date": "2018-10-24",
+          "ja": "豪雨、地震、台風の被害からの復旧や、学校の冷房・ブロック塀対策を急いだ。建設公債と前年度の決算剰余金などを財源とした。",
+          "en": "The supplement funded recovery from heavy rain, earthquakes and typhoons, as well as air conditioning and safer walls at schools. Construction bonds and part of the previous year’s surplus helped pay for the work."
+        },
+        {
+          "after": 353954,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2018/dlpdf/DL201821002.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20190128.html",
+          "date": "2019-01-28",
+          "ja": "防災・減災と国土強靱化などに建設公債を約1.31兆円追加した。一方、税収見込みを約0.85兆円上方修正し、特例公債は0.30兆円減らした。",
+          "en": "The government added about ¥1.31 trillion in construction bonds for disaster prevention and infrastructure resilience. It raised expected tax revenue by about ¥0.85 trillion and reduced deficit-financing bonds by ¥0.30 trillion."
+        }
+      ],
+      "actual": 343954,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2018/dlpdf/DL201872001.pdf",
+      "settlementDataUrl": "https://www.bb.mof.go.jp/server/2018/csv/DL201877001.zip",
+      "deficitBondChange": -10000
+    },
+    {
+      "year": 2019,
+      "initial": 326605,
+      "rounds": [
+        {
+          "after": 370819,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2019/dlpdf/DL201921001.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20200120.html",
+          "date": "2020-01-20",
+          "ja": "災害復旧やインフラ強化を含む経済対策に建設公債を充てた。税収見込みの引き下げと地方交付税の財源不足には、特例公債の追加で対応した。",
+          "en": "Construction bonds helped fund an economic package that included disaster recovery and more resilient infrastructure. Additional deficit-financing bonds covered a lower tax forecast and a funding shortfall for local allocation tax grants."
+        }
+      ],
+      "actual": 365819,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2019/dlpdf/DL201972001.pdf",
+      "settlementDataUrl": "https://www.bb.mof.go.jp/server/2019/csv/DL201977001.zip",
+      "deficitBondChange": -5000
+    },
+    {
+      "year": 2020,
+      "initial": 325562,
+      "rounds": [
+        {
+          "after": 582476,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2020/dlpdf/DL202021001.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20200427.html",
+          "date": "2020-04-27",
+          "ja": "新型コロナへの緊急対策として、家計への給付や事業の継続支援などを計上した。財源には建設公債と特例公債を充てた。",
+          "en": "The emergency pandemic package funded payments to households and support for businesses to keep operating. Construction bonds and deficit-financing bonds provided the financing."
+        },
+        {
+          "after": 901589,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2020/dlpdf/DL202021002.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20200608.html",
+          "date": "2020-06-08",
+          "ja": "雇用調整助成金、家賃支援、企業の資金繰り、医療体制の強化などを追加した。建設公債と特例公債をさらに発行する方針を示した。",
+          "en": "The second package expanded employment subsidies, rent relief, business financing and medical capacity. The government proposed more construction and deficit-financing bonds to fund it."
+        },
+        {
+          "after": 1125539,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2020/dlpdf/DL202021003.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20210118.html",
+          "date": "2021-01-18",
+          "ja": "感染拡大防止、経済構造の転換、防災などを追加した。企業収益やそれまでの収入を踏まえて税収見込みを約8.39兆円引き下げ、不足する財源を公債で補った。",
+          "en": "The budget added spending on infection control, economic restructuring and disaster prevention. With corporate earnings and receipts to date pointing to a weaker tax take, the government cut its tax forecast by about ¥8.39 trillion and used bonds to close the remaining gap."
+        }
+      ],
+      "actual": 1085539,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2020/dlpdf/DL202072001.pdf",
+      "settlementDataUrl": "https://www.bb.mof.go.jp/server/2020/csv/DL202077001.zip",
+      "deficitBondChange": -40000
+    },
+    {
+      "year": 2021,
+      "initial": 435970,
+      "rounds": [
+        {
+          "after": 656550,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2021/dlpdf/DL202121001.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20211206.html",
+          "date": "2021-12-06",
+          "ja": "感染防止と社会経済活動の再開などを支える経済対策を計上した。税収・税外収入の上方修正と前年度剰余金を織り込んでも残る不足額を、公債で賄った。",
+          "en": "The package funded pandemic measures and the reopening of the economy. Higher expected tax and non-tax receipts and the previous year’s surplus covered part of the cost. Bonds financed the remainder."
+        }
+      ],
+      "actual": 576550,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2021/dlpdf/DL202172001.pdf",
+      "settlementDataUrl": "https://www.bb.mof.go.jp/server/2021/csv/DL202177001.zip",
+      "deficitBondChange": -80000
+    },
+    {
+      "year": 2022,
+      "initial": 369260,
+      "rounds": [
+        {
+          "after": 396269,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2022/dlpdf/DL202221001.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20220525.html",
+          "date": "2022-05-25",
+          "ja": "燃料油価格の急騰を和らげる事業を続け、物価上昇や感染再拡大に備える予備費を積み増した。約2.70兆円の公債を財源とした。",
+          "en": "The budget extended support against surging fuel prices and replenished reserves for inflation and a possible resurgence of COVID-19. About ¥2.70 trillion in bonds financed the supplement."
+        },
+        {
+          "after": 624789,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2022/dlpdf/DL202221002.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20221121.html",
+          "date": "2022-11-21",
+          "ja": "物価高・円安への対応、賃上げや成長分野への投資などを追加した。税収・税外収入の上振れ見込みと前年度剰余金を使い、残る不足を公債で賄った。",
+          "en": "The package addressed inflation and the weak yen and supported wage growth and investment. The government used higher expected tax and non-tax revenue and the previous year’s surplus, then financed the remaining gap with bonds."
+        }
+      ],
+      "actual": 504789,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2022/dlpdf/DL202272001.pdf",
+      "settlementDataUrl": "https://www.bb.mof.go.jp/server/2022/csv/DL202277001.zip",
+      "deficitBondChange": -120000
+    },
+    {
+      "year": 2023,
+      "initial": 356230,
+      "rounds": [
+        {
+          "after": 444980,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2023/dlpdf/DL202321001.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20231120.html",
+          "date": "2023-11-20",
+          "ja": "物価高への支援、賃上げ、国内投資、防災などを追加した。税収・税外収入の上方修正と前年度剰余金約3.39兆円を織り込んだ上で、公債を追加した。",
+          "en": "The package funded price relief, wage growth, domestic investment and disaster prevention. Even after raising expected tax and non-tax receipts and using about ¥3.39 trillion of the previous year’s surplus, the government budgeted for additional borrowing."
+        }
+      ],
+      "actual": 349980,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2023/dlpdf/DL202372001.pdf",
+      "settlementDataUrl": "https://www.bb.mof.go.jp/server/2023/csv/DL202377001.zip",
+      "deficitBondChange": -95000
+    },
+    {
+      "year": 2024,
+      "initial": 354490,
+      "rounds": [
+        {
+          "after": 421390,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2024/dlpdf/DL202421001.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20241209.html",
+          "date": "2024-12-09",
+          "ja": "地域経済の成長、物価高対策、防災などを追加した。税収見込みを約3.83兆円引き上げ、税外収入や前年度剰余金も使い、残る不足を公債で賄った。",
+          "en": "The package supported regional growth, price relief and disaster preparedness. The government raised its tax estimate by about ¥3.83 trillion, used non-tax revenue and the prior year’s surplus, and financed the remainder with bonds."
+        }
+      ],
+      "actual": 371390,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2024/dlpdf/DL202472001.pdf",
+      "settlementDataUrl": "https://www.bb.mof.go.jp/server/2024/csv/DL202477001.zip",
+      "deficitBondChange": -50000
+    },
+    {
+      "year": 2025,
+      "initial": 286471,
+      "rounds": [
+        {
+          "after": 403431,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2025/dlpdf/DL202521001.pdf",
+          "speechUrl": "https://www.mof.go.jp/public_relations/statement/fiscal_policy_speech/20251205151857.html",
+          "date": "2025-12-08",
+          "ja": "物価高への対応や成長投資などを追加した。税収見込みを約2.88兆円引き上げ、税外収入や前年度剰余金を織り込んでも残る不足を、公債で賄った。",
+          "en": "The package added price relief and investment in growth. The government raised its tax estimate by about ¥2.88 trillion and counted non-tax revenue and the previous year’s surplus toward the cost. Bonds financed the remaining shortfall."
+        }
+      ],
+      "actual": 373431,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2025/dlpdf/DL202572001.pdf",
+      "settlementDataUrl": "https://www.bb.mof.go.jp/server/2025/csv/DL202577001.zip",
+      "deficitBondChange": -30000
+    }
+  ]
+}

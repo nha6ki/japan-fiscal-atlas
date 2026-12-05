@@ -94,7 +94,7 @@
       <div class="acct-controls">${select("acct-display",t("内訳の表示","Show as"),[["amount",t("金額（兆円）","Amount (¥tn)")],["share",t("構成比（%）","Share (%)")]],"amount")}</div></div>
       <div class="acct-mixes" id="acct-mixes"></div></section>
       ${changes}
-      <section class="acct-question"><h2>${t("税収が増えた年、公債金はどう動いたか","When tax receipts rose, what happened to borrowing?")}</h2><p>${t("2年度の歳出、税収以外の歳入、歳入歳出差引額から、公債金が動いた額をたどります。","Trace the change in bond proceeds through spending, other revenue and the closing balance for a pair of fiscal years.")}</p><a href="#explore">${t("年度別の増減を見る","Explore the year-by-year changes")}</a></section>${sources([current,...(prior?[prior]:[])])}`;
+      <section class="acct-question"><h2>${t("税収が増えた年、公債金はどう動いたか","When tax receipts rose, what happened to borrowing?")}</h2><p>${t("各年度の補正予算で公債金を変えた理由と、決算で実際に入った額を確認できます。前年との差は、税収や歳出などの変化に分けて示します。","See why supplementary budgets changed planned borrowing, how much the government actually raised, and how taxes and spending contributed to the year-on-year change.")}</p><a href="#explore">${t("年度別の増減を見る","Explore the year-by-year changes")}</a></section>${sources([current,...(prior?[prior]:[])])}`;
     host.querySelector("#acct-display").addEventListener("change",updateCards);
     updateCards();
   }
@@ -118,7 +118,9 @@
       const captions=[fy(a.year)+" "+(budget?t("当初予算","initial budget"):t("決算","outturn")),fy(b.year)+" "+t("決算","outturn")];
       const rows=allKeys.map(k=>[labels[k],fmt(aa[k]),fmt(bb[k]),signed(bb[k]-aa[k],fmt)]);
       const movement=bb.bonds-aa.bonds;
-      const related = !budget && b.year === a.year + 1
+      const related = budget
+        ? analysisLink("explore", {"detail-year": b.year}, t("この年度の補正と公債金の決算をたどる","Trace borrowing through this year’s supplements and outturn"))
+        : b.year === a.year + 1
         ? analysisLink("explore", {"detail-year": b.year}, t("この2年度の公債金の増減を分解する","Trace the change in bond proceeds for these years"))
         : "";
       host.querySelector("#acct-comparison").innerHTML=`<section class="acct-section"><h2>${captions.join(t(" と "," and "))}</h2><p>${t(`対象年度の公債金は${money(bb.bonds)}兆円で、比較元との差は${signed(movement)}兆円です。`,`Bond proceeds in the selected outturn were ¥${money(bb.bonds)}tn, a change of ${signed(movement)} trillion yen from the comparison figure.`)}</p>
@@ -126,6 +128,52 @@
     }
     host.querySelectorAll("select").forEach(s=>s.addEventListener("change",update));
     update();
+  }
+  let policyRequest;
+  function renderPolicy(host, record){
+    const panel = document.createElement("section");
+    panel.className = "acct-section acct-policy";
+    host.replaceChildren(panel);
+    panel.innerHTML = `<p role="status">${t("補正予算を読み込んでいます。","Loading supplementary budgets…")}</p>`;
+    if (!policyRequest) {
+      policyRequest = fetch((english ? "../" : "") + "bond-policy.json").then(response => {
+        if (!response.ok) throw Error("HTTP " + response.status);
+        return response.json();
+      }).then(data => data.years).catch(error => { policyRequest = undefined; throw error; });
+    }
+    policyRequest.then(years => {
+      if (!panel.isConnected) return;
+      const row = years.find(item => item.year === record.year);
+      if (!row) throw Error("Missing fiscal year");
+      const roundName = i => t(`第${i + 1}次補正`, `Supplement ${i + 1}`);
+      const stages = [[t("当初予算","Initial budget"), money(row.initial), "—"]];
+      const notes = row.rounds.map((round, i) => {
+        const before = i ? row.rounds[i - 1].after : row.initial;
+        stages.push([roundName(i), money(round.after), signed(round.after - before)]);
+        return `<li><h4>${roundName(i)}</h4><p>${esc(t(round.ja, round.en))}</p>
+          <p class="policy-refs"><a href="${esc(round.speechUrl)}">${t("財務大臣の国会演説","Finance minister’s address")} (${esc(round.date)})</a><a href="${esc(round.budgetUrl)}">${t("成立した補正予算書","Enacted supplementary budget")} (PDF)</a></p></li>`;
+      }).join("");
+      stages.push([t("決算","Outturn"), money(row.actual), signed(row.actual - row.rounds.at(-1).after)]);
+      const scope = t("一般会計の歳入に計上した公債金。補正は各回の成立後の予算額、決算は実際の収入額です。","General-account bond proceeds. Each supplement shows the amount budgeted after enactment. The outturn shows the revenue actually recorded.");
+      const settlement = t(`最終補正後の予算から決算までに、特例公債金が${money(-row.deficitBondChange)}兆円減りました。建設公債金は億円単位で予算どおりでした。`,
+        `Deficit-financing bond proceeds came in ¥${money(-row.deficitBondChange)} trillion below the final budget. Construction bond proceeds matched the budget to the nearest ¥100 million.`);
+      const reason = row.year === 2025
+        ? `<p>${t("財務省は、税収・税外収入と使わずに済む歳出の見込みを踏まえ、翌年度6月までに予定していた特例公債3兆円の発行を取りやめたと説明しています。","The Ministry of Finance says that expected tax and non-tax receipts and unspent appropriations allowed it to cancel ¥3 trillion of deficit-financing bonds scheduled for issuance by the following June.")} <a href="https://www.mof.go.jp/public_relations/finance/202607/202607d.html">${t("財務省の説明","Ministry’s account of the decision")}</a></p>`
+        : `<p>${t("政府は、出納整理期間に税収や歳出不用の見込みを踏まえて特例公債の発行額を調整すると国会で説明しています。この年度の減額に個々の要因がどれだけ影響したかは未確認です。","The government has explained to the Diet that it adjusts deficit-financing bond issuance during the closing period as estimates of tax receipts and unspent appropriations become clearer. The contribution of each factor to this year’s reduction has not been established.")} <a href="https://kokkai.ndl.go.jp/simple/detail?minId=121114370X00220230309&spkNum=47">${t("制度の説明（参議院）","Government testimony on the process")}</a></p>`;
+      panel.innerHTML = `<h2>${t(`${fy(row.year)}の公債金は、なぜ予算から変わったか`,`Why did planned borrowing change in FY${row.year}?`)}</h2>
+        <p>${scope}</p>${table(unit,[t("段階","Stage"), labels.bonds, t("直前の段階との差","Change from previous stage")],stages,"policy-stages")}
+        <h3>${t("補正の財源をどう決めたか","How the government financed each supplement")}</h3><ol class="policy-notes">${notes}</ol>
+        <h3>${t("決算で確認できること","What the final accounts show")}</h3><p>${settlement}</p>${reason}
+        <p class="policy-refs"><a href="${esc(row.settlementUrl)}">${t("歳入歳出決算","Final accounts")} (PDF)</a><a href="${esc(row.settlementDataUrl)}">${t("歳入決算明細","Detailed final revenue accounts")} (CSV / ZIP)</a></p>
+        <details><summary>${t("10年度の当初・最終補正後・決算を見比べる","Compare initial budgets, final budgets and outturns for all 10 years")}</summary>
+        ${table(unit,[t("年度","Fiscal year"),t("当初予算","Initial budget"),t("最終補正後","Final budget"),t("決算","Outturn")],years.map(y => [fy(y.year),money(y.initial),money(y.rounds.at(-1).after),money(y.actual)]))}
+        <p>${t("10年度すべてで、公債金の決算額は最終補正後の予算額を下回りました。当初予算も下回ったのは2017年度と2023年度です。","In all 10 years, actual proceeds fell short of the final budget. In FY2017 and FY2023 they also fell below the initial budget.")}</p>
+        <a href="${english ? "../" : ""}bond-policy.json" download>${t("補正ごとの金額・説明・出典をダウンロード（JSON）","Download the figures, explanations and sources for every supplement (JSON)")}</a></details>`;
+    }).catch(() => {
+      if (!panel.isConnected) return;
+      panel.innerHTML = `<p role="alert">${t("補正予算を読み込めませんでした。","The supplementary budgets could not be loaded.")} <button type="button">${t("再読み込み","Try again")}</button></p>`;
+      panel.querySelector("button").onclick = () => renderPolicy(host, record);
+    });
   }
   function explore(host,years){
     const byYear=new Map(years.map(r=>[r.year,r]));
@@ -146,9 +194,17 @@
       <section class="acct-sheet acct-answer"><h2>${fy(years[0].year)}–${fy(years.at(-1).year)}${t("の比較結果"," results")}</h2>
       <p class="acct-finding">${t(`${records.length}組の前年比較で税収が増えたのは${taxUp.length}年度。そのうち、公債金も増えたのは${bothUp}年度です。`,`Of ${records.length} year-on-year comparisons, tax receipts rose in ${taxUp.length}. Bond proceeds also rose in ${bothUp} of those years.`)}</p>
 
-      </section><div class="acct-controls">${select("acct-detail-year",t("内訳を見る年度","Examine one fiscal year"),comparable.slice().reverse().map(r=>[r.year,fy(r.year)]),comparable.at(-1).year)}</div><div id="acct-breakdown"></div><section class="acct-section"><h2>${t("年度別の増減","Year-by-year changes")}</h2>${table(unit,[t("年度","FY"),t("税収の増減","Tax change"),t("公債金の増減","Bond proceeds change"),t("増減の向き","Direction of change")],records.map(({r,delta})=>[fy(r.year),signed(delta.tax),signed(delta.bonds),relation(delta.tax,delta.bonds)]))}</section><div id="acct-detail-sources"></div>`;
+      </section><div class="acct-controls">${select("acct-detail-year",t("内訳を見る年度","Examine one fiscal year"),years.slice().reverse().map(r=>[r.year,fy(r.year)]),years.at(-1).year)}</div><div id="acct-policy"></div><div id="acct-breakdown"></div><section class="acct-section"><h2>${t("年度別の増減","Year-by-year changes")}</h2>${table(unit,[t("年度","FY"),t("税収の増減","Tax change"),t("公債金の増減","Bond proceeds change"),t("増減の向き","Direction of change")],records.map(({r,delta})=>[fy(r.year),signed(delta.tax),signed(delta.bonds),relation(delta.tax,delta.bonds)]))}</section><div id="acct-detail-sources"></div>`;
     function detail(){
-      const {r,delta}=records.find(item=>item.r.year===+host.querySelector("#acct-detail-year").value);
+      const r=byYear.get(+host.querySelector("#acct-detail-year").value);
+      renderPolicy(host.querySelector("#acct-policy"),r);
+      const comparison=records.find(item=>item.r.year===r.year);
+      if (!comparison){
+        host.querySelector("#acct-breakdown").innerHTML=`<p>${t("2016年度は掲載期間の最初の年度です。前年比較は2017年度から掲載しています。","FY2016 is the first year covered. Year-on-year comparisons begin in FY2017.")}</p>`;
+        host.querySelector("#acct-detail-sources").innerHTML=sources([r]);
+        return;
+      }
+      const {delta}=comparison;
       const keys=[["spending",1],["balance",1],["tax",-1],["otherRevenue",-1]];
       const caption=t("公債金の変化に対する各項目の寄与（兆円）","Contribution to the change in bond proceeds, ¥tn");
       const uses = delta.spending + delta.balance;

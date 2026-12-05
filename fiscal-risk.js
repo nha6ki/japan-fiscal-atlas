@@ -47,6 +47,7 @@ function showFiscalRisk(host, years, {t, fy, money, table}) {
       <p>${t("分子は国の一般会計から国債整理基金特別会計へ支出した公債利子等、年金特例公債利子、借入金利子、財務省証券利子の繰入額です。元本償還と事務取扱費を除きます。分母は同じ年度の租税及印紙収入（決算、億円単位）。割合は兆円表示に丸める前に計算しました。税収の用途を示す割合ではありません。",
       "The numerator sums General Account transfers for interest on government bonds, special pension bonds, loans and financing bills. It excludes principal repayments and administrative costs. The denominator is settled tax and stamp revenue for the same year, rounded to ¥100 million. Ratios use the figures before rounding to trillions. They measure relative size, not the earmarking of tax receipts.")}</p>
       ${cite("https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx","財務省「一般会計歳入決算額」税収原表（Excel）","MOF historical General Account receipts (Excel)")} · ${cite(settlement,"財務省「2025年度決算」","MOF FY2025 final accounts")}</details></section>
+    <section class="acct-section rates-study" id="rates-study"><p role="status">${t("金利と入札の集計を読み込んでいます。","Loading rates and auctions…")}</p></section>
     <section class="acct-section"><h2>${t("増える支出をどの財源で賄うか","How will recurring spending be financed?")}</h2>
       <p>${t(`${fy(latest.year)}の一般会計では、税収${money(latest.tax)}兆円とともに、公債金${money(latest.bonds)}兆円を歳入に計上しました。歳出のうち社会保障関係費は${money(latest.social)}兆円でした。公債金は一般会計が借り入れて得た収入で、この数字からどの支出に何円充てたかは分かりません。`,
       `In ${fy(latest.year)}, the General Account recorded ¥${money(latest.tax)} trillion in tax receipts and ¥${money(latest.bonds)} trillion in bond proceeds. Social security expenditure was ¥${money(latest.social)} trillion. The accounts show how much revenue came from borrowing, without assigning that borrowing to individual services.`)} ${cite(settlement,"2025年度決算","FY2025 settlement")}</p>
@@ -59,4 +60,5 @@ function showFiscalRisk(host, years, {t, fy, money, table}) {
       "Under the IMF’s current-policy baseline, debt falls relative to GDP for a time and turns upward again around the mid-2030s as interest and ageing-related spending rise. IMF staff project that refinancing at higher rates will roughly double government interest payments between 2025 and 2031. Growth, interest rates and changes to taxes or benefits can alter that outcome. These figures do not establish a probability of default in a particular year or a debt ratio that automatically triggers it.")}</p>
       <p class="policy-refs">${cite(consultation,"IMF対日審査の見通し","IMF baseline outlook")}${imfReading}</p></section>
     <p class="acct-section"><a href="#explore">${t("各年度の税収・公債金と補正予算を調べる","Explore annual tax receipts, borrowing and supplementary budgets")} →</a></p>`;
+  showInterestRates(host.querySelector("#rates-study"), series, {t, fy, money, table});
 }

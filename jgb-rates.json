@@ -1,0 +1,1029 @@
+{
+  "sources": {
+    "market": "https://www.mof.go.jp/jgbs/reference/interest_rate/data/jgbcm_all.csv",
+    "coupons": "https://www.mof.go.jp/jgbs/reference/appendix/zandaka05.pdf",
+    "auctions": "https://www.mof.go.jp/jgbs/reference/appendix/jgb_historical_data.xls"
+  },
+  "years": [
+    {
+      "fy": 2016,
+      "couponPct": 1.01,
+      "months": [
+        {
+          "month": "2016-04",
+          "days": 20,
+          "yieldSumPct": -1.847,
+          "auctionDate": "2016-04-05",
+          "bids100mYen": 84954.0,
+          "accepted100mYen": 21846.0
+        },
+        {
+          "month": "2016-05",
+          "days": 19,
+          "yieldSumPct": -1.98,
+          "auctionDate": "2016-05-10",
+          "bids100mYen": 74909.0,
+          "accepted100mYen": 21800.0
+        },
+        {
+          "month": "2016-06",
+          "days": 22,
+          "yieldSumPct": -3.593,
+          "auctionDate": "2016-06-02",
+          "bids100mYen": 89491.0,
+          "accepted100mYen": 21798.0
+        },
+        {
+          "month": "2016-07",
+          "days": 20,
+          "yieldSumPct": -5.177,
+          "auctionDate": "2016-07-05",
+          "bids100mYen": 79297.0,
+          "accepted100mYen": 21804.0
+        },
+        {
+          "month": "2016-08",
+          "days": 22,
+          "yieldSumPct": -1.789,
+          "auctionDate": "2016-08-02",
+          "bids100mYen": 68760.0,
+          "accepted100mYen": 21752.0
+        },
+        {
+          "month": "2016-09",
+          "days": 20,
+          "yieldSumPct": -0.95,
+          "auctionDate": "2016-09-01",
+          "bids100mYen": 81267.0,
+          "accepted100mYen": 21735.0
+        },
+        {
+          "month": "2016-10",
+          "days": 20,
+          "yieldSumPct": -1.182,
+          "auctionDate": "2016-10-04",
+          "bids100mYen": 82883.0,
+          "accepted100mYen": 21709.0
+        },
+        {
+          "month": "2016-11",
+          "days": 20,
+          "yieldSumPct": -0.151,
+          "auctionDate": "2016-11-08",
+          "bids100mYen": 94221.0,
+          "accepted100mYen": 21657.0
+        },
+        {
+          "month": "2016-12",
+          "days": 21,
+          "yieldSumPct": 1.113,
+          "auctionDate": "2016-12-01",
+          "bids100mYen": 83001.0,
+          "accepted100mYen": 21981.0
+        },
+        {
+          "month": "2017-01",
+          "days": 19,
+          "yieldSumPct": 1.194,
+          "auctionDate": "2017-01-05",
+          "bids100mYen": 77811.0,
+          "accepted100mYen": 21654.0
+        },
+        {
+          "month": "2017-02",
+          "days": 20,
+          "yieldSumPct": 1.805,
+          "auctionDate": "2017-02-02",
+          "bids100mYen": 78467.0,
+          "accepted100mYen": 21703.0
+        },
+        {
+          "month": "2017-03",
+          "days": 22,
+          "yieldSumPct": 1.511,
+          "auctionDate": "2017-03-02",
+          "bids100mYen": 81410.0,
+          "accepted100mYen": 21754.0
+        }
+      ]
+    },
+    {
+      "fy": 2017,
+      "couponPct": 0.95,
+      "months": [
+        {
+          "month": "2017-04",
+          "days": 20,
+          "yieldSumPct": 0.591,
+          "auctionDate": "2017-04-04",
+          "bids100mYen": 82302.0,
+          "accepted100mYen": 20775.0
+        },
+        {
+          "month": "2017-05",
+          "days": 20,
+          "yieldSumPct": 0.87,
+          "auctionDate": "2017-05-09",
+          "bids100mYen": 78124.0,
+          "accepted100mYen": 20772.0
+        },
+        {
+          "month": "2017-06",
+          "days": 22,
+          "yieldSumPct": 1.164,
+          "auctionDate": "2017-06-01",
+          "bids100mYen": 75828.0,
+          "accepted100mYen": 20808.0
+        },
+        {
+          "month": "2017-07",
+          "days": 20,
+          "yieldSumPct": 1.582,
+          "auctionDate": "2017-07-04",
+          "bids100mYen": 88471.0,
+          "accepted100mYen": 18548.0
+        },
+        {
+          "month": "2017-08",
+          "days": 22,
+          "yieldSumPct": 0.989,
+          "auctionDate": "2017-08-01",
+          "bids100mYen": 78263.0,
+          "accepted100mYen": 18581.0
+        },
+        {
+          "month": "2017-09",
+          "days": 20,
+          "yieldSumPct": 0.419,
+          "auctionDate": "2017-09-05",
+          "bids100mYen": 73695.0,
+          "accepted100mYen": 18651.0
+        },
+        {
+          "month": "2017-10",
+          "days": 21,
+          "yieldSumPct": 1.372,
+          "auctionDate": "2017-10-03",
+          "bids100mYen": 78422.0,
+          "accepted100mYen": 19200.0
+        },
+        {
+          "month": "2017-11",
+          "days": 20,
+          "yieldSumPct": 0.811,
+          "auctionDate": "2017-11-01",
+          "bids100mYen": 84659.0,
+          "accepted100mYen": 18600.0
+        },
+        {
+          "month": "2017-12",
+          "days": 21,
+          "yieldSumPct": 0.947,
+          "auctionDate": "2017-12-05",
+          "bids100mYen": 70327.0,
+          "accepted100mYen": 18985.0
+        },
+        {
+          "month": "2018-01",
+          "days": 19,
+          "yieldSumPct": 1.45,
+          "auctionDate": "2018-01-10",
+          "bids100mYen": 69253.0,
+          "accepted100mYen": 18507.0
+        },
+        {
+          "month": "2018-02",
+          "days": 19,
+          "yieldSumPct": 1.286,
+          "auctionDate": "2018-02-01",
+          "bids100mYen": 88188.0,
+          "accepted100mYen": 19237.0
+        },
+        {
+          "month": "2018-03",
+          "days": 21,
+          "yieldSumPct": 0.825,
+          "auctionDate": "2018-03-01",
+          "bids100mYen": 84303.0,
+          "accepted100mYen": 18595.0
+        }
+      ]
+    },
+    {
+      "fy": 2018,
+      "couponPct": 0.91,
+      "months": [
+        {
+          "month": "2018-04",
+          "days": 20,
+          "yieldSumPct": 0.826,
+          "auctionDate": "2018-04-03",
+          "bids100mYen": 74458.0,
+          "accepted100mYen": 17897.0
+        },
+        {
+          "month": "2018-05",
+          "days": 21,
+          "yieldSumPct": 1.027,
+          "auctionDate": "2018-05-08",
+          "bids100mYen": 74463.0,
+          "accepted100mYen": 17709.0
+        },
+        {
+          "month": "2018-06",
+          "days": 21,
+          "yieldSumPct": 0.989,
+          "auctionDate": "2018-06-05",
+          "bids100mYen": 78819.0,
+          "accepted100mYen": 18014.0
+        },
+        {
+          "month": "2018-07",
+          "days": 21,
+          "yieldSumPct": 1.088,
+          "auctionDate": "2018-07-03",
+          "bids100mYen": 77823.0,
+          "accepted100mYen": 17825.0
+        },
+        {
+          "month": "2018-08",
+          "days": 23,
+          "yieldSumPct": 2.448,
+          "auctionDate": "2018-08-02",
+          "bids100mYen": 77698.0,
+          "accepted100mYen": 18613.0
+        },
+        {
+          "month": "2018-09",
+          "days": 18,
+          "yieldSumPct": 2.25,
+          "auctionDate": "2018-09-05",
+          "bids100mYen": 81053.0,
+          "accepted100mYen": 17822.0
+        },
+        {
+          "month": "2018-10",
+          "days": 22,
+          "yieldSumPct": 3.09,
+          "auctionDate": "2018-10-02",
+          "bids100mYen": 74604.0,
+          "accepted100mYen": 17726.0
+        },
+        {
+          "month": "2018-11",
+          "days": 21,
+          "yieldSumPct": 2.395,
+          "auctionDate": "2018-11-01",
+          "bids100mYen": 76630.0,
+          "accepted100mYen": 17699.0
+        },
+        {
+          "month": "2018-12",
+          "days": 19,
+          "yieldSumPct": 0.989,
+          "auctionDate": "2018-12-04",
+          "bids100mYen": 68492.0,
+          "accepted100mYen": 17932.0
+        },
+        {
+          "month": "2019-01",
+          "days": 19,
+          "yieldSumPct": 0.13,
+          "auctionDate": "2019-01-08",
+          "bids100mYen": 71509.0,
+          "accepted100mYen": 17695.0
+        },
+        {
+          "month": "2019-02",
+          "days": 19,
+          "yieldSumPct": -0.346,
+          "auctionDate": "2019-02-05",
+          "bids100mYen": 84940.0,
+          "accepted100mYen": 17702.0
+        },
+        {
+          "month": "2019-03",
+          "days": 20,
+          "yieldSumPct": -0.682,
+          "auctionDate": "2019-03-05",
+          "bids100mYen": 76095.0,
+          "accepted100mYen": 17902.0
+        }
+      ]
+    },
+    {
+      "fy": 2019,
+      "couponPct": 0.87,
+      "months": [
+        {
+          "month": "2019-04",
+          "days": 20,
+          "yieldSumPct": -0.795,
+          "auctionDate": "2019-04-02",
+          "bids100mYen": 85126.0,
+          "accepted100mYen": 16796.0
+        },
+        {
+          "month": "2019-05",
+          "days": 19,
+          "yieldSumPct": -1.08,
+          "auctionDate": "2019-05-08",
+          "bids100mYen": 75514.0,
+          "accepted100mYen": 16994.0
+        },
+        {
+          "month": "2019-06",
+          "days": 20,
+          "yieldSumPct": -2.522,
+          "auctionDate": "2019-06-04",
+          "bids100mYen": 68380.0,
+          "accepted100mYen": 17153.0
+        },
+        {
+          "month": "2019-07",
+          "days": 22,
+          "yieldSumPct": -3.177,
+          "auctionDate": "2019-07-02",
+          "bids100mYen": 67987.0,
+          "accepted100mYen": 17345.0
+        },
+        {
+          "month": "2019-08",
+          "days": 21,
+          "yieldSumPct": -4.774,
+          "auctionDate": "2019-08-01",
+          "bids100mYen": 64365.0,
+          "accepted100mYen": 17111.0
+        },
+        {
+          "month": "2019-09",
+          "days": 19,
+          "yieldSumPct": -4.265,
+          "auctionDate": "2019-09-03",
+          "bids100mYen": 61611.0,
+          "accepted100mYen": 17130.0
+        },
+        {
+          "month": "2019-10",
+          "days": 21,
+          "yieldSumPct": -3.456,
+          "auctionDate": "2019-10-01",
+          "bids100mYen": 59808.0,
+          "accepted100mYen": 17467.0
+        },
+        {
+          "month": "2019-11",
+          "days": 20,
+          "yieldSumPct": -1.705,
+          "auctionDate": "2019-11-06",
+          "bids100mYen": 61758.0,
+          "accepted100mYen": 17055.0
+        },
+        {
+          "month": "2019-12",
+          "days": 21,
+          "yieldSumPct": -0.213,
+          "auctionDate": "2019-12-03",
+          "bids100mYen": 56797.0,
+          "accepted100mYen": 17301.0
+        },
+        {
+          "month": "2020-01",
+          "days": 19,
+          "yieldSumPct": -0.31,
+          "auctionDate": "2020-01-07",
+          "bids100mYen": 63436.0,
+          "accepted100mYen": 17126.0
+        },
+        {
+          "month": "2020-02",
+          "days": 18,
+          "yieldSumPct": -1.011,
+          "auctionDate": "2020-02-04",
+          "bids100mYen": 61580.0,
+          "accepted100mYen": 16943.0
+        },
+        {
+          "month": "2020-03",
+          "days": 21,
+          "yieldSumPct": -0.395,
+          "auctionDate": "2020-03-03",
+          "bids100mYen": 54718.0,
+          "accepted100mYen": 17097.0
+        }
+      ]
+    },
+    {
+      "fy": 2020,
+      "couponPct": 0.83,
+      "months": [
+        {
+          "month": "2020-04",
+          "days": 21,
+          "yieldSumPct": -0.027,
+          "auctionDate": "2020-04-02",
+          "bids100mYen": 71010.0,
+          "accepted100mYen": 16937.0
+        },
+        {
+          "month": "2020-05",
+          "days": 18,
+          "yieldSumPct": 0.045,
+          "auctionDate": "2020-05-12",
+          "bids100mYen": 69360.0,
+          "accepted100mYen": 16961.0
+        },
+        {
+          "month": "2020-06",
+          "days": 22,
+          "yieldSumPct": 0.559,
+          "auctionDate": "2020-06-02",
+          "bids100mYen": 57270.0,
+          "accepted100mYen": 17020.0
+        },
+        {
+          "month": "2020-07",
+          "days": 21,
+          "yieldSumPct": 0.533,
+          "auctionDate": "2020-07-02",
+          "bids100mYen": 77318.0,
+          "accepted100mYen": 21122.0
+        },
+        {
+          "month": "2020-08",
+          "days": 20,
+          "yieldSumPct": 0.766,
+          "auctionDate": "2020-08-04",
+          "bids100mYen": 76667.0,
+          "accepted100mYen": 21074.0
+        },
+        {
+          "month": "2020-09",
+          "days": 20,
+          "yieldSumPct": 0.658,
+          "auctionDate": "2020-09-01",
+          "bids100mYen": 66798.0,
+          "accepted100mYen": 21180.0
+        },
+        {
+          "month": "2020-10",
+          "days": 22,
+          "yieldSumPct": 0.655,
+          "auctionDate": "2020-10-01",
+          "bids100mYen": 85601.0,
+          "accepted100mYen": 21072.0
+        },
+        {
+          "month": "2020-11",
+          "days": 19,
+          "yieldSumPct": 0.557,
+          "auctionDate": "2020-11-04",
+          "bids100mYen": 86580.0,
+          "accepted100mYen": 20989.0
+        },
+        {
+          "month": "2020-12",
+          "days": 22,
+          "yieldSumPct": 0.526,
+          "auctionDate": "2020-12-01",
+          "bids100mYen": 71770.0,
+          "accepted100mYen": 20956.0
+        },
+        {
+          "month": "2021-01",
+          "days": 19,
+          "yieldSumPct": 0.703,
+          "auctionDate": "2021-01-06",
+          "bids100mYen": 71842.0,
+          "accepted100mYen": 21103.0
+        },
+        {
+          "month": "2021-02",
+          "days": 18,
+          "yieldSumPct": 1.637,
+          "auctionDate": "2021-02-02",
+          "bids100mYen": 72550.0,
+          "accepted100mYen": 21221.0
+        },
+        {
+          "month": "2021-03",
+          "days": 23,
+          "yieldSumPct": 2.55,
+          "auctionDate": "2021-03-02",
+          "bids100mYen": 66625.0,
+          "accepted100mYen": 21221.0
+        }
+      ]
+    },
+    {
+      "fy": 2021,
+      "couponPct": 0.78,
+      "months": [
+        {
+          "month": "2021-04",
+          "days": 21,
+          "yieldSumPct": 1.974,
+          "auctionDate": "2021-04-01",
+          "bids100mYen": 74424.0,
+          "accepted100mYen": 21005.0
+        },
+        {
+          "month": "2021-05",
+          "days": 18,
+          "yieldSumPct": 1.513,
+          "auctionDate": "2021-05-11",
+          "bids100mYen": 64100.0,
+          "accepted100mYen": 21099.0
+        },
+        {
+          "month": "2021-06",
+          "days": 22,
+          "yieldSumPct": 1.491,
+          "auctionDate": "2021-06-03",
+          "bids100mYen": 63781.0,
+          "accepted100mYen": 21680.0
+        },
+        {
+          "month": "2021-07",
+          "days": 20,
+          "yieldSumPct": 0.504,
+          "auctionDate": "2021-07-01",
+          "bids100mYen": 74413.0,
+          "accepted100mYen": 21016.0
+        },
+        {
+          "month": "2021-08",
+          "days": 21,
+          "yieldSumPct": 0.462,
+          "auctionDate": "2021-08-03",
+          "bids100mYen": 69970.0,
+          "accepted100mYen": 20991.0
+        },
+        {
+          "month": "2021-09",
+          "days": 20,
+          "yieldSumPct": 1.083,
+          "auctionDate": "2021-09-02",
+          "bids100mYen": 70926.0,
+          "accepted100mYen": 21127.0
+        },
+        {
+          "month": "2021-10",
+          "days": 21,
+          "yieldSumPct": 1.822,
+          "auctionDate": "2021-10-05",
+          "bids100mYen": 51446.0,
+          "accepted100mYen": 20978.0
+        },
+        {
+          "month": "2021-11",
+          "days": 20,
+          "yieldSumPct": 1.562,
+          "auctionDate": "2021-11-01",
+          "bids100mYen": 66513.0,
+          "accepted100mYen": 21205.0
+        },
+        {
+          "month": "2021-12",
+          "days": 22,
+          "yieldSumPct": 1.446,
+          "auctionDate": "2021-12-02",
+          "bids100mYen": 67123.0,
+          "accepted100mYen": 21215.0
+        },
+        {
+          "month": "2022-01",
+          "days": 19,
+          "yieldSumPct": 2.661,
+          "auctionDate": "2022-01-05",
+          "bids100mYen": 72541.0,
+          "accepted100mYen": 20978.0
+        },
+        {
+          "month": "2022-02",
+          "days": 18,
+          "yieldSumPct": 3.737,
+          "auctionDate": "2022-02-01",
+          "bids100mYen": 68905.0,
+          "accepted100mYen": 21080.0
+        },
+        {
+          "month": "2022-03",
+          "days": 22,
+          "yieldSumPct": 4.536,
+          "auctionDate": "2022-03-01",
+          "bids100mYen": 68349.0,
+          "accepted100mYen": 21126.0
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "couponPct": 0.76,
+      "months": [
+        {
+          "month": "2022-04",
+          "days": 20,
+          "yieldSumPct": 4.759,
+          "auctionDate": "2022-04-05",
+          "bids100mYen": 78600.0,
+          "accepted100mYen": 21769.0
+        },
+        {
+          "month": "2022-05",
+          "days": 19,
+          "yieldSumPct": 4.625,
+          "auctionDate": "2022-05-10",
+          "bids100mYen": 125691.0,
+          "accepted100mYen": 21887.0
+        },
+        {
+          "month": "2022-06",
+          "days": 22,
+          "yieldSumPct": 5.556,
+          "auctionDate": "2022-06-02",
+          "bids100mYen": 106675.0,
+          "accepted100mYen": 21951.0
+        },
+        {
+          "month": "2022-07",
+          "days": 20,
+          "yieldSumPct": 4.626,
+          "auctionDate": "2022-07-05",
+          "bids100mYen": 110111.0,
+          "accepted100mYen": 21822.0
+        },
+        {
+          "month": "2022-08",
+          "days": 22,
+          "yieldSumPct": 4.55,
+          "auctionDate": "2022-08-02",
+          "bids100mYen": 66012.0,
+          "accepted100mYen": 21885.0
+        },
+        {
+          "month": "2022-09",
+          "days": 20,
+          "yieldSumPct": 5.385,
+          "auctionDate": "2022-09-01",
+          "bids100mYen": 87847.0,
+          "accepted100mYen": 21887.0
+        },
+        {
+          "month": "2022-10",
+          "days": 20,
+          "yieldSumPct": 5.143,
+          "auctionDate": "2022-10-04",
+          "bids100mYen": 121840.0,
+          "accepted100mYen": 21947.0
+        },
+        {
+          "month": "2022-11",
+          "days": 20,
+          "yieldSumPct": 5.306,
+          "auctionDate": "2022-11-01",
+          "bids100mYen": 114318.0,
+          "accepted100mYen": 21805.0
+        },
+        {
+          "month": "2022-12",
+          "days": 22,
+          "yieldSumPct": 7.855,
+          "auctionDate": "2022-12-01",
+          "bids100mYen": 137353.0,
+          "accepted100mYen": 22784.0
+        },
+        {
+          "month": "2023-01",
+          "days": 19,
+          "yieldSumPct": 9.102,
+          "auctionDate": "2023-01-05",
+          "bids100mYen": 104518.0,
+          "accepted100mYen": 21938.0
+        },
+        {
+          "month": "2023-02",
+          "days": 19,
+          "yieldSumPct": 9.881,
+          "auctionDate": "2023-02-02",
+          "bids100mYen": 104132.0,
+          "accepted100mYen": 22582.0
+        },
+        {
+          "month": "2023-03",
+          "days": 22,
+          "yieldSumPct": 8.854,
+          "auctionDate": "2023-03-02",
+          "bids100mYen": 169594.0,
+          "accepted100mYen": 22462.0
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "couponPct": 0.77,
+      "months": [
+        {
+          "month": "2023-04",
+          "days": 20,
+          "yieldSumPct": 9.329,
+          "auctionDate": "2023-04-04",
+          "bids100mYen": 82886.0,
+          "accepted100mYen": 21962.0
+        },
+        {
+          "month": "2023-05",
+          "days": 20,
+          "yieldSumPct": 8.382,
+          "auctionDate": "2023-05-09",
+          "bids100mYen": 78571.0,
+          "accepted100mYen": 21826.0
+        },
+        {
+          "month": "2023-06",
+          "days": 22,
+          "yieldSumPct": 9.316,
+          "auctionDate": "2023-06-01",
+          "bids100mYen": 80891.0,
+          "accepted100mYen": 21930.0
+        },
+        {
+          "month": "2023-07",
+          "days": 20,
+          "yieldSumPct": 9.29,
+          "auctionDate": "2023-07-04",
+          "bids100mYen": 87865.0,
+          "accepted100mYen": 21834.0
+        },
+        {
+          "month": "2023-08",
+          "days": 22,
+          "yieldSumPct": 14.06,
+          "auctionDate": "2023-08-01",
+          "bids100mYen": 79301.0,
+          "accepted100mYen": 21809.0
+        },
+        {
+          "month": "2023-09",
+          "days": 20,
+          "yieldSumPct": 14.263,
+          "auctionDate": "2023-09-05",
+          "bids100mYen": 87307.0,
+          "accepted100mYen": 21722.0
+        },
+        {
+          "month": "2023-10",
+          "days": 21,
+          "yieldSumPct": 17.243,
+          "auctionDate": "2023-10-03",
+          "bids100mYen": 85697.0,
+          "accepted100mYen": 21785.0
+        },
+        {
+          "month": "2023-11",
+          "days": 20,
+          "yieldSumPct": 16.237,
+          "auctionDate": "2023-11-02",
+          "bids100mYen": 78894.0,
+          "accepted100mYen": 21784.0
+        },
+        {
+          "month": "2023-12",
+          "days": 21,
+          "yieldSumPct": 14.409,
+          "auctionDate": "2023-12-05",
+          "bids100mYen": 61839.0,
+          "accepted100mYen": 21909.0
+        },
+        {
+          "month": "2024-01",
+          "days": 19,
+          "yieldSumPct": 12.482,
+          "auctionDate": "2024-01-10",
+          "bids100mYen": 63272.0,
+          "accepted100mYen": 21787.0
+        },
+        {
+          "month": "2024-02",
+          "days": 19,
+          "yieldSumPct": 13.715,
+          "auctionDate": "2024-02-01",
+          "bids100mYen": 79475.0,
+          "accepted100mYen": 21786.0
+        },
+        {
+          "month": "2024-03",
+          "days": 20,
+          "yieldSumPct": 15.075,
+          "auctionDate": "2024-03-05",
+          "bids100mYen": 70737.0,
+          "accepted100mYen": 21840.0
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "couponPct": 0.83,
+      "months": [
+        {
+          "month": "2024-04",
+          "days": 21,
+          "yieldSumPct": 17.646,
+          "auctionDate": "2024-04-02",
+          "bids100mYen": 79427.0,
+          "accepted100mYen": 20908.0
+        },
+        {
+          "month": "2024-05",
+          "days": 21,
+          "yieldSumPct": 20.496,
+          "auctionDate": "2024-05-08",
+          "bids100mYen": 61918.0,
+          "accepted100mYen": 19649.0
+        },
+        {
+          "month": "2024-06",
+          "days": 20,
+          "yieldSumPct": 20.163,
+          "auctionDate": "2024-06-04",
+          "bids100mYen": 72329.0,
+          "accepted100mYen": 19753.0
+        },
+        {
+          "month": "2024-07",
+          "days": 22,
+          "yieldSumPct": 23.516,
+          "auctionDate": "2024-07-02",
+          "bids100mYen": 63476.0,
+          "accepted100mYen": 19638.0
+        },
+        {
+          "month": "2024-08",
+          "days": 21,
+          "yieldSumPct": 18.926,
+          "auctionDate": "2024-08-06",
+          "bids100mYen": 58529.0,
+          "accepted100mYen": 19673.0
+        },
+        {
+          "month": "2024-09",
+          "days": 19,
+          "yieldSumPct": 16.925,
+          "auctionDate": "2024-09-03",
+          "bids100mYen": 62928.0,
+          "accepted100mYen": 19842.0
+        },
+        {
+          "month": "2024-10",
+          "days": 22,
+          "yieldSumPct": 20.794,
+          "auctionDate": "2024-10-03",
+          "bids100mYen": 69207.0,
+          "accepted100mYen": 19612.0
+        },
+        {
+          "month": "2024-11",
+          "days": 20,
+          "yieldSumPct": 20.954,
+          "auctionDate": "2024-11-07",
+          "bids100mYen": 63761.0,
+          "accepted100mYen": 20349.0
+        },
+        {
+          "month": "2024-12",
+          "days": 21,
+          "yieldSumPct": 22.745,
+          "auctionDate": "2024-12-03",
+          "bids100mYen": 62107.0,
+          "accepted100mYen": 19934.0
+        },
+        {
+          "month": "2025-01",
+          "days": 19,
+          "yieldSumPct": 22.919,
+          "auctionDate": "2025-01-07",
+          "bids100mYen": 65914.0,
+          "accepted100mYen": 19635.0
+        },
+        {
+          "month": "2025-02",
+          "days": 18,
+          "yieldSumPct": 24.438,
+          "auctionDate": "2025-02-04",
+          "bids100mYen": 62447.0,
+          "accepted100mYen": 19632.0
+        },
+        {
+          "month": "2025-03",
+          "days": 20,
+          "yieldSumPct": 30.425,
+          "auctionDate": "2025-03-04",
+          "bids100mYen": 52675.0,
+          "accepted100mYen": 19828.0
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "couponPct": 0.98,
+      "months": [
+        {
+          "month": "2025-04",
+          "days": 21,
+          "yieldSumPct": 27.904,
+          "auctionDate": "2025-04-03",
+          "bids100mYen": 61886.0,
+          "accepted100mYen": 19662.0
+        },
+        {
+          "month": "2025-05",
+          "days": 20,
+          "yieldSumPct": 29.159,
+          "auctionDate": "2025-05-08",
+          "bids100mYen": 49896.0,
+          "accepted100mYen": 19613.0
+        },
+        {
+          "month": "2025-06",
+          "days": 21,
+          "yieldSumPct": 30.867,
+          "auctionDate": "2025-06-03",
+          "bids100mYen": 71866.0,
+          "accepted100mYen": 19621.0
+        },
+        {
+          "month": "2025-07",
+          "days": 22,
+          "yieldSumPct": 33.613,
+          "auctionDate": "2025-07-01",
+          "bids100mYen": 69354.0,
+          "accepted100mYen": 19776.0
+        },
+        {
+          "month": "2025-08",
+          "days": 20,
+          "yieldSumPct": 31.445,
+          "auctionDate": "2025-08-05",
+          "bids100mYen": 61408.0,
+          "accepted100mYen": 20073.0
+        },
+        {
+          "month": "2025-09",
+          "days": 20,
+          "yieldSumPct": 32.531,
+          "auctionDate": "2025-09-02",
+          "bids100mYen": 79118.0,
+          "accepted100mYen": 20206.0
+        },
+        {
+          "month": "2025-10",
+          "days": 22,
+          "yieldSumPct": 36.763,
+          "auctionDate": "2025-10-02",
+          "bids100mYen": 67043.0,
+          "accepted100mYen": 20099.0
+        },
+        {
+          "month": "2025-11",
+          "days": 18,
+          "yieldSumPct": 31.431,
+          "auctionDate": "2025-11-05",
+          "bids100mYen": 61387.0,
+          "accepted100mYen": 20645.0
+        },
+        {
+          "month": "2025-12",
+          "days": 22,
+          "yieldSumPct": 43.553,
+          "auctionDate": "2025-12-02",
+          "bids100mYen": 70397.0,
+          "accepted100mYen": 19602.0
+        },
+        {
+          "month": "2026-01",
+          "days": 19,
+          "yieldSumPct": 41.849,
+          "auctionDate": "2026-01-06",
+          "bids100mYen": 64702.0,
+          "accepted100mYen": 19585.0
+        },
+        {
+          "month": "2026-02",
+          "days": 18,
+          "yieldSumPct": 39.565,
+          "auctionDate": "2026-02-03",
+          "bids100mYen": 60166.0,
+          "accepted100mYen": 19925.0
+        },
+        {
+          "month": "2026-03",
+          "days": 21,
+          "yieldSumPct": 47.104,
+          "auctionDate": "2026-03-03",
+          "bids100mYen": 66239.0,
+          "accepted100mYen": 20046.0
+        }
+      ]
+    }
+  ]
+}

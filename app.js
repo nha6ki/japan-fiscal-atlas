@@ -56,7 +56,7 @@ function addStudyNavigation() {
 function showArchive() {
  const entries=atlasEnglish ? [["#domains","Annual forecasts by subject","Compare forecasts with budgets and plans across eight indicators."],["#monthly-tax","Monthly tax forecasts","Track estimates of full-year general-account tax and stamp revenue."],["#tax-decisions","Tax revenue and budget risk","Explore how often monthly data signalled a material budget miss."],["#outlook","Medium-term fiscal outlook","Compare tax revenue and interest projections one to three years ahead."]]:
  [["#domains","分野別の年度予測","8分野の当初予算・計画と統計的な補正を比較。"],["#monthly-tax","月次税収と年度の着地","毎月の収納実績から一般会計税収の着地を試算。"],["#tax-decisions","税収の上振れ・下振れリスク","過去の決算で予算差の判定と試算範囲を検証。"],["#outlook","財政の中期見通し","税収・利払費の1〜3年度先の試算を比較。"]];
- app.innerHTML=`<h1>${atlasEnglish?"Research archive":"過去の研究・予測"}</h1><p>${atlasEnglish?"These studies use the dates, vintages and forecast periods given in each analysis. The main atlas reports the General Account’s final results.":"従来の予測研究を、公表当時の対象年度・資料とともに掲載しています。一般会計の確定した金額は「財政の全体像」で確認できます。"}</p><div class="atlas-entry-grid">${entries.map(([url,name,description])=>`<a href="${url}"><strong>${name}</strong><span>${description}</span></a>`).join("")}</div>`;
+ app.innerHTML=`<h1>${atlasEnglish?"Research archive":"研究アーカイブ"}</h1><p>${atlasEnglish?"These studies use the dates, vintages and forecast periods given in each analysis. The main atlas reports the General Account’s final results.":"従来の予測研究を、公表当時の対象年度・資料とともに掲載しています。一般会計の確定した金額は「財政の全体像」で確認できます。"}</p><div class="atlas-entry-grid">${entries.map(([url,name,description])=>`<a href="${url}"><strong>${name}</strong><span>${description}</span></a>`).join("")}</div>`;
 }
 
 function loadLegacy() {
@@ -80,6 +80,27 @@ function legacyRenderers() {
  : {corporate:showCorporate,jra:showJra,pension:showPension,allocation:showAllocation,filp:showFilp,debt:showDebt,fx:showFx,patent:showPatent,domains:showAnnual,outlook:showOutlook,"monthly-tax":showMonthlyTax,"tax-decisions":showTaxDecisions};
 }
 
+function updateLanguageLink() {
+  const edition = atlasEnglish ? "../" : "en/";
+  document.querySelector(".atlas-language").href = edition + location.search + (location.hash || "#home");
+}
+
+// Save the chosen controls in the URL so a comparison can be shared or opened in the other edition.
+app.addEventListener("change", event => {
+  const control = event.target.closest(".acct-controls select");
+  if (!control) return;
+  const url = new URL(location.href);
+  url.searchParams.set(control.name, control.value);
+  history.replaceState(history.state, "", url);
+  updateLanguageLink();
+});
+
+document.querySelector(".skip-link").addEventListener("click", event => {
+  event.preventDefault();
+  app.focus();
+  app.scrollIntoView();
+});
+
 async function navigate(event) {
  const token=++navigationCount;
  overflowObserver.disconnect();
@@ -88,13 +109,19 @@ async function navigate(event) {
  const old=legacyPages.includes(raw);
  const route=["annual","topics"].includes(raw)?"domains":old||["compare","explore","archive"].includes(raw)?raw:"home";
  document.body.dataset.view=old?(route==="domains"?"annual":["outlook","monthly-tax","tax-decisions"].includes(route)?route:"study"):route==="archive"?"archive":"accounts";
- document.querySelector(".atlas-language").href=(atlasEnglish?"../":"en/")+(hash||"#home");
+ updateLanguageLink();
+ const archiveLink = document.querySelector(".archive-link");
+ if (old || route === "archive") archiveLink.setAttribute("aria-current", old ? "location" : "page");
+ else archiveLink.removeAttribute("aria-current");
  document.querySelectorAll(".accounts-nav a").forEach(a=>{if(a.hash==="#"+route)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
  const archiveNotice=document.querySelector(".archived-notice");
  if(archiveNotice)archiveNotice.remove();
  if(old) {
    const notice=document.createElement("div");notice.className="archived-notice";
-   notice.innerHTML=`<a href="#archive">${atlasEnglish?"Research archive":"過去の研究・予測"}</a> · ${atlasEnglish?"Historical forecast study":"公開時点の予測研究"}`;
+   notice.innerHTML=`<a href="#archive">${atlasEnglish?"Research archive":"研究アーカイブ"}</a> · ${atlasEnglish?"Historical forecast study":"公開時点の予測研究"}`;
+   if (document.body.dataset.view === "study") {
+     notice.innerHTML = `<a href="#archive">${atlasEnglish ? "Research archive" : "研究アーカイブ"}</a><span aria-hidden="true"> / </span><a href="#domains">${atlasEnglish ? "Annual forecasts" : "分野別の年度予測"}</a>`;
+   }
    app.before(notice);
    app.innerHTML=`<p role="status">${atlasEnglish?"Loading study…":"研究資料を読み込んでいます。"}</p>`;
    try {
@@ -105,7 +132,7 @@ async function navigate(event) {
      if(document.body.dataset.view==="study")addStudyNavigation();
    } catch {
      if(token!==navigationCount)return;
-     app.innerHTML=`<h1>${atlasEnglish?"Research archive":"過去の研究・予測"}</h1><button type="button">${atlasEnglish?"Reload study":"再読み込み"}</button>`;
+     app.innerHTML=`<h1>${atlasEnglish?"Research archive":"研究アーカイブ"}</h1><button type="button">${atlasEnglish?"Reload study":"再読み込み"}</button>`;
      app.querySelector("button").onclick=()=>navigate();
    }
  } else if(route==="archive")showArchive();else await showAccounts(route);

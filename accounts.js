@@ -31,14 +31,23 @@
   let request;
 
   function table(caption, headers, rows, name=""){
-    return `<div class="acct-scroll" role="region" aria-label="${esc(caption)}" tabindex="0"><table class="acct-table ${name}"><caption>${caption}</caption><thead><tr>${headers.map(x=>`<th scope="col">${x}</th>`).join("")}</tr></thead><tbody>${rows.map(([key,...rest])=>`<tr><th scope="row">${key}</th>${rest.map(v=>`<td>${v}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+    return `<div class="acct-scroll" role="region" aria-label="${esc(caption)}" tabindex="0"><table class="acct-table ${name}" role="table"><caption>${caption}</caption><thead role="rowgroup"><tr role="row">${headers.map(x=>`<th role="columnheader" scope="col">${x}</th>`).join("")}</tr></thead><tbody role="rowgroup">${rows.map(([key,...rest])=>`<tr role="row"><th role="rowheader" scope="row">${key}</th>${rest.map((v,i)=>`<td role="cell"><span class="cell-label" aria-hidden="true">${headers[i+1]}</span>${v}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
   }
   function select(id,label,opts,value){
-    return `<label class="acct-select" for="${id}">${label}<select id="${id}">${opts.map(([v,n])=>`<option value="${v}"${String(v)===String(value)?" selected":""}>${n}</option>`).join("")}</select></label>`;
+    const name = id.slice("acct-".length);
+    const saved = new URLSearchParams(location.search).get(name);
+    if (opts.some(([key]) => String(key) === saved)) value = saved;
+    return `<label class="acct-select" for="${id}">${label}<select id="${id}" name="${name}">${opts.map(([v,n])=>`<option value="${v}"${String(v)===String(value)?" selected":""}>${n}</option>`).join("")}</select></label>`;
+  }
+  function analysisLink(route, parameters, text) {
+    const url = new URL(location.href);
+    url.hash = route;
+    Object.entries(parameters).forEach(([name,value]) => url.searchParams.set(name, value));
+    return `<a class="acct-related" href="${esc(url.search + url.hash)}">${text}<span aria-hidden="true"> →</span></a>`;
   }
   function sources(records){
     const years = [...new Map(records.map(r=>[r.year,r])).values()];
-    return `<section class="acct-sources"><h2>${t("出典と金額の読み方","Sources and definitions")}</h2>${years.map(r=>`<div><strong>${fy(r.year)}</strong><ul>${r.sources.map(s=>`<li>${formatLink(s)}</li>`).join("")}</ul></div>`).join("")}
+    return `<section class="acct-sources"><h2>${t("出典と金額の読み方","Sources and definitions")}</h2>${years.map(r=>`<details><summary>${fy(r.year)}${t("の原資料"," source documents")}</summary><ul>${r.sources.map(s=>`<li>${formatLink(s)}</li>`).join("")}</ul></details>`).join("")}
       <p>${t("一般会計の歳入には公債金と前年度剰余金受入などが含まれます。差引額は歳入合計から歳出合計を引いた会計上の額です。この差引額と決算の純剰余金は区別されます。「地方交付税交付金等」には地方特例交付金を含み、国債費には債務償還費と利払い等を含みます。","General-account revenue includes government bond proceeds and receipts from the preceding year’s surplus. The closing balance is total revenue less total expenditure. The closing balance and the net surplus are separate measures. Local allocation tax grants and related transfers include special grants to local governments. National debt service includes debt redemption and interest-related costs.")}</p>
       <p>${t("原表の金額を億円単位に四捨五入し、その値から「その他」と歳入歳出差引額を計算しています。原表の円単位で求めた差額とは端数の違いが生じます。兆円表示は小数第2位までです。","Source amounts are rounded to the nearest ¥100 million before calculating other revenue, other expenditure and the closing balance. Differences calculated from the original yen amounts may therefore vary slightly. Trillion-yen figures are displayed to two decimal places.")}</p><a href="${english?"../":""}accounts.json" download="accounts.json">${t("全年度の集計データ（JSON）","Download all years (JSON)")}</a></section>`;
   }
@@ -47,6 +56,16 @@
     const share = k => 100*record[k]/total;
     const rows = keys.map(k=>`<li><span class="acct-swatch acct-${k}" aria-hidden="true"></span><span>${labels[k]}</span><b>${mode==="share"?share(k).toFixed(1)+"%":money(record[k])}</b></li>`).join("");
     return `<section class="acct-mix"><h3>${heading}</h3><div class="acct-stack" aria-hidden="true">${keys.map(k=>`<i class="acct-${k}" style="width:${Math.max(0,share(k))}%"></i>`).join("")}</div><ul>${rows}</ul></section>`;
+  }
+  function historicalTrend(years) {
+    const ceiling = Math.ceil(Math.max(...years.flatMap(({actual}) => [actual.revenue, actual.spending])) / 500000) * 500000;
+    const bars = years.map(({year, actual}) => `<div class="trend-pair"><i style="height:${100 * actual.revenue / ceiling}%"></i><i style="height:${100 * actual.spending / ceiling}%"></i></div>`).join("");
+    const headers = [t("年度","Fiscal year"),labels.revenue,labels.spending];
+    return `<figure class="acct-trend"><figcaption>${t("歳入と歳出の推移（兆円）","Revenue and expenditure (¥tn)")}</figcaption>
+      <div class="trend-key"><span>${t("歳入","Revenue")}</span><span>${t("歳出","Expenditure")}</span></div>
+      <div class="trend-plot" aria-hidden="true"><div class="trend-scale"><span>${ceiling / 10000}</span><span>${ceiling / 20000}</span><span>0</span></div><div class="trend-bars">${bars}</div></div>
+      <div class="trend-period"><span>${fy(years[0].year)}</span><span>${fy(years.at(-1).year)}</span></div>
+      <details><summary>${t("年度別の数値","View annual figures")}</summary>${table(unit,headers,years.map(({year,actual}) => [fy(year),money(actual.revenue),money(actual.spending)]),"trend-table")}</details></figure>`;
   }
   function biggest(a,b,keys){
     return keys.reduce((best,k)=>Math.abs(a[k]-b[k])>Math.abs(a[best]-b[best])?k:best);
@@ -68,9 +87,11 @@
         <div class="acct-changes">${headlines.map(([h,k,v])=>`<div><span>${h}</span><strong>${signed(v)}<small>${tr}</small></strong><p>${k}</p></div>`).join("")}</div><a href="#compare">${t("ほかの年度・項目も比べる","Compare other years and categories")}</a></section>`;
     }
     host.innerHTML=`<p class="acct-lead">${t("国はどこから資金を得て、何に使ったのか。直近の一般会計決算から、歳入・歳出と借入の関係をたどります。","Where did Japan’s central government obtain its funds, and what did it spend them on? Follow the flows through the latest general-account settlement.")}</p>
-      <section class="acct-sheet"><h2>${fy(current.year)}${t("の決算"," final accounts")}</h2>
-      <div class="acct-totals">${["revenue","spending","balance"].map(k=>`<div><span>${labels[k]}</span><strong>${money(r[k])}<small>${tr}</small></strong></div>`).join("")}</div>
-      <div class="acct-controls">${select("acct-display",t("内訳の表示","Show composition as"),[["amount",t("金額（兆円）","Amount (¥tn)")],["share",t("構成比（%）","Share (%)")]],"amount")}</div>
+      <div class="account-snapshot"><section class="snapshot-values"><h2>${fy(current.year)}${t("の決算"," final accounts")}</h2>
+      <div class="acct-totals">${["revenue","spending","balance"].map(k=>`<div><span>${labels[k]}</span><strong>${money(r[k])}<small>${tr}</small></strong></div>`).join("")}</div></section>
+      ${historicalTrend(years)}</div>
+      <section class="acct-composition"><div class="composition-heading"><h2>${t("歳入と歳出の内訳","Composition of the accounts")}</h2>
+      <div class="acct-controls">${select("acct-display",t("内訳の表示","Show as"),[["amount",t("金額（兆円）","Amount (¥tn)")],["share",t("構成比（%）","Share (%)")]],"amount")}</div></div>
       <div class="acct-mixes" id="acct-mixes"></div></section>
       ${changes}
       <section class="acct-question"><h2>${t("税収が増えた年、公債金はどう動いたか","When tax receipts rose, what happened to borrowing?")}</h2><p>${t("2年度の歳出、税収以外の歳入、歳入歳出差引額から、公債金が動いた額をたどります。","Trace the change in bond proceeds through spending, other revenue and the closing balance for a pair of fiscal years.")}</p><a href="#explore">${t("年度別の増減を見る","Explore the year-by-year changes")}</a></section>${sources([current,...(prior?[prior]:[])])}`;
@@ -82,7 +103,7 @@
     const byYear=new Map(years.map(r=>[r.year,r]));
     const opts=years.slice().reverse().map(r=>[r.year,fy(r.year)]);
     host.innerHTML=`<p class="acct-lead">${t("二つの年度の決算を比べるか、同じ年度の当初予算と決算を比べます。金額の差を、歳入・歳出の項目別に確認できます。","Compare two fiscal years at settlement, or compare the enacted initial budget with the outturn for a single year. Inspect the difference for each revenue and spending category.")}</p>
-      <div class="acct-controls">${select("acct-basis",t("比較方法","Comparison"),[["years",t("決算と決算","Outturn against outturn")],["budget",t("当初予算と決算","Initial budget against outturn")]],"years")}
+      <div class="acct-controls comparison-controls">${select("acct-basis",t("比較方法","Comparison"),[["years",t("決算と決算","Outturn against outturn")],["budget",t("当初予算と決算","Initial budget against outturn")]],"years")}
       ${select("acct-from",t("比較元","From"),opts,previous.year)}${select("acct-to",t("対象年度","Selected year"),opts,current.year)}${select("acct-units",t("金額表示","Display units"),[["tn",t("兆円","Trillions of yen")],["hm",t("億円","Hundreds of millions of yen")]],"tn")}</div><div id="acct-comparison"></div>`;
     function update(){
       const budget=host.querySelector("#acct-basis").value==="budget";
@@ -97,8 +118,11 @@
       const captions=[fy(a.year)+" "+(budget?t("当初予算","initial budget"):t("決算","outturn")),fy(b.year)+" "+t("決算","outturn")];
       const rows=allKeys.map(k=>[labels[k],fmt(aa[k]),fmt(bb[k]),signed(bb[k]-aa[k],fmt)]);
       const movement=bb.bonds-aa.bonds;
+      const related = !budget && b.year === a.year + 1
+        ? analysisLink("explore", {"detail-year": b.year}, t("この2年度の公債金の増減を分解する","Trace the change in bond proceeds for these years"))
+        : "";
       host.querySelector("#acct-comparison").innerHTML=`<section class="acct-section"><h2>${captions.join(t(" と "," and "))}</h2><p>${t(`対象年度の公債金は${money(bb.bonds)}兆円で、比較元との差は${signed(movement)}兆円です。`,`Bond proceeds in the selected outturn were ¥${money(bb.bonds)}tn, a change of ${signed(movement)} trillion yen from the comparison figure.`)}</p>
-        ${table(exact?unit100:unit,[t("項目","Category"),...captions,t("差額","Difference")],rows,"acct-compare-table")}</section>${sources([a,b])}`;
+        ${table(exact?unit100:unit,[t("項目","Category"),...captions,t("差額","Difference")],rows,"acct-compare-table")}${related}</section>${sources([a,b])}`;
     }
     host.querySelectorAll("select").forEach(s=>s.addEventListener("change",update));
     update();
@@ -119,10 +143,10 @@
     const taxUp=records.filter(s=>s.delta.tax>0);
     const bothUp=taxUp.filter(s=>s.delta.bonds>0).length;
     host.innerHTML=`<p class="acct-lead">${t("税収が伸びた年に、国は国債による資金調達を減らしたのか。一般会計に入った公債金と税収を前年の決算と比べます。","When tax receipts increased, did the government borrow less? Compare taxes and bond proceeds recorded in the General Account with the preceding fiscal year.")}</p>
-      <section class="acct-sheet"><h2>${t("税収増と公債金増は重なったか","Did higher tax receipts coincide with more borrowing?")}</h2>
+      <section class="acct-sheet acct-answer"><h2>${fy(years[0].year)}–${fy(years.at(-1).year)}${t("の比較結果"," results")}</h2>
       <p class="acct-finding">${t(`${records.length}組の前年比較で税収が増えたのは${taxUp.length}年度。そのうち、公債金も増えたのは${bothUp}年度です。`,`Of ${records.length} year-on-year comparisons, tax receipts rose in ${taxUp.length}. Bond proceeds also rose in ${bothUp} of those years.`)}</p>
-      ${table(unit,[t("年度","FY"),t("税収の増減","Tax change"),t("公債金の増減","Bond proceeds change"),t("増減の向き","Direction of change")],records.map(({r,delta})=>[fy(r.year),signed(delta.tax),signed(delta.bonds),relation(delta.tax,delta.bonds)]))}
-      </section><div class="acct-controls">${select("acct-detail-year",t("内訳を見る年度","Examine one fiscal year"),comparable.slice().reverse().map(r=>[r.year,fy(r.year)]),comparable.at(-1).year)}</div><div id="acct-breakdown"></div>`;
+
+      </section><div class="acct-controls">${select("acct-detail-year",t("内訳を見る年度","Examine one fiscal year"),comparable.slice().reverse().map(r=>[r.year,fy(r.year)]),comparable.at(-1).year)}</div><div id="acct-breakdown"></div><section class="acct-section"><h2>${t("年度別の増減","Year-by-year changes")}</h2>${table(unit,[t("年度","FY"),t("税収の増減","Tax change"),t("公債金の増減","Bond proceeds change"),t("増減の向き","Direction of change")],records.map(({r,delta})=>[fy(r.year),signed(delta.tax),signed(delta.bonds),relation(delta.tax,delta.bonds)]))}</section><div id="acct-detail-sources"></div>`;
     function detail(){
       const {r,delta}=records.find(item=>item.r.year===+host.querySelector("#acct-detail-year").value);
       const keys=[["spending",1],["balance",1],["tax",-1],["otherRevenue",-1]];
@@ -145,7 +169,8 @@
         <p>${reading}</p>
         <p>${t("税収やその他歳入の増加はマイナス寄与、歳出や差引額の増加はプラス寄与です。この分解が示すのは決算の金額のつながりです。発行に関する政策判断の理由は予算説明等と合わせて読む必要があります。","Higher tax receipts or other revenue contribute negatively. Higher expenditure or a larger closing balance contributes positively. This reconciliation explains how the recorded amounts fit together. Budget documents provide the policy context for borrowing decisions.")}</p>
         <p>${t("ここでいう公債金は一般会計の歳入項目です。借換債の発行を含む国債発行総額は別の集計です。","Bond proceeds here are a General Account revenue item. Total government bond issuance, which also includes refunding bonds, is a separate measure.")}</p>
-        </section>${sources([byYear.get(r.year-1),r])}`;
+        ${analysisLink("compare", {basis:"years", from:r.year-1, to:r.year}, t("この2年度の歳入・歳出を比較する","Compare revenue and expenditure for these years"))}</section>`;
+      host.querySelector("#acct-detail-sources").innerHTML = sources([byYear.get(r.year-1), r]);
     }
     host.querySelector("#acct-detail-year").addEventListener("change",detail);detail();
   }

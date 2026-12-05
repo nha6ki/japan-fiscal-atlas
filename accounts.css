@@ -70,3 +70,120 @@
   .acct-table {font-size:.86rem}
   .acct-mix {padding:.8rem}
 }
+
+/* Shared publication frame */
+:root { --frame: 1080px; --deep-green: #173f3b; --rule: #c5d2c9; }
+body { margin: 0; }
+body main, .accounts-nav, .accounts-header .masthead, .accounts-footer, .archived-notice {
+  width: min(calc(100% - 40px), var(--frame));
+  margin-inline: auto;
+}
+body main { padding-block: clamp(1.65rem, 3.8vw, 3.25rem) 3.5rem; }
+.accounts-header { border-top: 4px solid var(--deep-green); }
+.accounts-header .masthead { min-height: 3.7rem; }
+.mast-tools { display: flex; align-items: center; gap: 1.15rem; }
+.mast-tools a { display: inline-flex; align-items: center; min-height: 44px; font-size: .88rem; }
+.archive-link { color: var(--muted); }
+.archive-link[aria-current] { color: var(--blue); font-weight: 700; text-decoration: underline; }
+.accounts-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.accounts-nav a:hover, .archive-link:hover, .footer-brand:hover { text-decoration: underline; }
+.accounts-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .35rem 1rem; }
+.accounts-footer a { display: inline-flex; align-items: center; min-height: 44px; }
+.footer-brand { color: var(--ink); font: 650 1.1rem var(--display); text-decoration: none; }
+.archived-notice { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .5rem; }
+.archived-notice + main { padding-top: 1.1rem; }
+.skip-link { position: fixed; z-index: 20; inset: .4rem auto auto .5rem; padding: .45rem .9rem; background: white; transform: translateY(-160%); }
+.skip-link:focus { transform: translateY(0); }
+#app:focus:not(:focus-visible) { outline: none; }
+.acct-root h1, body[data-view="archive"] main h1 { font-size: clamp(2.15rem, 4.2vw, 3.7rem); line-height: 1.23; letter-spacing: -.025em; }
+.acct-root .acct-lead { color: #405752; max-width: 53rem; margin: .8rem 0 1.6rem; }
+.atlas-entry-grid a { position: relative; padding-right: 2.2rem; }
+.atlas-entry-grid a::after { content: "→"; position: absolute; right: .75rem; top: 1rem; color: var(--blue); }
+.acct-controls select { appearance: auto; min-height: 44px; font-size: 1rem; padding: .4rem .65rem; }
+.section-nav select, .risk-controls select { min-height: 44px; }
+.comparison-controls {
+  padding: 1rem 1.25rem; background: #edf3ee; border: 1px solid var(--acct-line);
+  border-radius: 4px; gap: .65rem 1rem;
+}
+.acct-select { line-height: 1.5; }
+.acct-select select { margin-top: .22rem; }
+.acct-sources details { background: transparent; margin: 0; padding: 0; border-top: 0; border-bottom: 1px solid var(--rule); }
+.acct-sources summary, .acct-trend summary { padding-block: .65rem; min-height: 44px; }
+.acct-sources ul { display: grid; margin: 0 0 .85rem 1.2rem; }
+.acct-related { display: inline-flex; gap: .45em; align-items: center; min-height: 44px; margin-top: .65rem; font-weight: 650; }
+.acct-table { max-width: none; }
+.acct-table .cell-label { display: none; }
+
+/* The latest settlement and the historical chart use the same yen unit. */
+.account-snapshot {
+  display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(1.25rem, 4vw, 3.25rem);
+  background: var(--deep-green); color: white;
+  border-radius: 5px; padding: clamp(1.25rem, 3vw, 2.15rem);
+}
+.snapshot-values h2, .acct-trend figcaption { margin: 0; color: #fff; font: 650 clamp(1.1rem, 2vw, 1.45rem)/1.45 var(--display); }
+.snapshot-values .acct-totals { display: block; margin: .7rem 0 0; }
+.snapshot-values .acct-totals > div { display: flex; align-items: baseline; justify-content: space-between; gap: .8rem; border: 0; border-top: 1px solid #58756d; padding: .48rem 0; }
+.snapshot-values .acct-totals span { color: #edf5ee; }
+.snapshot-values .acct-totals strong { white-space: nowrap; font-size: clamp(1.7rem, 3.35vw, 2.65rem); color: white; }
+.snapshot-values .acct-totals small { color: #cae3d7; font-size: .8rem; }
+.acct-trend { margin: 0; min-width: 0; }
+.trend-key { display: flex; flex-wrap: wrap; gap: 1rem; font-size: .82rem; margin: .35rem 0 .55rem; }
+.trend-key span::before { content: ""; display: inline-block; width: .6rem; height: .6rem; margin-right: .35rem; background: #a6dbbd; }
+.trend-key span + span::before { background: #ecc382; }
+.trend-plot { display: grid; grid-template-columns: 2.45em 1fr; height: 7rem; }
+.trend-scale { display: flex; justify-content: space-between; flex-direction: column; font: .75rem/1 system-ui,sans-serif; color: #d8e8df; }
+.trend-bars { display: flex; align-items: end; gap: 2.4%; padding-inline: 1%; background: linear-gradient(to bottom, #638278 1px, transparent 1px, transparent 49.5%, #638278 50%, transparent 50.8%); border-bottom: 1px solid #88a298; }
+.trend-pair { flex: 1; height: 100%; display: flex; align-items: end; justify-content: center; gap: 1px; }
+.trend-pair i { width: 45%; max-width: .8rem; background: #a6dbbd; }
+.trend-pair i + i { background: #ecc382; }
+.trend-period { display: flex; justify-content: space-between; margin: .2rem 0 0 2.9em; color: #d8e8df; font-size: .76rem; }
+.acct-trend details { background: transparent; border-top: 1px solid #638278; padding: 0; margin: .35rem 0 0; }
+.acct-trend summary { color: #edf5ee; font-size: .87rem; }
+.acct-trend .acct-scroll { color: var(--ink); background: #fafbf8; padding: .6rem; }
+.acct-composition { margin-top: 1.6rem; }
+.composition-heading { display: flex; align-items: end; justify-content: space-between; gap: .75rem; margin: 0 0 .85rem; }
+.composition-heading h2 { margin: 0; }
+.composition-heading .acct-controls { margin: 0; }
+.acct-mixes { gap: 1rem; }
+.acct-mix { border: 1px solid var(--rule); border-radius: 4px; padding: 1rem 1.2rem; }
+.acct-stack { height: .7rem; margin-top: .5rem; }
+.acct-answer { border-radius: 3px; }
+.acct-answer h2 { font: 650 .92rem/1.6 system-ui,sans-serif; color: var(--blue); }
+.acct-answer .acct-finding { margin: .5rem 0 0; font: 600 clamp(1.12rem, 2vw, 1.55rem)/1.6 var(--display); }
+@media (max-width: 700px) {
+  body main, .accounts-header .masthead, .accounts-nav, .accounts-footer, .archived-notice { width: calc(100% - 32px); }
+  .account-snapshot { grid-template-columns: minmax(0,1fr); }
+  .acct-root .acct-lead { margin-bottom: 1.1rem; }
+  .accounts-header .masthead { padding-block: .2rem; }
+  .mast-tools { gap: .65rem; }
+  .accounts-nav { gap: clamp(.7rem, 3.6vw, 1.6rem); }
+  .acct-trend .trend-plot { height: 6rem; }
+  .composition-heading { align-items: baseline; flex-wrap: wrap; }
+  .comparison-controls { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); padding: .85rem; }
+  .comparison-controls label:first-child { grid-column: 1/-1; }
+  .acct-controls select { padding-inline: .4rem; }
+}
+@media (max-width: 580px) {
+  .trend-table { table-layout: fixed; }
+  .trend-table :is(th, td) { padding: .32rem .18rem; white-space: normal; overflow-wrap: anywhere; }
+  .acct-table:not(.trend-table) { display: block; }
+  .acct-table:not(.trend-table) caption, .acct-table:not(.trend-table) tbody { display: block; text-align: left; }
+  .acct-table:not(.trend-table) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .acct-table:not(.trend-table) tbody tr {
+    display: grid; grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: .35rem .4rem; padding: .65rem .55rem; border-bottom: 1px solid var(--rule);
+  }
+  .acct-table:not(.trend-table) tbody th { grid-column: 1/-1; }
+  .acct-table:not(.trend-table) td, .acct-table:not(.trend-table) tbody th {
+    border: 0; padding: 0; text-align: left; overflow-wrap: anywhere; white-space: normal;
+  }
+  .acct-table .cell-label { display: block; font-size: .75rem; line-height: 1.35; color: #465b55; font-weight: 500; }
+  .acct-table:not(.trend-table) td { display: flex; flex-direction: column; justify-content: space-between; gap: .15rem; }
+}
+@media (max-width: 420px) {
+  .accounts-header .brand { font-size: 1rem; gap: .4rem; }
+  .accounts-header .brandmark { transform: scale(.82); transform-origin: left center; margin-right: -.2rem; }
+  .mast-tools { gap: .55rem; }
+  .mast-tools a { font-size: .79rem; }
+  .accounts-nav a { font-size: .88rem; }
+}

@@ -1,0 +1,594 @@
+{
+  "unit": "100 million yen",
+  "years": [
+    {
+      "year": 2016,
+      "budget": {
+        "spending": 967218,
+        "social": 319738,
+        "local": 152811,
+        "debt": 236121,
+        "revenue": 967218,
+        "tax": 576040,
+        "bonds": 344320,
+        "otherRevenue": 46858,
+        "otherSpending": 258548,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 975418,
+        "social": 322082,
+        "local": 153393,
+        "debt": 220856,
+        "revenue": 1027740,
+        "tax": 554686,
+        "bonds": 380346,
+        "otherRevenue": 92708,
+        "otherSpending": 279087,
+        "balance": 52322
+      },
+      "sources": [
+        {
+          "ja": "2016年度 当初予算の規模・歳出内訳（財政統計第19表②・平成28）",
+          "en": "FY2016 initial budget and spending by function (Fiscal Statistics, Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "当初予算の税収（一般会計税収の予算額と決算額の推移）",
+          "en": "Initial tax and stamp revenue (MOF historical series)",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        },
+        {
+          "ja": "当初予算の公債金（会計検査院・図表27）",
+          "en": "Initial government bond receipts (Board of Audit, Table 27)",
+          "url": "https://report.jbaudit.go.jp/org/r05/2023-r05-0546-0.htm"
+        },
+        {
+          "ja": "2016年度 歳入決算の内訳（財政統計第4表）",
+          "en": "Final revenue by source (Fiscal Statistics, Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "2016年度 歳出決算の内訳（財政統計第20表・平成28）",
+          "en": "Final spending by function (Fiscal Statistics, Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "予算・決算の歳入歳出総額（財政統計第1表）",
+          "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "budget": {
+        "spending": 974547,
+        "social": 324735,
+        "local": 155671,
+        "debt": 235285,
+        "revenue": 974547,
+        "tax": 577120,
+        "bonds": 343698,
+        "otherRevenue": 53729,
+        "otherSpending": 258856,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 981156,
+        "social": 325211,
+        "local": 155671,
+        "debt": 225208,
+        "revenue": 1036440,
+        "tax": 587875,
+        "bonds": 335546,
+        "otherRevenue": 113019,
+        "otherSpending": 275066,
+        "balance": 55284
+      },
+      "sources": [
+        {
+          "ja": "2017年度 当初予算の規模・歳出内訳（財政統計第19表②・平成29）",
+          "en": "FY2017 initial budget and spending by function (Fiscal Statistics, Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "当初予算の税収（一般会計税収の予算額と決算額の推移）",
+          "en": "Initial tax and stamp revenue (MOF historical series)",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        },
+        {
+          "ja": "当初予算の公債金（国債発行額の推移・建設国債と特例国債の小計）",
+          "en": "Initial government bond receipts (MOF, construction and special deficit-financing bonds)",
+          "url": "https://www.mof.go.jp/jgbs/reference/appendix/hakkou01.pdf"
+        },
+        {
+          "ja": "2017年度 歳入決算の内訳（財政統計第4表）",
+          "en": "Final revenue by source (Fiscal Statistics, Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "2017年度 歳出決算の内訳（財政統計第20表・平成29）",
+          "en": "Final spending by function (Fiscal Statistics, Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "予算・決算の歳入歳出総額（財政統計第1表）",
+          "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "budget": {
+        "spending": 977128,
+        "social": 329732,
+        "local": 155150,
+        "debt": 233020,
+        "revenue": 977128,
+        "tax": 590790,
+        "bonds": 336922,
+        "otherRevenue": 49416,
+        "otherSpending": 259226,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 989747,
+        "social": 325691,
+        "local": 160258,
+        "debt": 225286,
+        "revenue": 1056974,
+        "tax": 603564,
+        "bonds": 343954,
+        "otherRevenue": 109456,
+        "otherSpending": 278512,
+        "balance": 67227
+      },
+      "sources": [
+        {
+          "ja": "2018年度 当初予算の規模・歳出内訳（財政統計第19表②・平成30）",
+          "en": "FY2018 initial budget and spending by function (Fiscal Statistics, Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "当初予算の税収（一般会計税収の予算額と決算額の推移）",
+          "en": "Initial tax and stamp revenue (MOF historical series)",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        },
+        {
+          "ja": "当初予算の公債金（国債発行額の推移・建設国債と特例国債の小計）",
+          "en": "Initial government bond receipts (MOF, construction and special deficit-financing bonds)",
+          "url": "https://www.mof.go.jp/jgbs/reference/appendix/hakkou01.pdf"
+        },
+        {
+          "ja": "2018年度 歳入決算の内訳（財政統計第4表）",
+          "en": "Final revenue by source (Fiscal Statistics, Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "2018年度 歳出決算の内訳（財政統計第20表・平成30）",
+          "en": "Final spending by function (Fiscal Statistics, Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "予算・決算の歳入歳出総額（財政統計第1表）",
+          "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "budget": {
+        "spending": 1014571,
+        "social": 340593,
+        "local": 159850,
+        "debt": 235082,
+        "revenue": 1014571,
+        "tax": 624950,
+        "bonds": 326605,
+        "otherRevenue": 63016,
+        "otherSpending": 279046,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 1013665,
+        "social": 335007,
+        "local": 160324,
+        "debt": 222857,
+        "revenue": 1091624,
+        "tax": 584415,
+        "bonds": 365819,
+        "otherRevenue": 141390,
+        "otherSpending": 295477,
+        "balance": 77959
+      },
+      "sources": [
+        {
+          "ja": "2019年度 当初予算の規模・歳出内訳（財政統計第19表②・令和元）",
+          "en": "FY2019 initial budget and spending by function (Fiscal Statistics, Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "当初予算の税収（一般会計税収の予算額と決算額の推移）",
+          "en": "Initial tax and stamp revenue (MOF historical series)",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        },
+        {
+          "ja": "当初予算の公債金（国債発行額の推移・建設国債と特例国債の小計）",
+          "en": "Initial government bond receipts (MOF, construction and special deficit-financing bonds)",
+          "url": "https://www.mof.go.jp/jgbs/reference/appendix/hakkou01.pdf"
+        },
+        {
+          "ja": "2019年度 歳入決算の内訳（財政統計第4表）",
+          "en": "Final revenue by source (Fiscal Statistics, Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "2019年度 歳出決算の内訳（財政統計第20表・令和元）",
+          "en": "Final spending by function (Fiscal Statistics, Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "予算・決算の歳入歳出総額（財政統計第1表）",
+          "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "budget": {
+        "spending": 1026580,
+        "social": 358608,
+        "local": 158093,
+        "debt": 233515,
+        "revenue": 1026580,
+        "tax": 635130,
+        "bonds": 325562,
+        "otherRevenue": 65888,
+        "otherSpending": 276364,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 1475974,
+        "social": 429979,
+        "local": 162562,
+        "debt": 223256,
+        "revenue": 1845788,
+        "tax": 608216,
+        "bonds": 1085539,
+        "otherRevenue": 152033,
+        "otherSpending": 660177,
+        "balance": 369814
+      },
+      "sources": [
+        {
+          "ja": "2020年度 当初予算の規模・歳出内訳（財政統計第19表②・令和2）",
+          "en": "FY2020 initial budget and spending by function (Fiscal Statistics, Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "当初予算の税収（一般会計税収の予算額と決算額の推移）",
+          "en": "Initial tax and stamp revenue (MOF historical series)",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        },
+        {
+          "ja": "当初予算の公債金（国債発行額の推移・建設国債と特例国債の小計）",
+          "en": "Initial government bond receipts (MOF, construction and special deficit-financing bonds)",
+          "url": "https://www.mof.go.jp/jgbs/reference/appendix/hakkou01.pdf"
+        },
+        {
+          "ja": "2020年度 歳入決算の内訳（財政統計第4表）",
+          "en": "Final revenue by source (Fiscal Statistics, Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "2020年度 歳出決算の内訳（財政統計第20表・令和2）",
+          "en": "Final spending by function (Fiscal Statistics, Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "予算・決算の歳入歳出総額（財政統計第1表）",
+          "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "budget": {
+        "spending": 1066097,
+        "social": 358421,
+        "local": 159489,
+        "debt": 237588,
+        "revenue": 1066097,
+        "tax": 574480,
+        "bonds": 435970,
+        "otherRevenue": 55647,
+        "otherSpending": 310599,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 1446495,
+        "social": 501610,
+        "local": 195576,
+        "debt": 245893,
+        "revenue": 1694031,
+        "tax": 670379,
+        "bonds": 576550,
+        "otherRevenue": 447102,
+        "otherSpending": 503416,
+        "balance": 247536
+      },
+      "sources": [
+        {
+          "ja": "2021年度 当初予算の規模・歳出内訳（財政統計第19表②・令和3）",
+          "en": "FY2021 initial budget and spending by function (Fiscal Statistics, Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "当初予算の税収（一般会計税収の予算額と決算額の推移）",
+          "en": "Initial tax and stamp revenue (MOF historical series)",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        },
+        {
+          "ja": "当初予算の公債金（国債発行額の推移・建設国債と特例国債の小計）",
+          "en": "Initial government bond receipts (MOF, construction and special deficit-financing bonds)",
+          "url": "https://www.mof.go.jp/jgbs/reference/appendix/hakkou01.pdf"
+        },
+        {
+          "ja": "2021年度 歳入決算の内訳（財政統計第4表）",
+          "en": "Final revenue by source (Fiscal Statistics, Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "2021年度 歳出決算の内訳（財政統計第20表・令和3）",
+          "en": "Final spending by function (Fiscal Statistics, Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "予算・決算の歳入歳出総額（財政統計第1表）",
+          "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "budget": {
+        "spending": 1075964,
+        "social": 362735,
+        "local": 158825,
+        "debt": 243393,
+        "revenue": 1075964,
+        "tax": 652350,
+        "bonds": 369260,
+        "otherRevenue": 54354,
+        "otherSpending": 311011,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 1323855,
+        "social": 438680,
+        "local": 175134,
+        "debt": 238697,
+        "revenue": 1537295,
+        "tax": 711374,
+        "bonds": 504789,
+        "otherRevenue": 321132,
+        "otherSpending": 471344,
+        "balance": 213440
+      },
+      "sources": [
+        {
+          "ja": "2022年度 当初予算の規模・歳出内訳（財政統計第19表②・令和4）",
+          "en": "FY2022 initial budget and spending by function (Fiscal Statistics, Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "当初予算の税収（一般会計税収の予算額と決算額の推移）",
+          "en": "Initial tax and stamp revenue (MOF historical series)",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        },
+        {
+          "ja": "当初予算の公債金（国債発行額の推移・建設国債と特例国債の小計）",
+          "en": "Initial government bond receipts (MOF, construction and special deficit-financing bonds)",
+          "url": "https://www.mof.go.jp/jgbs/reference/appendix/hakkou01.pdf"
+        },
+        {
+          "ja": "2022年度 歳入決算の内訳（財政統計第4表）",
+          "en": "Final revenue by source (Fiscal Statistics, Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "2022年度 歳出決算の内訳（財政統計第20表・令和4）",
+          "en": "Final spending by function (Fiscal Statistics, Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "予算・決算の歳入歳出総額（財政統計第1表）",
+          "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "budget": {
+        "spending": 1143812,
+        "social": 368889,
+        "local": 163992,
+        "debt": 252503,
+        "revenue": 1143812,
+        "tax": 694400,
+        "bonds": 356230,
+        "otherRevenue": 93182,
+        "otherSpending": 358428,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 1275788,
+        "social": 362221,
+        "local": 171812,
+        "debt": 255011,
+        "revenue": 1402016,
+        "tax": 720761,
+        "bonds": 349980,
+        "otherRevenue": 331275,
+        "otherSpending": 486744,
+        "balance": 126228
+      },
+      "sources": [
+        {
+          "ja": "2023年度 当初予算の規模・歳出内訳（財政統計第19表②・令和5）",
+          "en": "FY2023 initial budget and spending by function (Fiscal Statistics, Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "当初予算の税収（一般会計税収の予算額と決算額の推移）",
+          "en": "Initial tax and stamp revenue (MOF historical series)",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        },
+        {
+          "ja": "当初予算の公債金（国債発行額の推移・建設国債と特例国債の小計）",
+          "en": "Initial government bond receipts (MOF, construction and special deficit-financing bonds)",
+          "url": "https://www.mof.go.jp/jgbs/reference/appendix/hakkou01.pdf"
+        },
+        {
+          "ja": "2023年度 歳入決算の内訳（財政統計第4表）",
+          "en": "Final revenue by source (Fiscal Statistics, Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "2023年度 歳出決算の内訳（財政統計第20表・令和5）",
+          "en": "Final spending by function (Fiscal Statistics, Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "予算・決算の歳入歳出総額（財政統計第1表）",
+          "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "budget": {
+        "spending": 1125717,
+        "social": 377193,
+        "local": 177863,
+        "debt": 270090,
+        "revenue": 1125717,
+        "tax": 696080,
+        "bonds": 354490,
+        "otherRevenue": 75147,
+        "otherSpending": 300571,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 1230240,
+        "social": 357792,
+        "local": 196200,
+        "debt": 256894,
+        "revenue": 1359809,
+        "tax": 752321,
+        "bonds": 371390,
+        "otherRevenue": 236098,
+        "otherSpending": 419354,
+        "balance": 129569
+      },
+      "sources": [
+        {
+          "ja": "2024年度 当初予算の規模・歳出内訳（財政統計第19表②・令和6）",
+          "en": "FY2024 initial budget and spending by function (Fiscal Statistics, Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "当初予算の税収（一般会計税収の予算額と決算額の推移）",
+          "en": "Initial tax and stamp revenue (MOF historical series)",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        },
+        {
+          "ja": "当初予算の公債金（国債発行額の推移・建設国債と特例国債の小計）",
+          "en": "Initial government bond receipts (MOF, construction and special deficit-financing bonds)",
+          "url": "https://www.mof.go.jp/jgbs/reference/appendix/hakkou01.pdf"
+        },
+        {
+          "ja": "2024年度 歳入決算の内訳（財政統計第4表）",
+          "en": "Final revenue by source (Fiscal Statistics, Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "2024年度 歳出決算の内訳（財政統計第20表・令和6）",
+          "en": "Final spending by function (Fiscal Statistics, Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "予算・決算の歳入歳出総額（財政統計第1表）",
+          "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "budget": {
+        "spending": 1151978,
+        "social": 382938,
+        "local": 188728,
+        "debt": 282179,
+        "revenue": 1151978,
+        "tax": 778190,
+        "bonds": 286471,
+        "otherRevenue": 87317,
+        "otherSpending": 298133,
+        "balance": 0
+      },
+      "actual": {
+        "tax": 842226,
+        "bonds": 373431,
+        "social": 394681,
+        "local": 201770,
+        "debt": 279296,
+        "revenue": 1452579,
+        "spending": 1294661,
+        "otherRevenue": 236922,
+        "otherSpending": 418914,
+        "balance": 157918
+      },
+      "sources": [
+        {
+          "ja": "2025年度 当初予算の規模・歳出内訳（財政統計第19表②・令和7）",
+          "en": "FY2025 initial budget and spending by function (Fiscal Statistics, Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "当初予算の税収（一般会計税収の予算額と決算額の推移）",
+          "en": "Initial tax and stamp revenue (MOF historical series)",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        },
+        {
+          "ja": "当初予算の公債金（国債発行額の推移・建設国債と特例国債の小計）",
+          "en": "Initial government bond receipts (MOF, construction and special deficit-financing bonds)",
+          "url": "https://www.mof.go.jp/jgbs/reference/appendix/hakkou01.pdf"
+        },
+        {
+          "ja": "2025年度 決算の歳入・歳出内訳（11月20日国会提出・参考資料）",
+          "en": "FY2025 final revenue and spending by category (submitted to the Diet on 20 November 2026)",
+          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/account/fy2025/ke0811c.pdf"
+        },
+        {
+          "ja": "2025年度 決算の歳入歳出総額（決算の概要・2ページ）",
+          "en": "FY2025 final revenue and expenditure totals in yen (summary, p. 2)",
+          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/account/fy2025/07kessangaiyou.pdf#page=2"
+        }
+      ]
+    }
+  ],
+  "rounding": {
+    "ja": "各原表の金額を億円単位に四捨五入。その他歳入、その他歳出、歳入歳出差引は、億円単位の表示値から算出するため、決算書の原額による計算と最大数億円異なることがある。",
+    "en": "Source amounts are rounded to the nearest 100 million yen. Other revenue, other spending and the balance are calculated from these rounded amounts and can differ slightly from results calculated at source precision."
+  }
+}

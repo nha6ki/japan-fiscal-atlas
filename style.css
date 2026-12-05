@@ -514,3 +514,19 @@ body[data-view="tax-decisions"] main {max-width:1080px}
 html[lang="en"] .risk-history .tax-table-wrap {overflow-wrap:normal}
 @media(max-width:760px) {.risk-current {grid-template-columns:1fr;gap:1rem}}
 @media(max-width:420px) {.risk-controls {display:grid;grid-template-columns:minmax(0,1fr);gap:.45rem}}
+
+.accounts-nav, .accounts-footer, .archived-notice, .accounts-header .masthead {
+  width: min(calc(100% - 32px), 1080px);
+  margin-inline: auto;
+}
+.accounts-nav { display: flex; gap: clamp(.8rem, 3vw, 2.2rem); flex-wrap: wrap; }
+.accounts-nav a {
+  border-bottom: 3px solid transparent;
+  text-decoration: none;
+  color: #375651;
+  font-weight: 600;
+  padding: .4rem 0;
+}
+.accounts-nav a[aria-current="page"] { border-bottom-color: var(--blue); color: var(--blue); }
+.accounts-footer { padding: 1.25rem 0 2rem; border-top: 1px solid var(--rule); }
+.archived-notice { padding-top: 1rem; color: var(--muted); font-size: .9rem; }

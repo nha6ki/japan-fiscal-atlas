@@ -197,3 +197,32 @@ body main { padding-block: clamp(1.65rem, 3.8vw, 3.25rem) 3.5rem; }
 @media (max-width: 580px) {
   .acct-table.policy-stages tbody tr { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
+
+.risk-horizons { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.6rem; }
+.risk-horizons section { border-top: 3px solid #46776c; padding-top: .9rem; }
+.risk-horizons section + section { border-color: #8d6747; }
+.risk-horizons h2 { font-size: 1.23rem; }
+.risk-horizons a { font-size: .9rem; }
+.risk-observation { display: flex; align-items: center; gap: 2rem; background: var(--acct-soft); padding: 1.2rem; }
+.risk-observation span { font-size: .86rem; }
+.risk-observation strong { display: block; font: 600 2.6rem/1.15 Georgia,serif; color: var(--acct-ink); }
+.risk-observation p { margin: 0; max-width: 38rem; }
+.risk-chart { margin: 1.3rem 0; max-width: 50rem; }
+.risk-chart figcaption { font-weight: 650; }
+.risk-chart ol { list-style: none; padding: 0; }
+.risk-chart li { display: grid; align-items: center; grid-template-columns: 5.7rem 1fr 4.2rem; gap: .7rem; font-size: .88rem; font-variant-numeric: tabular-nums; }
+.risk-chart li + li { margin-top: .23rem; }
+.risk-track { background: #e7ede8; }
+.risk-track i { display: block; height: .52rem; background: #548374; }
+.risk-chart li:last-child i { background: #214c40; }
+.risk-chart b { text-align: right; }
+@media (max-width: 700px) {
+  .risk-horizons { grid-template-columns: 1fr; gap: 1.1rem; }
+  .risk-observation { flex-direction: column; align-items: start; gap: .6rem; }
+  .accounts-nav { row-gap: 0; }
+}
+
+@media (max-width: 450px) {
+  .accounts-nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .accounts-nav a { justify-self: start; }
+}

@@ -107,7 +107,7 @@ async function navigate(event) {
  const hash=location.hash;
  const raw=hash.slice(1);
  const old=legacyPages.includes(raw);
- const route=["annual","topics"].includes(raw)?"domains":old||["compare","explore","archive"].includes(raw)?raw:"home";
+ const route=["annual","topics"].includes(raw)?"domains":old||["compare","explore","risk","archive"].includes(raw)?raw:"home";
  document.body.dataset.view=old?(route==="domains"?"annual":["outlook","monthly-tax","tax-decisions"].includes(route)?route:"study"):route==="archive"?"archive":"accounts";
  updateLanguageLink();
  const archiveLink = document.querySelector(".archive-link");

@@ -17,6 +17,7 @@
   const titles = {
     home:t("日本の一般会計","Japan’s General Account"),
     compare:t("年度を比べる","Compare fiscal years"),
+    risk:t("日本の財政はどこにリスクがあるか","What are Japan’s fiscal risks?"),
     explore:t("税収と公債金の増減","Tax receipts and government borrowing")
   };
   const digits = new Intl.NumberFormat(locale,{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -94,7 +95,7 @@
       <div class="acct-controls">${select("acct-display",t("内訳の表示","Show as"),[["amount",t("金額（兆円）","Amount (¥tn)")],["share",t("構成比（%）","Share (%)")]],"amount")}</div></div>
       <div class="acct-mixes" id="acct-mixes"></div></section>
       ${changes}
-      <section class="acct-question"><h2>${t("税収が増えた年、公債金はどう動いたか","When tax receipts rose, what happened to borrowing?")}</h2><p>${t("各年度の補正予算で公債金を変えた理由と、決算で実際に入った額を確認できます。前年との差は、税収や歳出などの変化に分けて示します。","See why supplementary budgets changed planned borrowing, how much the government actually raised, and how taxes and spending contributed to the year-on-year change.")}</p><a href="#explore">${t("年度別の増減を見る","Explore the year-by-year changes")}</a></section>${sources([current,...(prior?[prior]:[])])}`;
+      <section class="acct-question"><h2>${t("税収が増えた年、公債金はどう動いたか","When tax receipts rose, what happened to borrowing?")}</h2><p>${t("各年度の補正予算で公債金を変えた理由と、決算で実際に入った額を確認できます。前年との差は、税収や歳出などの変化に分けて示します。","See why supplementary budgets changed planned borrowing, how much the government actually raised, and how taxes and spending contributed to the year-on-year change.")}</p><a href="#explore">${t("年度別の増減を見る","Explore the year-by-year changes")}</a></section><section class="acct-section"><h2>${t("日本の財政はどこにリスクがあるか","What are Japan’s fiscal risks?")}</h2><p>${t("国債の支払いを支える条件と、利払いが予算に与える影響を、10年度の決算とIMFの分析から読み解きます。","Use ten years of final accounts and the IMF’s analysis to examine repayment risk and the impact of interest costs on the budget.")}</p><a href="#risk">${t("財政リスクを読む","Explore fiscal risks")} →</a></section>${sources([current,...(prior?[prior]:[])])}`;
     host.querySelector("#acct-display").addEventListener("change",updateCards);
     updateCards();
   }
@@ -231,7 +232,7 @@
     host.querySelector("#acct-detail-year").addEventListener("change",detail);detail();
   }
   window.showAccounts=function showAccounts(page){
-    const render={home,compare,explore}[page];
+    const render={home,compare,explore, risk:(host,years)=>showFiscalRisk(host,years,{t,fy,money,table})}[page];
     const root=document.getElementById("app");
     root.innerHTML=`<div class="acct-root"><h1>${titles[page]}</h1><div class="acct-body"><p role="status">${t("決算データを読み込んでいます。","Loading the accounts…")}</p></div></div>`;
     const host=root.querySelector(".acct-body");

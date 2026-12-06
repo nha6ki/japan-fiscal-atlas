@@ -6,6 +6,2086 @@
   },
   "years": [
     {
+      "fy": 1996,
+      "couponPct": 4.33,
+      "months": [
+        {
+          "month": "1996-04",
+          "days": 21,
+          "yieldSumPct": 69.771,
+          "auctionDate": "1996-04-23",
+          "bids100mYen": 20440.0,
+          "accepted100mYen": 5907.5
+        },
+        {
+          "month": "1996-05",
+          "days": 21,
+          "yieldSumPct": 70.793,
+          "auctionDate": "1996-05-21",
+          "bids100mYen": 20749.0,
+          "accepted100mYen": 5906.5
+        },
+        {
+          "month": "1996-06",
+          "days": 20,
+          "yieldSumPct": 65.51,
+          "auctionDate": "1996-06-25",
+          "bids100mYen": 15959.0,
+          "accepted100mYen": 5907.1
+        },
+        {
+          "month": "1996-07",
+          "days": 23,
+          "yieldSumPct": 76.162,
+          "auctionDate": "1996-07-23",
+          "bids100mYen": 15388.0,
+          "accepted100mYen": 5908.5
+        },
+        {
+          "month": "1996-08",
+          "days": 22,
+          "yieldSumPct": 70.188,
+          "auctionDate": "1996-08-21",
+          "bids100mYen": 17693.0,
+          "accepted100mYen": 5908.3
+        },
+        {
+          "month": "1996-09",
+          "days": 19,
+          "yieldSumPct": 56.503,
+          "auctionDate": "1996-09-25",
+          "bids100mYen": 19407.0,
+          "accepted100mYen": 5907.8
+        },
+        {
+          "month": "1996-10",
+          "days": 22,
+          "yieldSumPct": 62.087,
+          "auctionDate": "1996-10-22",
+          "bids100mYen": 18921.0,
+          "accepted100mYen": 5908.6
+        },
+        {
+          "month": "1996-11",
+          "days": 20,
+          "yieldSumPct": 54.62,
+          "auctionDate": "1996-11-26",
+          "bids100mYen": 19841.0,
+          "accepted100mYen": 5906.9
+        },
+        {
+          "month": "1996-12",
+          "days": 20,
+          "yieldSumPct": 52.714,
+          "auctions": []
+        },
+        {
+          "month": "1997-01",
+          "days": 19,
+          "yieldSumPct": 50.188,
+          "auctions": [
+            {
+              "auctionDate": "1997-01-09",
+              "bids100mYen": 26574.0,
+              "accepted100mYen": 5908.3
+            },
+            {
+              "auctionDate": "1997-01-28",
+              "bids100mYen": 33271.0,
+              "accepted100mYen": 5908.1
+            }
+          ]
+        },
+        {
+          "month": "1997-02",
+          "days": 19,
+          "yieldSumPct": 49.284,
+          "auctionDate": "1997-02-25",
+          "bids100mYen": 26850.0,
+          "accepted100mYen": 5907.9
+        },
+        {
+          "month": "1997-03",
+          "days": 20,
+          "yieldSumPct": 50.514,
+          "auctionDate": "1997-03-25",
+          "bids100mYen": 21717.0,
+          "accepted100mYen": 5911.4
+        }
+      ]
+    },
+    {
+      "fy": 1997,
+      "couponPct": 4.02,
+      "months": [
+        {
+          "month": "1997-04",
+          "days": 21,
+          "yieldSumPct": 50.107,
+          "auctionDate": "1997-04-22",
+          "bids100mYen": 40085.0,
+          "accepted100mYen": 5911.9
+        },
+        {
+          "month": "1997-05",
+          "days": 21,
+          "yieldSumPct": 57.425,
+          "auctionDate": "1997-05-21",
+          "bids100mYen": 25313.0,
+          "accepted100mYen": 5910.9
+        },
+        {
+          "month": "1997-06",
+          "days": 21,
+          "yieldSumPct": 55.799,
+          "auctionDate": "1997-06-24",
+          "bids100mYen": 23261.0,
+          "accepted100mYen": 5912.5
+        },
+        {
+          "month": "1997-07",
+          "days": 22,
+          "yieldSumPct": 55.359,
+          "auctionDate": "1997-07-23",
+          "bids100mYen": 17039.0,
+          "accepted100mYen": 5912.6
+        },
+        {
+          "month": "1997-08",
+          "days": 21,
+          "yieldSumPct": 48.905,
+          "auctionDate": "1997-08-26",
+          "bids100mYen": 24572.0,
+          "accepted100mYen": 5913.4
+        },
+        {
+          "month": "1997-09",
+          "days": 20,
+          "yieldSumPct": 44.581,
+          "auctionDate": "1997-09-25",
+          "bids100mYen": 16307.0,
+          "accepted100mYen": 5911.3
+        },
+        {
+          "month": "1997-10",
+          "days": 22,
+          "yieldSumPct": 43.712,
+          "auctionDate": "1997-10-21",
+          "bids100mYen": 16938.0,
+          "accepted100mYen": 5913.1
+        },
+        {
+          "month": "1997-11",
+          "days": 18,
+          "yieldSumPct": 35.021,
+          "auctionDate": "1997-11-26",
+          "bids100mYen": 11949.0,
+          "accepted100mYen": 5914.1
+        },
+        {
+          "month": "1997-12",
+          "days": 21,
+          "yieldSumPct": 40.516,
+          "auctions": []
+        },
+        {
+          "month": "1998-01",
+          "days": 19,
+          "yieldSumPct": 37.307,
+          "auctions": [
+            {
+              "auctionDate": "1998-01-08",
+              "bids100mYen": 16832.0,
+              "accepted100mYen": 5913.0
+            },
+            {
+              "auctionDate": "1998-01-27",
+              "bids100mYen": 32782.0,
+              "accepted100mYen": 5914.5
+            }
+          ]
+        },
+        {
+          "month": "1998-02",
+          "days": 19,
+          "yieldSumPct": 37.279,
+          "auctionDate": "1998-02-24",
+          "bids100mYen": 13038.0,
+          "accepted100mYen": 5914.1
+        },
+        {
+          "month": "1998-03",
+          "days": 22,
+          "yieldSumPct": 40.811,
+          "auctionDate": "1998-03-24",
+          "bids100mYen": 12838.0,
+          "accepted100mYen": 6504.6
+        }
+      ]
+    },
+    {
+      "fy": 1998,
+      "couponPct": 3.51,
+      "months": [
+        {
+          "month": "1998-04",
+          "days": 21,
+          "yieldSumPct": 39.078,
+          "auctionDate": "1998-04-21",
+          "bids100mYen": 23392.0,
+          "accepted100mYen": 6504.9
+        },
+        {
+          "month": "1998-05",
+          "days": 19,
+          "yieldSumPct": 30.378,
+          "auctionDate": "1998-05-26",
+          "bids100mYen": 21675.0,
+          "accepted100mYen": 6504.5
+        },
+        {
+          "month": "1998-06",
+          "days": 22,
+          "yieldSumPct": 33.536,
+          "auctionDate": "1998-06-23",
+          "bids100mYen": 27486.0,
+          "accepted100mYen": 7097.3
+        },
+        {
+          "month": "1998-07",
+          "days": 22,
+          "yieldSumPct": 36.824,
+          "auctionDate": "1998-07-22",
+          "bids100mYen": 22043.0,
+          "accepted100mYen": 7096.3
+        },
+        {
+          "month": "1998-08",
+          "days": 21,
+          "yieldSumPct": 31.114,
+          "auctionDate": "1998-08-25",
+          "bids100mYen": 31357.0,
+          "accepted100mYen": 7096.5
+        },
+        {
+          "month": "1998-09",
+          "days": 20,
+          "yieldSumPct": 21.695,
+          "auctionDate": "1998-09-29",
+          "bids100mYen": 19396.0,
+          "accepted100mYen": 8279.3
+        },
+        {
+          "month": "1998-10",
+          "days": 22,
+          "yieldSumPct": 19.572,
+          "auctionDate": "1998-10-21",
+          "bids100mYen": 19221.0,
+          "accepted100mYen": 8279.2
+        },
+        {
+          "month": "1998-11",
+          "days": 19,
+          "yieldSumPct": 18.225,
+          "auctionDate": "1998-11-25",
+          "bids100mYen": 21974.0,
+          "accepted100mYen": 8279.4
+        },
+        {
+          "month": "1998-12",
+          "days": 21,
+          "yieldSumPct": 31.727,
+          "auctions": []
+        },
+        {
+          "month": "1999-01",
+          "days": 19,
+          "yieldSumPct": 36.375,
+          "auctions": [
+            {
+              "auctionDate": "1999-01-07",
+              "bids100mYen": 23642.0,
+              "accepted100mYen": 10646.7
+            },
+            {
+              "auctionDate": "1999-01-26",
+              "bids100mYen": 17972.0,
+              "accepted100mYen": 10646.5
+            }
+          ]
+        },
+        {
+          "month": "1999-02",
+          "days": 19,
+          "yieldSumPct": 40.401,
+          "auctionDate": "1999-02-23",
+          "bids100mYen": 17649.0,
+          "accepted100mYen": 8279.8
+        },
+        {
+          "month": "1999-03",
+          "days": 22,
+          "yieldSumPct": 39.749,
+          "auctionDate": "1999-03-24",
+          "bids100mYen": 12970.0,
+          "accepted100mYen": 8279.9
+        }
+      ]
+    },
+    {
+      "fy": 1999,
+      "couponPct": 3.12,
+      "months": [
+        {
+          "month": "1999-04",
+          "days": 21,
+          "yieldSumPct": 32.682,
+          "auctionDate": "1999-04-21",
+          "bids100mYen": 19181.0,
+          "accepted100mYen": 8277.9
+        },
+        {
+          "month": "1999-05",
+          "days": 18,
+          "yieldSumPct": 23.932,
+          "auctionDate": "1999-05-25",
+          "bids100mYen": 17908.0,
+          "accepted100mYen": 8278.6
+        },
+        {
+          "month": "1999-06",
+          "days": 22,
+          "yieldSumPct": 36.49,
+          "auctionDate": "1999-06-22",
+          "bids100mYen": 15868.0,
+          "accepted100mYen": 8279.5
+        },
+        {
+          "month": "1999-07",
+          "days": 21,
+          "yieldSumPct": 35.572,
+          "auctionDate": "1999-07-22",
+          "bids100mYen": 15793.0,
+          "accepted100mYen": 8279.3
+        },
+        {
+          "month": "1999-08",
+          "days": 22,
+          "yieldSumPct": 41.05,
+          "auctionDate": "1999-08-24",
+          "bids100mYen": 11682.0,
+          "accepted100mYen": 8279.5
+        },
+        {
+          "month": "1999-09",
+          "days": 20,
+          "yieldSumPct": 34.711,
+          "auctionDate": "1999-09-21",
+          "bids100mYen": 14991.0,
+          "accepted100mYen": 8279.8
+        },
+        {
+          "month": "1999-10",
+          "days": 20,
+          "yieldSumPct": 34.02,
+          "auctionDate": "1999-10-21",
+          "bids100mYen": 16588.0,
+          "accepted100mYen": 8277.8
+        },
+        {
+          "month": "1999-11",
+          "days": 20,
+          "yieldSumPct": 35.463,
+          "auctionDate": "1999-11-25",
+          "bids100mYen": 19549.0,
+          "accepted100mYen": 8278.4
+        },
+        {
+          "month": "1999-12",
+          "days": 21,
+          "yieldSumPct": 36.712,
+          "auctions": []
+        },
+        {
+          "month": "2000-01",
+          "days": 19,
+          "yieldSumPct": 32.447,
+          "auctions": [
+            {
+              "auctionDate": "2000-01-12",
+              "bids100mYen": 20643.0,
+              "accepted100mYen": 8277.4
+            },
+            {
+              "auctionDate": "2000-01-27",
+              "bids100mYen": 20743.0,
+              "accepted100mYen": 8278.8
+            }
+          ]
+        },
+        {
+          "month": "2000-02",
+          "days": 20,
+          "yieldSumPct": 35.976,
+          "auctionDate": "2000-02-22",
+          "bids100mYen": 13523.0,
+          "accepted100mYen": 8277.4
+        },
+        {
+          "month": "2000-03",
+          "days": 22,
+          "yieldSumPct": 39.911,
+          "auctionDate": "2000-03-22",
+          "bids100mYen": 25271.0,
+          "accepted100mYen": 8278.0
+        }
+      ]
+    },
+    {
+      "fy": 2000,
+      "couponPct": 2.67,
+      "months": [
+        {
+          "month": "2000-04",
+          "days": 20,
+          "yieldSumPct": 34.985,
+          "auctionDate": "2000-04-25",
+          "bids100mYen": 33440.0,
+          "accepted100mYen": 8278.0
+        },
+        {
+          "month": "2000-05",
+          "days": 20,
+          "yieldSumPct": 33.943,
+          "auctionDate": "2000-05-23",
+          "bids100mYen": 16643.0,
+          "accepted100mYen": 8277.7
+        },
+        {
+          "month": "2000-06",
+          "days": 22,
+          "yieldSumPct": 36.853,
+          "auctionDate": "2000-06-21",
+          "bids100mYen": 22152.0,
+          "accepted100mYen": 8279.2
+        },
+        {
+          "month": "2000-07",
+          "days": 20,
+          "yieldSumPct": 33.985,
+          "auctionDate": "2000-07-25",
+          "bids100mYen": 16922.0,
+          "accepted100mYen": 8278.4
+        },
+        {
+          "month": "2000-08",
+          "days": 23,
+          "yieldSumPct": 40.216,
+          "auctionDate": "2000-08-22",
+          "bids100mYen": 21914.0,
+          "accepted100mYen": 8278.1
+        },
+        {
+          "month": "2000-09",
+          "days": 20,
+          "yieldSumPct": 37.414,
+          "auctionDate": "2000-09-21",
+          "bids100mYen": 18038.0,
+          "accepted100mYen": 8277.2
+        },
+        {
+          "month": "2000-10",
+          "days": 21,
+          "yieldSumPct": 38.231,
+          "auctionDate": "2000-10-24",
+          "bids100mYen": 22661.0,
+          "accepted100mYen": 9461.2
+        },
+        {
+          "month": "2000-11",
+          "days": 20,
+          "yieldSumPct": 34.976,
+          "auctionDate": "2000-11-21",
+          "bids100mYen": 27207.0,
+          "accepted100mYen": 9459.3
+        },
+        {
+          "month": "2000-12",
+          "days": 21,
+          "yieldSumPct": 34.119,
+          "auctions": []
+        },
+        {
+          "month": "2001-01",
+          "days": 19,
+          "yieldSumPct": 28.551,
+          "auctions": [
+            {
+              "auctionDate": "2001-01-10",
+              "bids100mYen": 18269.0,
+              "accepted100mYen": 9460.6
+            },
+            {
+              "auctionDate": "2001-01-30",
+              "bids100mYen": 18701.0,
+              "accepted100mYen": 9461.2
+            }
+          ]
+        },
+        {
+          "month": "2001-02",
+          "days": 19,
+          "yieldSumPct": 26.632,
+          "auctionDate": "2001-02-21",
+          "bids100mYen": 22546.0,
+          "accepted100mYen": 9461.1
+        },
+        {
+          "month": "2001-03",
+          "days": 21,
+          "yieldSumPct": 24.749,
+          "auctionDate": "2001-03-22",
+          "bids100mYen": 19663.0,
+          "accepted100mYen": 10052.3
+        }
+      ]
+    },
+    {
+      "fy": 2001,
+      "couponPct": 2.3,
+      "months": [
+        {
+          "month": "2001-04",
+          "days": 20,
+          "yieldSumPct": 26.926,
+          "auctionDate": "2001-04-24",
+          "bids100mYen": 16810.0,
+          "accepted100mYen": 10052.3
+        },
+        {
+          "month": "2001-05",
+          "days": 21,
+          "yieldSumPct": 26.914,
+          "auctionDate": "2001-05-22",
+          "bids100mYen": 27312.0,
+          "accepted100mYen": 10050.7
+        },
+        {
+          "month": "2001-06",
+          "days": 21,
+          "yieldSumPct": 24.761,
+          "auctionDate": "2001-06-21",
+          "bids100mYen": 37871.0,
+          "accepted100mYen": 10052.4
+        },
+        {
+          "month": "2001-07",
+          "days": 21,
+          "yieldSumPct": 27.581,
+          "auctionDate": "2001-07-24",
+          "bids100mYen": 25424.0,
+          "accepted100mYen": 10052.0
+        },
+        {
+          "month": "2001-08",
+          "days": 23,
+          "yieldSumPct": 30.804,
+          "auctionDate": "2001-08-21",
+          "bids100mYen": 18999.0,
+          "accepted100mYen": 10050.2
+        },
+        {
+          "month": "2001-09",
+          "days": 19,
+          "yieldSumPct": 26.097,
+          "auctionDate": "2001-09-20",
+          "bids100mYen": 16841.0,
+          "accepted100mYen": 10051.3
+        },
+        {
+          "month": "2001-10",
+          "days": 22,
+          "yieldSumPct": 30.05,
+          "auctionDate": "2001-10-23",
+          "bids100mYen": 54519.0,
+          "accepted100mYen": 10050.7
+        },
+        {
+          "month": "2001-11",
+          "days": 21,
+          "yieldSumPct": 28.163,
+          "auctionDate": "2001-11-21",
+          "bids100mYen": 71088.0,
+          "accepted100mYen": 10051.1
+        },
+        {
+          "month": "2001-12",
+          "days": 19,
+          "yieldSumPct": 25.643,
+          "auctions": []
+        },
+        {
+          "month": "2002-01",
+          "days": 19,
+          "yieldSumPct": 27.182,
+          "auctions": [
+            {
+              "auctionDate": "2002-01-09",
+              "bids100mYen": 114091.0,
+              "accepted100mYen": 10053.0
+            },
+            {
+              "auctionDate": "2002-01-29",
+              "bids100mYen": 16277.0,
+              "accepted100mYen": 10054.3
+            }
+          ]
+        },
+        {
+          "month": "2002-02",
+          "days": 19,
+          "yieldSumPct": 28.877,
+          "auctionDate": "2002-02-21",
+          "bids100mYen": 20329.0,
+          "accepted100mYen": 10054.1
+        },
+        {
+          "month": "2002-03",
+          "days": 20,
+          "yieldSumPct": 28.863,
+          "auctionDate": "2002-03-20",
+          "bids100mYen": 39425.0,
+          "accepted100mYen": 11054.7
+        }
+      ]
+    },
+    {
+      "fy": 2002,
+      "couponPct": 1.97,
+      "months": [
+        {
+          "month": "2002-04",
+          "days": 21,
+          "yieldSumPct": 29.375,
+          "auctionDate": "2002-04-23",
+          "bids100mYen": 30929.0,
+          "accepted100mYen": 13286.2
+        },
+        {
+          "month": "2002-05",
+          "days": 21,
+          "yieldSumPct": 28.963,
+          "auctionDate": "2002-05-22",
+          "bids100mYen": 134603.0,
+          "accepted100mYen": 13280.5
+        },
+        {
+          "month": "2002-06",
+          "days": 20,
+          "yieldSumPct": 26.969,
+          "auctionDate": "2002-06-25",
+          "bids100mYen": 125562.0,
+          "accepted100mYen": 13285.4
+        },
+        {
+          "month": "2002-07",
+          "days": 23,
+          "yieldSumPct": 29.934,
+          "auctionDate": "2002-07-23",
+          "bids100mYen": 36123.0,
+          "accepted100mYen": 13284.1
+        },
+        {
+          "month": "2002-08",
+          "days": 22,
+          "yieldSumPct": 27.515,
+          "auctionDate": "2002-08-21",
+          "bids100mYen": 34541.0,
+          "accepted100mYen": 13284.9
+        },
+        {
+          "month": "2002-09",
+          "days": 19,
+          "yieldSumPct": 21.69,
+          "auctionDate": "2002-09-20",
+          "bids100mYen": 11852.0,
+          "accepted100mYen": 11852.0
+        },
+        {
+          "month": "2002-10",
+          "days": 22,
+          "yieldSumPct": 24.033,
+          "auctionDate": "2002-10-22",
+          "bids100mYen": 44430.0,
+          "accepted100mYen": 13289.7
+        },
+        {
+          "month": "2002-11",
+          "days": 20,
+          "yieldSumPct": 19.73,
+          "auctionDate": "2002-11-21",
+          "bids100mYen": 38870.0,
+          "accepted100mYen": 13286.9
+        },
+        {
+          "month": "2002-12",
+          "days": 20,
+          "yieldSumPct": 19.266,
+          "auctions": []
+        },
+        {
+          "month": "2003-01",
+          "days": 19,
+          "yieldSumPct": 15.848,
+          "auctionDate": "2003-01-09",
+          "bids100mYen": 247146.0,
+          "accepted100mYen": 13286.7
+        },
+        {
+          "month": "2003-02",
+          "days": 19,
+          "yieldSumPct": 15.815,
+          "auctionDate": "2003-02-04",
+          "bids100mYen": 30138.0,
+          "accepted100mYen": 13290.1
+        },
+        {
+          "month": "2003-03",
+          "days": 20,
+          "yieldSumPct": 14.608,
+          "auctionDate": "2003-03-04",
+          "bids100mYen": 44381.0,
+          "accepted100mYen": 13290.0
+        }
+      ]
+    },
+    {
+      "fy": 2003,
+      "couponPct": 1.72,
+      "months": [
+        {
+          "month": "2003-04",
+          "days": 21,
+          "yieldSumPct": 13.916,
+          "auctionDate": "2003-04-03",
+          "bids100mYen": 46945.0,
+          "accepted100mYen": 14017.5
+        },
+        {
+          "month": "2003-05",
+          "days": 21,
+          "yieldSumPct": 12.157,
+          "auctionDate": "2003-05-08",
+          "bids100mYen": 51651.0,
+          "accepted100mYen": 14957.4
+        },
+        {
+          "month": "2003-06",
+          "days": 21,
+          "yieldSumPct": 11.601,
+          "auctionDate": "2003-06-03",
+          "bids100mYen": 47217.0,
+          "accepted100mYen": 14957.2
+        },
+        {
+          "month": "2003-07",
+          "days": 22,
+          "yieldSumPct": 21.804,
+          "auctionDate": "2003-07-03",
+          "bids100mYen": 25149.0,
+          "accepted100mYen": 14947.1
+        },
+        {
+          "month": "2003-08",
+          "days": 21,
+          "yieldSumPct": 24.094,
+          "auctionDate": "2003-08-05",
+          "bids100mYen": 39731.0,
+          "accepted100mYen": 14957.5
+        },
+        {
+          "month": "2003-09",
+          "days": 20,
+          "yieldSumPct": 29.152,
+          "auctionDate": "2003-09-02",
+          "bids100mYen": 46340.0,
+          "accepted100mYen": 14958.4
+        },
+        {
+          "month": "2003-10",
+          "days": 22,
+          "yieldSumPct": 30.965,
+          "auctionDate": "2003-10-02",
+          "bids100mYen": 35082.0,
+          "accepted100mYen": 14955.5
+        },
+        {
+          "month": "2003-11",
+          "days": 18,
+          "yieldSumPct": 25.069,
+          "auctionDate": "2003-11-06",
+          "bids100mYen": 229932.0,
+          "accepted100mYen": 14956.9
+        },
+        {
+          "month": "2003-12",
+          "days": 21,
+          "yieldSumPct": 28.234,
+          "auctionDate": "2003-12-02",
+          "bids100mYen": 36822.0,
+          "accepted100mYen": 14956.2
+        },
+        {
+          "month": "2004-01",
+          "days": 19,
+          "yieldSumPct": 25.318,
+          "auctionDate": "2004-01-08",
+          "bids100mYen": 37786.0,
+          "accepted100mYen": 14955.7
+        },
+        {
+          "month": "2004-02",
+          "days": 19,
+          "yieldSumPct": 23.854,
+          "auctionDate": "2004-02-03",
+          "bids100mYen": 39366.0,
+          "accepted100mYen": 14959.8
+        },
+        {
+          "month": "2004-03",
+          "days": 23,
+          "yieldSumPct": 30.909,
+          "auctionDate": "2004-03-02",
+          "bids100mYen": 29751.0,
+          "accepted100mYen": 14954.3
+        }
+      ]
+    },
+    {
+      "fy": 2004,
+      "couponPct": 1.54,
+      "months": [
+        {
+          "month": "2004-04",
+          "days": 21,
+          "yieldSumPct": 31.576,
+          "auctionDate": "2004-04-06",
+          "bids100mYen": 41236.0,
+          "accepted100mYen": 14957.6
+        },
+        {
+          "month": "2004-05",
+          "days": 18,
+          "yieldSumPct": 26.948,
+          "auctionDate": "2004-05-11",
+          "bids100mYen": 37164.0,
+          "accepted100mYen": 15886.9
+        },
+        {
+          "month": "2004-06",
+          "days": 22,
+          "yieldSumPct": 38.689,
+          "auctionDate": "2004-06-01",
+          "bids100mYen": 943226.0,
+          "accepted100mYen": 15876.5
+        },
+        {
+          "month": "2004-07",
+          "days": 21,
+          "yieldSumPct": 37.598,
+          "auctionDate": "2004-07-06",
+          "bids100mYen": 47636.0,
+          "accepted100mYen": 15886.0
+        },
+        {
+          "month": "2004-08",
+          "days": 22,
+          "yieldSumPct": 36.512,
+          "auctionDate": "2004-08-03",
+          "bids100mYen": 138899.0,
+          "accepted100mYen": 15885.2
+        },
+        {
+          "month": "2004-09",
+          "days": 20,
+          "yieldSumPct": 30.057,
+          "auctionDate": "2004-09-02",
+          "bids100mYen": 1044474.0,
+          "accepted100mYen": 15885.1
+        },
+        {
+          "month": "2004-10",
+          "days": 20,
+          "yieldSumPct": 29.866,
+          "auctionDate": "2004-10-05",
+          "bids100mYen": 1028357.0,
+          "accepted100mYen": 15884.3
+        },
+        {
+          "month": "2004-11",
+          "days": 20,
+          "yieldSumPct": 29.578,
+          "auctionDate": "2004-11-02",
+          "bids100mYen": 1037646.0,
+          "accepted100mYen": 15885.3
+        },
+        {
+          "month": "2004-12",
+          "days": 21,
+          "yieldSumPct": 29.274,
+          "auctionDate": "2004-12-02",
+          "bids100mYen": 1033920.0,
+          "accepted100mYen": 15882.3
+        },
+        {
+          "month": "2005-01",
+          "days": 19,
+          "yieldSumPct": 25.984,
+          "auctionDate": "2005-01-06",
+          "bids100mYen": 75340.0,
+          "accepted100mYen": 15874.6
+        },
+        {
+          "month": "2005-02",
+          "days": 19,
+          "yieldSumPct": 26.387,
+          "auctionDate": "2005-02-03",
+          "bids100mYen": 1032682.0,
+          "accepted100mYen": 15884.4
+        },
+        {
+          "month": "2005-03",
+          "days": 22,
+          "yieldSumPct": 31.569,
+          "auctionDate": "2005-03-03",
+          "bids100mYen": 41648.0,
+          "accepted100mYen": 15871.9
+        }
+      ]
+    },
+    {
+      "fy": 2005,
+      "couponPct": 1.42,
+      "months": [
+        {
+          "month": "2005-04",
+          "days": 20,
+          "yieldSumPct": 26.277,
+          "auctionDate": "2005-04-05",
+          "bids100mYen": 51900.0,
+          "accepted100mYen": 16993.3
+        },
+        {
+          "month": "2005-05",
+          "days": 19,
+          "yieldSumPct": 24.275,
+          "auctionDate": "2005-05-10",
+          "bids100mYen": 42323.0,
+          "accepted100mYen": 17012.9
+        },
+        {
+          "month": "2005-06",
+          "days": 22,
+          "yieldSumPct": 27.096,
+          "auctionDate": "2005-06-02",
+          "bids100mYen": 60475.0,
+          "accepted100mYen": 17006.8
+        },
+        {
+          "month": "2005-07",
+          "days": 20,
+          "yieldSumPct": 25.027,
+          "auctionDate": "2005-07-05",
+          "bids100mYen": 42140.0,
+          "accepted100mYen": 17014.6
+        },
+        {
+          "month": "2005-08",
+          "days": 23,
+          "yieldSumPct": 32.497,
+          "auctionDate": "2005-08-02",
+          "bids100mYen": 48173.0,
+          "accepted100mYen": 17013.4
+        },
+        {
+          "month": "2005-09",
+          "days": 20,
+          "yieldSumPct": 27.24,
+          "auctionDate": "2005-09-01",
+          "bids100mYen": 48911.0,
+          "accepted100mYen": 17008.0
+        },
+        {
+          "month": "2005-10",
+          "days": 20,
+          "yieldSumPct": 30.573,
+          "auctionDate": "2005-10-04",
+          "bids100mYen": 38366.0,
+          "accepted100mYen": 17007.5
+        },
+        {
+          "month": "2005-11",
+          "days": 20,
+          "yieldSumPct": 30.371,
+          "auctionDate": "2005-11-01",
+          "bids100mYen": 40592.0,
+          "accepted100mYen": 17018.7
+        },
+        {
+          "month": "2005-12",
+          "days": 21,
+          "yieldSumPct": 31.911,
+          "auctionDate": "2005-12-01",
+          "bids100mYen": 40225.0,
+          "accepted100mYen": 17014.2
+        },
+        {
+          "month": "2006-01",
+          "days": 19,
+          "yieldSumPct": 27.807,
+          "auctionDate": "2006-01-11",
+          "bids100mYen": 55675.0,
+          "accepted100mYen": 17055.9
+        },
+        {
+          "month": "2006-02",
+          "days": 20,
+          "yieldSumPct": 31.28,
+          "auctionDate": "2006-02-02",
+          "bids100mYen": 39025.0,
+          "accepted100mYen": 17049.4
+        },
+        {
+          "month": "2006-03",
+          "days": 22,
+          "yieldSumPct": 36.896,
+          "auctionDate": "2006-03-02",
+          "bids100mYen": 41268.0,
+          "accepted100mYen": 17055.7
+        }
+      ]
+    },
+    {
+      "fy": 2006,
+      "couponPct": 1.43,
+      "months": [
+        {
+          "month": "2006-04",
+          "days": 20,
+          "yieldSumPct": 37.865,
+          "auctionDate": "2006-04-04",
+          "bids100mYen": 39668.0,
+          "accepted100mYen": 17291.0
+        },
+        {
+          "month": "2006-05",
+          "days": 20,
+          "yieldSumPct": 38.197,
+          "auctionDate": "2006-05-09",
+          "bids100mYen": 37446.0,
+          "accepted100mYen": 17193.0
+        },
+        {
+          "month": "2006-06",
+          "days": 22,
+          "yieldSumPct": 40.931,
+          "auctionDate": "2006-06-01",
+          "bids100mYen": 31761.0,
+          "accepted100mYen": 17245.0
+        },
+        {
+          "month": "2006-07",
+          "days": 20,
+          "yieldSumPct": 38.217,
+          "auctionDate": "2006-07-04",
+          "bids100mYen": 42266.0,
+          "accepted100mYen": 17189.0
+        },
+        {
+          "month": "2006-08",
+          "days": 23,
+          "yieldSumPct": 41.844,
+          "auctionDate": "2006-08-01",
+          "bids100mYen": 45808.0,
+          "accepted100mYen": 17143.0
+        },
+        {
+          "month": "2006-09",
+          "days": 20,
+          "yieldSumPct": 33.428,
+          "auctionDate": "2006-09-05",
+          "bids100mYen": 29901.0,
+          "accepted100mYen": 17630.0
+        },
+        {
+          "month": "2006-10",
+          "days": 21,
+          "yieldSumPct": 36.878,
+          "auctionDate": "2006-10-03",
+          "bids100mYen": 53599.0,
+          "accepted100mYen": 17165.0
+        },
+        {
+          "month": "2006-11",
+          "days": 20,
+          "yieldSumPct": 34.197,
+          "auctionDate": "2006-11-07",
+          "bids100mYen": 45483.0,
+          "accepted100mYen": 17273.0
+        },
+        {
+          "month": "2006-12",
+          "days": 21,
+          "yieldSumPct": 34.402,
+          "auctionDate": "2006-12-05",
+          "bids100mYen": 40355.0,
+          "accepted100mYen": 17365.0
+        },
+        {
+          "month": "2007-01",
+          "days": 19,
+          "yieldSumPct": 32.426,
+          "auctionDate": "2007-01-10",
+          "bids100mYen": 42875.0,
+          "accepted100mYen": 17390.0
+        },
+        {
+          "month": "2007-02",
+          "days": 19,
+          "yieldSumPct": 32.504,
+          "auctionDate": "2007-02-01",
+          "bids100mYen": 47545.0,
+          "accepted100mYen": 17208.0
+        },
+        {
+          "month": "2007-03",
+          "days": 21,
+          "yieldSumPct": 33.999,
+          "auctionDate": "2007-03-01",
+          "bids100mYen": 67038.0,
+          "accepted100mYen": 17165.0
+        }
+      ]
+    },
+    {
+      "fy": 2007,
+      "couponPct": 1.41,
+      "months": [
+        {
+          "month": "2007-04",
+          "days": 20,
+          "yieldSumPct": 33.493,
+          "auctionDate": "2007-04-03",
+          "bids100mYen": 53774.0,
+          "accepted100mYen": 17185.0
+        },
+        {
+          "month": "2007-05",
+          "days": 21,
+          "yieldSumPct": 35.314,
+          "auctionDate": "2007-05-08",
+          "bids100mYen": 69226.0,
+          "accepted100mYen": 17180.0
+        },
+        {
+          "month": "2007-06",
+          "days": 21,
+          "yieldSumPct": 39.496,
+          "auctionDate": "2007-06-05",
+          "bids100mYen": 54819.0,
+          "accepted100mYen": 17133.0
+        },
+        {
+          "month": "2007-07",
+          "days": 21,
+          "yieldSumPct": 39.578,
+          "auctionDate": "2007-07-03",
+          "bids100mYen": 46455.0,
+          "accepted100mYen": 17335.0
+        },
+        {
+          "month": "2007-08",
+          "days": 23,
+          "yieldSumPct": 38.452,
+          "auctionDate": "2007-08-02",
+          "bids100mYen": 45732.0,
+          "accepted100mYen": 17232.0
+        },
+        {
+          "month": "2007-09",
+          "days": 18,
+          "yieldSumPct": 28.971,
+          "auctionDate": "2007-09-04",
+          "bids100mYen": 47580.0,
+          "accepted100mYen": 17183.0
+        },
+        {
+          "month": "2007-10",
+          "days": 22,
+          "yieldSumPct": 36.526,
+          "auctionDate": "2007-10-02",
+          "bids100mYen": 47050.0,
+          "accepted100mYen": 17350.0
+        },
+        {
+          "month": "2007-11",
+          "days": 21,
+          "yieldSumPct": 32.145,
+          "auctionDate": "2007-11-01",
+          "bids100mYen": 52926.0,
+          "accepted100mYen": 17304.0
+        },
+        {
+          "month": "2007-12",
+          "days": 19,
+          "yieldSumPct": 29.008,
+          "auctionDate": "2007-12-04",
+          "bids100mYen": 55024.0,
+          "accepted100mYen": 17246.0
+        },
+        {
+          "month": "2008-01",
+          "days": 19,
+          "yieldSumPct": 27.117,
+          "auctionDate": "2008-01-09",
+          "bids100mYen": 43047.0,
+          "accepted100mYen": 17324.0
+        },
+        {
+          "month": "2008-02",
+          "days": 20,
+          "yieldSumPct": 29.07,
+          "auctionDate": "2008-02-05",
+          "bids100mYen": 50425.0,
+          "accepted100mYen": 17370.0
+        },
+        {
+          "month": "2008-03",
+          "days": 20,
+          "yieldSumPct": 26.175,
+          "auctionDate": "2008-03-04",
+          "bids100mYen": 48121.0,
+          "accepted100mYen": 17298.0
+        }
+      ]
+    },
+    {
+      "fy": 2008,
+      "couponPct": 1.4,
+      "months": [
+        {
+          "month": "2008-04",
+          "days": 21,
+          "yieldSumPct": 29.594,
+          "auctionDate": "2008-04-01",
+          "bids100mYen": 40636.0,
+          "accepted100mYen": 17384.0
+        },
+        {
+          "month": "2008-05",
+          "days": 20,
+          "yieldSumPct": 33.531,
+          "auctionDate": "2008-05-08",
+          "bids100mYen": 42770.0,
+          "accepted100mYen": 17422.0
+        },
+        {
+          "month": "2008-06",
+          "days": 21,
+          "yieldSumPct": 36.816,
+          "auctionDate": "2008-06-03",
+          "bids100mYen": 36543.0,
+          "accepted100mYen": 17461.0
+        },
+        {
+          "month": "2008-07",
+          "days": 22,
+          "yieldSumPct": 35.466,
+          "auctionDate": "2008-07-03",
+          "bids100mYen": 53027.0,
+          "accepted100mYen": 17157.0
+        },
+        {
+          "month": "2008-08",
+          "days": 21,
+          "yieldSumPct": 30.858,
+          "auctionDate": "2008-08-05",
+          "bids100mYen": 44370.0,
+          "accepted100mYen": 17279.0
+        },
+        {
+          "month": "2008-09",
+          "days": 20,
+          "yieldSumPct": 29.719,
+          "auctionDate": "2008-09-02",
+          "bids100mYen": 45655.0,
+          "accepted100mYen": 17189.0
+        },
+        {
+          "month": "2008-10",
+          "days": 22,
+          "yieldSumPct": 33.126,
+          "auctionDate": "2008-10-02",
+          "bids100mYen": 44928.0,
+          "accepted100mYen": 17415.0
+        },
+        {
+          "month": "2008-11",
+          "days": 18,
+          "yieldSumPct": 26.587,
+          "auctionDate": "2008-11-05",
+          "bids100mYen": 39471.0,
+          "accepted100mYen": 17319.0
+        },
+        {
+          "month": "2008-12",
+          "days": 21,
+          "yieldSumPct": 27.713,
+          "auctionDate": "2008-12-02",
+          "bids100mYen": 50173.0,
+          "accepted100mYen": 17299.0
+        },
+        {
+          "month": "2009-01",
+          "days": 19,
+          "yieldSumPct": 23.911,
+          "auctionDate": "2009-01-08",
+          "bids100mYen": 39868.0,
+          "accepted100mYen": 17134.0
+        },
+        {
+          "month": "2009-02",
+          "days": 19,
+          "yieldSumPct": 24.835,
+          "auctionDate": "2009-02-03",
+          "bids100mYen": 38094.0,
+          "accepted100mYen": 17301.0
+        },
+        {
+          "month": "2009-03",
+          "days": 21,
+          "yieldSumPct": 27.302,
+          "auctionDate": "2009-03-03",
+          "bids100mYen": 50671.0,
+          "accepted100mYen": 17267.0
+        }
+      ]
+    },
+    {
+      "fy": 2009,
+      "couponPct": 1.36,
+      "months": [
+        {
+          "month": "2009-04",
+          "days": 21,
+          "yieldSumPct": 30.054,
+          "auctionDate": "2009-04-02",
+          "bids100mYen": 39929.0,
+          "accepted100mYen": 17163.0
+        },
+        {
+          "month": "2009-05",
+          "days": 18,
+          "yieldSumPct": 26.102,
+          "auctionDate": "2009-05-12",
+          "bids100mYen": 44140.0,
+          "accepted100mYen": 17345.0
+        },
+        {
+          "month": "2009-06",
+          "days": 22,
+          "yieldSumPct": 32.302,
+          "auctionDate": "2009-06-02",
+          "bids100mYen": 58573.0,
+          "accepted100mYen": 17392.0
+        },
+        {
+          "month": "2009-07",
+          "days": 22,
+          "yieldSumPct": 29.784,
+          "auctionDate": "2009-07-02",
+          "bids100mYen": 43390.0,
+          "accepted100mYen": 19230.0
+        },
+        {
+          "month": "2009-08",
+          "days": 21,
+          "yieldSumPct": 29.188,
+          "auctionDate": "2009-08-04",
+          "bids100mYen": 55739.0,
+          "accepted100mYen": 19175.0
+        },
+        {
+          "month": "2009-09",
+          "days": 19,
+          "yieldSumPct": 25.002,
+          "auctionDate": "2009-09-01",
+          "bids100mYen": 55331.0,
+          "accepted100mYen": 19190.0
+        },
+        {
+          "month": "2009-10",
+          "days": 21,
+          "yieldSumPct": 28.017,
+          "auctionDate": "2009-10-06",
+          "bids100mYen": 67017.0,
+          "accepted100mYen": 19153.0
+        },
+        {
+          "month": "2009-11",
+          "days": 19,
+          "yieldSumPct": 25.97,
+          "auctionDate": "2009-11-05",
+          "bids100mYen": 46496.0,
+          "accepted100mYen": 19180.0
+        },
+        {
+          "month": "2009-12",
+          "days": 21,
+          "yieldSumPct": 26.516,
+          "auctionDate": "2009-12-01",
+          "bids100mYen": 56270.0,
+          "accepted100mYen": 20047.0
+        },
+        {
+          "month": "2010-01",
+          "days": 19,
+          "yieldSumPct": 25.377,
+          "auctionDate": "2010-01-06",
+          "bids100mYen": 51617.0,
+          "accepted100mYen": 19984.0
+        },
+        {
+          "month": "2010-02",
+          "days": 19,
+          "yieldSumPct": 25.637,
+          "auctionDate": "2010-02-02",
+          "bids100mYen": 72606.0,
+          "accepted100mYen": 20053.0
+        },
+        {
+          "month": "2010-03",
+          "days": 22,
+          "yieldSumPct": 29.578,
+          "auctionDate": "2010-03-02",
+          "bids100mYen": 68083.0,
+          "accepted100mYen": 19999.0
+        }
+      ]
+    },
+    {
+      "fy": 2010,
+      "couponPct": 1.29,
+      "months": [
+        {
+          "month": "2010-04",
+          "days": 21,
+          "yieldSumPct": 28.517,
+          "auctionDate": "2010-04-06",
+          "bids100mYen": 50680.0,
+          "accepted100mYen": 20113.0
+        },
+        {
+          "month": "2010-05",
+          "days": 18,
+          "yieldSumPct": 23.268,
+          "auctionDate": "2010-05-11",
+          "bids100mYen": 70822.0,
+          "accepted100mYen": 20116.0
+        },
+        {
+          "month": "2010-06",
+          "days": 22,
+          "yieldSumPct": 26.543,
+          "auctionDate": "2010-06-01",
+          "bids100mYen": 77409.0,
+          "accepted100mYen": 20100.0
+        },
+        {
+          "month": "2010-07",
+          "days": 21,
+          "yieldSumPct": 23.237,
+          "auctionDate": "2010-07-06",
+          "bids100mYen": 55565.0,
+          "accepted100mYen": 20162.0
+        },
+        {
+          "month": "2010-08",
+          "days": 22,
+          "yieldSumPct": 22.044,
+          "auctionDate": "2010-08-03",
+          "bids100mYen": 83544.0,
+          "accepted100mYen": 19975.0
+        },
+        {
+          "month": "2010-09",
+          "days": 20,
+          "yieldSumPct": 21.241,
+          "auctionDate": "2010-09-01",
+          "bids100mYen": 63094.0,
+          "accepted100mYen": 19971.0
+        },
+        {
+          "month": "2010-10",
+          "days": 20,
+          "yieldSumPct": 17.982,
+          "auctionDate": "2010-10-07",
+          "bids100mYen": 57111.0,
+          "accepted100mYen": 20073.0
+        },
+        {
+          "month": "2010-11",
+          "days": 20,
+          "yieldSumPct": 21.068,
+          "auctionDate": "2010-11-02",
+          "bids100mYen": 78543.0,
+          "accepted100mYen": 20092.0
+        },
+        {
+          "month": "2010-12",
+          "days": 21,
+          "yieldSumPct": 25.001,
+          "auctionDate": "2010-12-01",
+          "bids100mYen": 48098.0,
+          "accepted100mYen": 19981.0
+        },
+        {
+          "month": "2011-01",
+          "days": 19,
+          "yieldSumPct": 23.061,
+          "auctionDate": "2011-01-06",
+          "bids100mYen": 59911.0,
+          "accepted100mYen": 20025.0
+        },
+        {
+          "month": "2011-02",
+          "days": 19,
+          "yieldSumPct": 24.511,
+          "auctionDate": "2011-02-01",
+          "bids100mYen": 53793.0,
+          "accepted100mYen": 20006.0
+        },
+        {
+          "month": "2011-03",
+          "days": 22,
+          "yieldSumPct": 27.469,
+          "auctionDate": "2011-03-01",
+          "bids100mYen": 58329.0,
+          "accepted100mYen": 20033.0
+        }
+      ]
+    },
+    {
+      "fy": 2011,
+      "couponPct": 1.24,
+      "months": [
+        {
+          "month": "2011-04",
+          "days": 20,
+          "yieldSumPct": 25.466,
+          "auctionDate": "2011-04-05",
+          "bids100mYen": 79469.0,
+          "accepted100mYen": 20007.0
+        },
+        {
+          "month": "2011-05",
+          "days": 19,
+          "yieldSumPct": 21.933,
+          "auctionDate": "2011-05-12",
+          "bids100mYen": 54660.0,
+          "accepted100mYen": 19992.0
+        },
+        {
+          "month": "2011-06",
+          "days": 22,
+          "yieldSumPct": 24.865,
+          "auctionDate": "2011-06-01",
+          "bids100mYen": 53979.0,
+          "accepted100mYen": 20019.0
+        },
+        {
+          "month": "2011-07",
+          "days": 20,
+          "yieldSumPct": 22.456,
+          "auctionDate": "2011-07-05",
+          "bids100mYen": 64582.0,
+          "accepted100mYen": 19954.0
+        },
+        {
+          "month": "2011-08",
+          "days": 23,
+          "yieldSumPct": 24.051,
+          "auctionDate": "2011-08-02",
+          "bids100mYen": 61059.0,
+          "accepted100mYen": 19901.0
+        },
+        {
+          "month": "2011-09",
+          "days": 20,
+          "yieldSumPct": 20.14,
+          "auctionDate": "2011-09-01",
+          "bids100mYen": 59084.0,
+          "accepted100mYen": 19923.0
+        },
+        {
+          "month": "2011-10",
+          "days": 20,
+          "yieldSumPct": 20.296,
+          "auctionDate": "2011-10-04",
+          "bids100mYen": 63008.0,
+          "accepted100mYen": 19983.0
+        },
+        {
+          "month": "2011-11",
+          "days": 20,
+          "yieldSumPct": 20.078,
+          "auctionDate": "2011-11-01",
+          "bids100mYen": 65327.0,
+          "accepted100mYen": 20027.0
+        },
+        {
+          "month": "2011-12",
+          "days": 21,
+          "yieldSumPct": 21.171,
+          "auctionDate": "2011-12-01",
+          "bids100mYen": 49416.0,
+          "accepted100mYen": 19991.0
+        },
+        {
+          "month": "2012-01",
+          "days": 19,
+          "yieldSumPct": 18.667,
+          "auctionDate": "2012-01-12",
+          "bids100mYen": 59993.0,
+          "accepted100mYen": 20055.0
+        },
+        {
+          "month": "2012-02",
+          "days": 21,
+          "yieldSumPct": 20.62,
+          "auctionDate": "2012-02-02",
+          "bids100mYen": 74392.0,
+          "accepted100mYen": 20001.0
+        },
+        {
+          "month": "2012-03",
+          "days": 21,
+          "yieldSumPct": 21.026,
+          "auctionDate": "2012-03-01",
+          "bids100mYen": 65053.0,
+          "accepted100mYen": 19966.0
+        }
+      ]
+    },
+    {
+      "fy": 2012,
+      "couponPct": 1.19,
+      "months": [
+        {
+          "month": "2012-04",
+          "days": 20,
+          "yieldSumPct": 19.214,
+          "auctionDate": "2012-04-03",
+          "bids100mYen": 57245.0,
+          "accepted100mYen": 20955.0
+        },
+        {
+          "month": "2012-05",
+          "days": 21,
+          "yieldSumPct": 18.357,
+          "auctionDate": "2012-05-08",
+          "bids100mYen": 77944.0,
+          "accepted100mYen": 20868.0
+        },
+        {
+          "month": "2012-06",
+          "days": 21,
+          "yieldSumPct": 17.672,
+          "auctionDate": "2012-06-05",
+          "bids100mYen": 62133.0,
+          "accepted100mYen": 21040.0
+        },
+        {
+          "month": "2012-07",
+          "days": 21,
+          "yieldSumPct": 16.342,
+          "auctionDate": "2012-07-03",
+          "bids100mYen": 64954.0,
+          "accepted100mYen": 20931.0
+        },
+        {
+          "month": "2012-08",
+          "days": 23,
+          "yieldSumPct": 18.747,
+          "auctionDate": "2012-08-02",
+          "bids100mYen": 55286.0,
+          "accepted100mYen": 20936.0
+        },
+        {
+          "month": "2012-09",
+          "days": 19,
+          "yieldSumPct": 15.164,
+          "auctionDate": "2012-09-04",
+          "bids100mYen": 59455.0,
+          "accepted100mYen": 20936.0
+        },
+        {
+          "month": "2012-10",
+          "days": 22,
+          "yieldSumPct": 17.071,
+          "auctionDate": "2012-10-04",
+          "bids100mYen": 71856.0,
+          "accepted100mYen": 21139.0
+        },
+        {
+          "month": "2012-11",
+          "days": 21,
+          "yieldSumPct": 15.865,
+          "auctionDate": "2012-11-01",
+          "bids100mYen": 84781.0,
+          "accepted100mYen": 20928.0
+        },
+        {
+          "month": "2012-12",
+          "days": 19,
+          "yieldSumPct": 14.011,
+          "auctionDate": "2012-12-04",
+          "bids100mYen": 81016.0,
+          "accepted100mYen": 21050.0
+        },
+        {
+          "month": "2013-01",
+          "days": 19,
+          "yieldSumPct": 14.777,
+          "auctionDate": "2013-01-08",
+          "bids100mYen": 73851.0,
+          "accepted100mYen": 20955.0
+        },
+        {
+          "month": "2013-02",
+          "days": 19,
+          "yieldSumPct": 14.341,
+          "auctionDate": "2013-02-05",
+          "bids100mYen": 59943.0,
+          "accepted100mYen": 21784.0
+        },
+        {
+          "month": "2013-03",
+          "days": 20,
+          "yieldSumPct": 12.093,
+          "auctionDate": "2013-03-05",
+          "bids100mYen": 51904.0,
+          "accepted100mYen": 21890.0
+        }
+      ]
+    },
+    {
+      "fy": 2013,
+      "couponPct": 1.15,
+      "months": [
+        {
+          "month": "2013-04",
+          "days": 21,
+          "yieldSumPct": 12.091,
+          "auctionDate": "2013-04-02",
+          "bids100mYen": 70170.0,
+          "accepted100mYen": 21796.0
+        },
+        {
+          "month": "2013-05",
+          "days": 21,
+          "yieldSumPct": 16.527,
+          "auctionDate": "2013-05-01",
+          "bids100mYen": 81067.0,
+          "accepted100mYen": 21873.0
+        },
+        {
+          "month": "2013-06",
+          "days": 20,
+          "yieldSumPct": 16.905,
+          "auctionDate": "2013-06-04",
+          "bids100mYen": 68896.0,
+          "accepted100mYen": 21922.0
+        },
+        {
+          "month": "2013-07",
+          "days": 22,
+          "yieldSumPct": 18.181,
+          "auctionDate": "2013-07-02",
+          "bids100mYen": 52603.0,
+          "accepted100mYen": 21847.0
+        },
+        {
+          "month": "2013-08",
+          "days": 22,
+          "yieldSumPct": 16.748,
+          "auctionDate": "2013-08-01",
+          "bids100mYen": 76527.0,
+          "accepted100mYen": 21774.0
+        },
+        {
+          "month": "2013-09",
+          "days": 19,
+          "yieldSumPct": 13.706,
+          "auctionDate": "2013-09-03",
+          "bids100mYen": 76079.0,
+          "accepted100mYen": 21733.0
+        },
+        {
+          "month": "2013-10",
+          "days": 22,
+          "yieldSumPct": 13.999,
+          "auctionDate": "2013-10-01",
+          "bids100mYen": 81592.0,
+          "accepted100mYen": 21829.0
+        },
+        {
+          "month": "2013-11",
+          "days": 20,
+          "yieldSumPct": 12.347,
+          "auctionDate": "2013-11-06",
+          "bids100mYen": 80372.0,
+          "accepted100mYen": 21769.0
+        },
+        {
+          "month": "2013-12",
+          "days": 20,
+          "yieldSumPct": 13.381,
+          "auctionDate": "2013-12-05",
+          "bids100mYen": 87277.0,
+          "accepted100mYen": 21773.0
+        },
+        {
+          "month": "2014-01",
+          "days": 19,
+          "yieldSumPct": 12.663,
+          "auctionDate": "2014-01-07",
+          "bids100mYen": 83669.0,
+          "accepted100mYen": 21777.0
+        },
+        {
+          "month": "2014-02",
+          "days": 19,
+          "yieldSumPct": 11.522,
+          "auctionDate": "2014-02-04",
+          "bids100mYen": 70516.0,
+          "accepted100mYen": 21941.0
+        },
+        {
+          "month": "2014-03",
+          "days": 20,
+          "yieldSumPct": 12.296,
+          "auctionDate": "2014-03-04",
+          "bids100mYen": 76933.0,
+          "accepted100mYen": 21880.0
+        }
+      ]
+    },
+    {
+      "fy": 2014,
+      "couponPct": 1.11,
+      "months": [
+        {
+          "month": "2014-04",
+          "days": 21,
+          "yieldSumPct": 12.939,
+          "auctionDate": "2014-04-01",
+          "bids100mYen": 103648.0,
+          "accepted100mYen": 21759.0
+        },
+        {
+          "month": "2014-05",
+          "days": 20,
+          "yieldSumPct": 12.093,
+          "auctionDate": "2014-05-08",
+          "bids100mYen": 77553.0,
+          "accepted100mYen": 21905.0
+        },
+        {
+          "month": "2014-06",
+          "days": 21,
+          "yieldSumPct": 12.333,
+          "auctionDate": "2014-06-03",
+          "bids100mYen": 82020.0,
+          "accepted100mYen": 21904.0
+        },
+        {
+          "month": "2014-07",
+          "days": 22,
+          "yieldSumPct": 11.998,
+          "auctionDate": "2014-07-03",
+          "bids100mYen": 75584.0,
+          "accepted100mYen": 22029.0
+        },
+        {
+          "month": "2014-08",
+          "days": 21,
+          "yieldSumPct": 10.957,
+          "auctionDate": "2014-08-05",
+          "bids100mYen": 93374.0,
+          "accepted100mYen": 21781.0
+        },
+        {
+          "month": "2014-09",
+          "days": 20,
+          "yieldSumPct": 10.689,
+          "auctionDate": "2014-09-02",
+          "bids100mYen": 78824.0,
+          "accepted100mYen": 21999.0
+        },
+        {
+          "month": "2014-10",
+          "days": 22,
+          "yieldSumPct": 10.818,
+          "auctionDate": "2014-10-02",
+          "bids100mYen": 76402.0,
+          "accepted100mYen": 21967.0
+        },
+        {
+          "month": "2014-11",
+          "days": 18,
+          "yieldSumPct": 8.568,
+          "auctionDate": "2014-11-05",
+          "bids100mYen": 77415.0,
+          "accepted100mYen": 22120.0
+        },
+        {
+          "month": "2014-12",
+          "days": 21,
+          "yieldSumPct": 7.957,
+          "auctionDate": "2014-12-02",
+          "bids100mYen": 66093.0,
+          "accepted100mYen": 21974.0
+        },
+        {
+          "month": "2015-01",
+          "days": 19,
+          "yieldSumPct": 5.104,
+          "auctionDate": "2015-01-06",
+          "bids100mYen": 74971.0,
+          "accepted100mYen": 21893.0
+        },
+        {
+          "month": "2015-02",
+          "days": 19,
+          "yieldSumPct": 7.198,
+          "auctionDate": "2015-02-03",
+          "bids100mYen": 58822.0,
+          "accepted100mYen": 21912.0
+        },
+        {
+          "month": "2015-03",
+          "days": 22,
+          "yieldSumPct": 8.237,
+          "auctionDate": "2015-03-03",
+          "bids100mYen": 60406.0,
+          "accepted100mYen": 21807.0
+        }
+      ]
+    },
+    {
+      "fy": 2015,
+      "couponPct": 1.08,
+      "months": [
+        {
+          "month": "2015-04",
+          "days": 21,
+          "yieldSumPct": 6.969,
+          "auctionDate": "2015-04-02",
+          "bids100mYen": 60036.0,
+          "accepted100mYen": 21858.0
+        },
+        {
+          "month": "2015-05",
+          "days": 18,
+          "yieldSumPct": 7.524,
+          "auctionDate": "2015-05-12",
+          "bids100mYen": 49186.0,
+          "accepted100mYen": 21945.0
+        },
+        {
+          "month": "2015-06",
+          "days": 22,
+          "yieldSumPct": 10.182,
+          "auctionDate": "2015-06-02",
+          "bids100mYen": 59073.0,
+          "accepted100mYen": 21819.0
+        },
+        {
+          "month": "2015-07",
+          "days": 22,
+          "yieldSumPct": 9.638,
+          "auctionDate": "2015-07-02",
+          "bids100mYen": 57168.0,
+          "accepted100mYen": 21830.0
+        },
+        {
+          "month": "2015-08",
+          "days": 21,
+          "yieldSumPct": 8.259,
+          "auctionDate": "2015-08-04",
+          "bids100mYen": 62345.0,
+          "accepted100mYen": 21919.0
+        },
+        {
+          "month": "2015-09",
+          "days": 19,
+          "yieldSumPct": 6.752,
+          "auctionDate": "2015-09-01",
+          "bids100mYen": 76536.0,
+          "accepted100mYen": 21765.0
+        },
+        {
+          "month": "2015-10",
+          "days": 21,
+          "yieldSumPct": 6.687,
+          "auctionDate": "2015-10-01",
+          "bids100mYen": 66176.0,
+          "accepted100mYen": 21864.0
+        },
+        {
+          "month": "2015-11",
+          "days": 19,
+          "yieldSumPct": 6.066,
+          "auctionDate": "2015-11-05",
+          "bids100mYen": 61112.0,
+          "accepted100mYen": 21811.0
+        },
+        {
+          "month": "2015-12",
+          "days": 21,
+          "yieldSumPct": 6.146,
+          "auctionDate": "2015-12-01",
+          "bids100mYen": 77262.0,
+          "accepted100mYen": 21725.0
+        },
+        {
+          "month": "2016-01",
+          "days": 19,
+          "yieldSumPct": 4.239,
+          "auctionDate": "2016-01-05",
+          "bids100mYen": 71069.0,
+          "accepted100mYen": 21861.0
+        },
+        {
+          "month": "2016-02",
+          "days": 20,
+          "yieldSumPct": 0.498,
+          "auctionDate": "2016-02-02",
+          "bids100mYen": 68955.0,
+          "accepted100mYen": 21985.0
+        },
+        {
+          "month": "2016-03",
+          "days": 22,
+          "yieldSumPct": -1.39,
+          "auctionDate": "2016-03-01",
+          "bids100mYen": 69973.0,
+          "accepted100mYen": 21879.0
+        }
+      ]
+    },
+    {
       "fy": 2016,
       "couponPct": 1.01,
       "months": [

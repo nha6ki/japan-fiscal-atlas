@@ -2,6 +2,1386 @@
   "unit": "100 million yen",
   "years": [
     {
+      "year": 1996,
+      "budget": {
+        "spending": 751049,
+        "social": 142879,
+        "local": 136038,
+        "debt": 163752,
+        "revenue": 751049,
+        "tax": 513450,
+        "bonds": 210290,
+        "otherRevenue": 27309,
+        "otherSpending": 308380,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 788479,
+        "social": 150323,
+        "local": 139450,
+        "debt": 160839,
+        "revenue": 818090,
+        "tax": 520601,
+        "bonds": 217483,
+        "otherRevenue": 80006,
+        "otherSpending": 337867,
+        "balance": 29611
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/1996/dlpdf/DL199611001.pdf#page=33"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/1996/dlpdf/DL199672001.pdf#page=8"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 10.7,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 1997,
+      "budget": {
+        "spending": 773900,
+        "social": 145501,
+        "local": 154810,
+        "debt": 168023,
+        "revenue": 773900,
+        "tax": 578020,
+        "bonds": 167070,
+        "otherRevenue": 28810,
+        "otherSpending": 305566,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 784703,
+        "social": 153855,
+        "local": 154810,
+        "debt": 159258,
+        "revenue": 801705,
+        "tax": 539415,
+        "bonds": 184580,
+        "otherRevenue": 77710,
+        "otherSpending": 316780,
+        "balance": 17002
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/1997/dlpdf/DL199711001.pdf#page=32"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/1997/dlpdf/DL199772001.pdf#page=7"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 10.6,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 1998,
+      "budget": {
+        "spending": 776692,
+        "social": 148431,
+        "local": 158702,
+        "debt": 172628,
+        "revenue": 776692,
+        "tax": 585220,
+        "bonds": 155570,
+        "otherRevenue": 35902,
+        "otherSpending": 296931,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 843918,
+        "social": 156582,
+        "local": 143046,
+        "debt": 176985,
+        "revenue": 897827,
+        "tax": 494319,
+        "bonds": 340000,
+        "otherRevenue": 63508,
+        "otherSpending": 367305,
+        "balance": 53909
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/1998/dlpdf/DL199811001.pdf#page=80"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/1998/dlpdf/DL199872001.pdf#page=8"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 10.8,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 1999,
+      "budget": {
+        "spending": 818601,
+        "social": 160950,
+        "local": 135230,
+        "debt": 198319,
+        "revenue": 818601,
+        "tax": 471190,
+        "bonds": 310500,
+        "otherRevenue": 36911,
+        "otherSpending": 324102,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 890374,
+        "social": 190224,
+        "local": 130843,
+        "debt": 202719,
+        "revenue": 943763,
+        "tax": 472345,
+        "bonds": 375136,
+        "otherRevenue": 96282,
+        "otherSpending": 366588,
+        "balance": 53389
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/1999/dlpdf/DL199911001.pdf#page=33"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/1999/dlpdf/DL199972001.pdf#page=7"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 10.5,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2000,
+      "budget": {
+        "spending": 849871,
+        "social": 167666,
+        "local": 149304,
+        "debt": 219653,
+        "revenue": 849871,
+        "tax": 486590,
+        "bonds": 326100,
+        "otherRevenue": 37181,
+        "otherSpending": 313248,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 893210,
+        "social": 176364,
+        "local": 158289,
+        "debt": 214461,
+        "revenue": 933610,
+        "tax": 507125,
+        "bonds": 330040,
+        "otherRevenue": 96445,
+        "otherSpending": 344096,
+        "balance": 40400
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2000/dlpdf/DL200011001.pdf#page=38"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2000/dlpdf/DL200072001.pdf#page=7"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 10.0,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2001,
+      "budget": {
+        "spending": 826524,
+        "social": 175552,
+        "local": 168230,
+        "debt": 171705,
+        "revenue": 826524,
+        "tax": 507270,
+        "bonds": 283180,
+        "otherRevenue": 36074,
+        "otherSpending": 311037,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 848111,
+        "social": 192914,
+        "local": 167056,
+        "debt": 158289,
+        "revenue": 869030,
+        "tax": 479481,
+        "bonds": 300000,
+        "otherRevenue": 89549,
+        "otherSpending": 329852,
+        "balance": 20919
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2001/dlpdf/DL200111001.pdf#page=36"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2001/dlpdf/DL200172001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 9.4,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2002,
+      "budget": {
+        "spending": 812300,
+        "social": 182795,
+        "local": 170116,
+        "debt": 166712,
+        "revenue": 812300,
+        "tax": 468160,
+        "bonds": 300000,
+        "otherRevenue": 44140,
+        "otherSpending": 292677,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 836743,
+        "social": 196326,
+        "local": 164791,
+        "debt": 156003,
+        "revenue": 872890,
+        "tax": 438332,
+        "bonds": 349680,
+        "otherRevenue": 84878,
+        "otherSpending": 319623,
+        "balance": 36147
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2002/dlpdf/DL200211001.pdf#page=36"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2002/dlpdf/DL200272001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 8.6,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2003,
+      "budget": {
+        "spending": 817891,
+        "social": 189907,
+        "local": 173988,
+        "debt": 167981,
+        "revenue": 817891,
+        "tax": 417860,
+        "bonds": 364450,
+        "otherRevenue": 35581,
+        "otherSpending": 286015,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 824160,
+        "social": 197201,
+        "local": 173988,
+        "debt": 155440,
+        "revenue": 856228,
+        "tax": 432824,
+        "bonds": 353450,
+        "otherRevenue": 69954,
+        "otherSpending": 297531,
+        "balance": 32068
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2003/dlpdf/DL200311001.pdf#page=37"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2003/dlpdf/DL200372001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 7.8,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2004,
+      "budget": {
+        "spending": 821109,
+        "social": 197970,
+        "local": 164935,
+        "debt": 175686,
+        "revenue": 821109,
+        "tax": 417470,
+        "bonds": 365900,
+        "otherRevenue": 37739,
+        "otherSpending": 282518,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 848968,
+        "social": 202860,
+        "local": 176621,
+        "debt": 175149,
+        "revenue": 888975,
+        "tax": 455890,
+        "bonds": 354900,
+        "otherRevenue": 78185,
+        "otherSpending": 294338,
+        "balance": 40007
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2004/dlpdf/DL200411001.pdf#page=41"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2004/dlpdf/DL200472001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 7.3,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2005,
+      "budget": {
+        "spending": 821829,
+        "social": 203808,
+        "local": 160889,
+        "debt": 184422,
+        "revenue": 821829,
+        "tax": 440070,
+        "bonds": 343900,
+        "otherRevenue": 37859,
+        "otherSpending": 272710,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 855196,
+        "social": 206031,
+        "local": 174406,
+        "debt": 187360,
+        "revenue": 890003,
+        "tax": 490654,
+        "bonds": 312690,
+        "otherRevenue": 86659,
+        "otherSpending": 287399,
+        "balance": 34807
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2005/dlpdf/DL200511001.pdf#page=40"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2005/dlpdf/DL200572001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 7.0,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2006,
+      "budget": {
+        "spending": 796860,
+        "social": 205739,
+        "local": 145584,
+        "debt": 187616,
+        "revenue": 796860,
+        "tax": 458780,
+        "bonds": 299730,
+        "otherRevenue": 38350,
+        "otherSpending": 257921,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 814455,
+        "social": 205550,
+        "local": 167010,
+        "debt": 180369,
+        "revenue": 844127,
+        "tax": 490691,
+        "bonds": 274700,
+        "otherRevenue": 78736,
+        "otherSpending": 261526,
+        "balance": 29672
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2006/dlpdf/DL200611001.pdf#page=37"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2006/dlpdf/DL200672001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 7.0,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2007,
+      "budget": {
+        "spending": 829088,
+        "social": 211409,
+        "local": 149316,
+        "debt": 209988,
+        "revenue": 829088,
+        "tax": 534670,
+        "bonds": 254320,
+        "otherRevenue": 40098,
+        "otherSpending": 258375,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 818426,
+        "social": 211410,
+        "local": 149316,
+        "debt": 192904,
+        "revenue": 845535,
+        "tax": 510182,
+        "bonds": 253820,
+        "otherRevenue": 81533,
+        "otherSpending": 264796,
+        "balance": 27109
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2007/dlpdf/DL200711001.pdf#page=36"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2007/dlpdf/DL200772001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 7.4,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2008,
+      "budget": {
+        "spending": 830613,
+        "social": 217824,
+        "local": 156136,
+        "debt": 201632,
+        "revenue": 830613,
+        "tax": 535540,
+        "bonds": 253480,
+        "otherRevenue": 41593,
+        "otherSpending": 255021,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 846974,
+        "social": 225617,
+        "local": 156792,
+        "debt": 191665,
+        "revenue": 892082,
+        "tax": 442673,
+        "bonds": 331680,
+        "otherRevenue": 117729,
+        "otherSpending": 272900,
+        "balance": 45108
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2008/dlpdf/DL200811001.pdf#page=38"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2008/dlpdf/DL200872001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 7.6,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2009,
+      "budget": {
+        "spending": 885480,
+        "social": 248344,
+        "local": 165733,
+        "debt": 202437,
+        "revenue": 885480,
+        "tax": 461030,
+        "bonds": 332940,
+        "otherRevenue": 91510,
+        "otherSpending": 268966,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 1009734,
+        "social": 287162,
+        "local": 165733,
+        "debt": 184448,
+        "revenue": 1071142,
+        "tax": 387331,
+        "bonds": 519550,
+        "otherRevenue": 164261,
+        "otherSpending": 372391,
+        "balance": 61408
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2009/dlpdf/DL200911001.pdf#page=38"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2009/dlpdf/DL200972001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 7.7,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2010,
+      "budget": {
+        "spending": 922992,
+        "social": 272686,
+        "local": 174777,
+        "debt": 206491,
+        "revenue": 922992,
+        "tax": 373960,
+        "bonds": 443030,
+        "otherRevenue": 106002,
+        "otherSpending": 269038,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 953123,
+        "social": 282489,
+        "local": 187903,
+        "debt": 195439,
+        "revenue": 1005346,
+        "tax": 414868,
+        "bonds": 423030,
+        "otherRevenue": 167448,
+        "otherSpending": 287292,
+        "balance": 52223
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2010/dlpdf/DL201011001.pdf#page=39"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2010/dlpdf/DL201072001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 7.9,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2011,
+      "budget": {
+        "spending": 924116,
+        "social": 287079,
+        "local": 167845,
+        "debt": 215491,
+        "revenue": 924116,
+        "tax": 409270,
+        "bonds": 442980,
+        "otherRevenue": 71866,
+        "otherSpending": 253701,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 1007154,
+        "social": 297777,
+        "local": 194507,
+        "debt": 196277,
+        "revenue": 1099795,
+        "tax": 428326,
+        "bonds": 540480,
+        "otherRevenue": 130989,
+        "otherSpending": 318593,
+        "balance": 92641
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2011/dlpdf/DL201111001.pdf#page=39"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2011/dlpdf/DL201172001.pdf#page=7"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 8.1,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2012,
+      "budget": {
+        "spending": 903339,
+        "social": 263901,
+        "local": 165940,
+        "debt": 219442,
+        "revenue": 903339,
+        "tax": 423460,
+        "bonds": 442440,
+        "otherRevenue": 37439,
+        "otherSpending": 254056,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 970872,
+        "social": 291976,
+        "local": 168847,
+        "debt": 210107,
+        "revenue": 1077620,
+        "tax": 439314,
+        "bonds": 500492,
+        "otherRevenue": 137814,
+        "otherSpending": 299942,
+        "balance": 106748
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2012/dlpdf/DL201211001.pdf#page=39"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2012/dlpdf/DL201272001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 8.0,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2013,
+      "budget": {
+        "spending": 926115,
+        "social": 291224,
+        "local": 163927,
+        "debt": 222415,
+        "revenue": 926115,
+        "tax": 430960,
+        "bonds": 454620,
+        "otherRevenue": 40535,
+        "otherSpending": 248549,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 1001889,
+        "social": 292320,
+        "local": 175535,
+        "debt": 212935,
+        "revenue": 1060447,
+        "tax": 469529,
+        "bonds": 434545,
+        "otherRevenue": 156373,
+        "otherSpending": 321099,
+        "balance": 58558
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2013/dlpdf/DL201311001.pdf#page=37"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2013/dlpdf/DL201372001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 8.1,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2014,
+      "budget": {
+        "spending": 958823,
+        "social": 305175,
+        "local": 161424,
+        "debt": 232702,
+        "revenue": 958823,
+        "tax": 500010,
+        "bonds": 412500,
+        "otherRevenue": 46313,
+        "otherSpending": 259522,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 988135,
+        "social": 301709,
+        "local": 170963,
+        "debt": 221857,
+        "revenue": 1046791,
+        "tax": 539707,
+        "bonds": 384929,
+        "otherRevenue": 122155,
+        "otherSpending": 293606,
+        "balance": 58656
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2014/dlpdf/DL201411001.pdf#page=39"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2014/dlpdf/DL201472001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 8.3,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
+      "year": 2015,
+      "budget": {
+        "spending": 963420,
+        "social": 315297,
+        "local": 155357,
+        "debt": 234507,
+        "revenue": 963420,
+        "tax": 545250,
+        "bonds": 368630,
+        "otherRevenue": 49540,
+        "otherSpending": 258259,
+        "balance": 0
+      },
+      "actual": {
+        "spending": 982303,
+        "social": 313977,
+        "local": 168008,
+        "debt": 224635,
+        "revenue": 1021753,
+        "tax": 562854,
+        "bonds": 349183,
+        "otherRevenue": 109716,
+        "otherSpending": 275683,
+        "balance": 39450
+      },
+      "sources": [
+        {
+          "ja": "当初予算・歳入",
+          "en": "Initial revenue budget",
+          "url": "https://www.bb.mof.go.jp/server/2015/dlpdf/DL201511001.pdf#page=40"
+        },
+        {
+          "ja": "当初予算・主要経費（第19表②）",
+          "en": "Initial expenditure by function (Table 19-2)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/19b.xlsx"
+        },
+        {
+          "ja": "補正後予算・歳入決算（公債金）",
+          "en": "Final budget and actual bond proceeds",
+          "url": "https://www.bb.mof.go.jp/server/2015/dlpdf/DL201572001.pdf#page=6"
+        },
+        {
+          "ja": "歳入決算（第4表）",
+          "en": "Final revenue by source (Table 4)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/04.xlsx"
+        },
+        {
+          "ja": "歳出決算（第20表）",
+          "en": "Final spending by function (Table 20)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx"
+        },
+        {
+          "ja": "一般会計総額（第1表）",
+          "en": "General Account totals (Table 1)",
+          "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
+        },
+        {
+          "ja": "当初・補正後・決算の税収",
+          "en": "Tax and stamp revenue at each budget stage",
+          "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/basic_data/202604/sy202604c.pdf"
+        }
+      ],
+      "interest": {
+        "trillionYen": 8.3,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/seifuan2026/04.pdf#page=8",
+        "decimalPlaces": 1
+      }
+    },
+    {
       "year": 2016,
       "budget": {
         "spending": 967218,
@@ -53,7 +1433,12 @@
           "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
           "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
         }
-      ]
+      ],
+      "interest": {
+        "trillionYen": 8.241265168,
+        "source": "https://warp.ndl.go.jp/20250108/20250106210237/www.mof.go.jp/policy/budget/budger_workflow/account/fy2020/kessan_02_06.pdf#page=2",
+        "decimalPlaces": 2
+      }
     },
     {
       "year": 2017,
@@ -107,7 +1492,12 @@
           "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
           "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
         }
-      ]
+      ],
+      "interest": {
+        "trillionYen": 7.940383157,
+        "source": "https://warp.ndl.go.jp/20250108/20250106210237/www.mof.go.jp/policy/budget/budger_workflow/account/fy2020/kessan_02_06.pdf#page=2",
+        "decimalPlaces": 2
+      }
     },
     {
       "year": 2018,
@@ -161,7 +1551,12 @@
           "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
           "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
         }
-      ]
+      ],
+      "interest": {
+        "trillionYen": 7.770497817,
+        "source": "https://warp.ndl.go.jp/20250108/20250106210237/www.mof.go.jp/policy/budget/budger_workflow/account/fy2020/kessan_02_06.pdf#page=2",
+        "decimalPlaces": 2
+      }
     },
     {
       "year": 2019,
@@ -215,7 +1610,12 @@
           "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
           "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
         }
-      ]
+      ],
+      "interest": {
+        "trillionYen": 7.596069268,
+        "source": "https://warp.ndl.go.jp/20250108/20250106210237/www.mof.go.jp/policy/budget/budger_workflow/account/fy2020/kessan_02_06.pdf#page=2",
+        "decimalPlaces": 2
+      }
     },
     {
       "year": 2020,
@@ -269,7 +1669,12 @@
           "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
           "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
         }
-      ]
+      ],
+      "interest": {
+        "trillionYen": 7.377057568,
+        "source": "https://warp.ndl.go.jp/20250108/20250106210237/www.mof.go.jp/policy/budget/budger_workflow/account/fy2020/kessan_02_06.pdf#page=2",
+        "decimalPlaces": 2
+      }
     },
     {
       "year": 2021,
@@ -323,7 +1728,12 @@
           "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
           "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
         }
-      ]
+      ],
+      "interest": {
+        "trillionYen": 7.193825071,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/account/fy2022/kessan_04_06.pdf#page=2",
+        "decimalPlaces": 2
+      }
     },
     {
       "year": 2022,
@@ -377,7 +1787,12 @@
           "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
           "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
         }
-      ]
+      ],
+      "interest": {
+        "trillionYen": 7.148919937,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/account/fy2022/kessan_04_06.pdf#page=1",
+        "decimalPlaces": 2
+      }
     },
     {
       "year": 2023,
@@ -431,7 +1846,12 @@
           "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
           "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
         }
-      ]
+      ],
+      "interest": {
+        "trillionYen": 7.413894507,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/account/fy2023/kessan_05_06.pdf#page=1",
+        "decimalPlaces": 2
+      }
     },
     {
       "year": 2024,
@@ -485,7 +1905,12 @@
           "en": "Budget and final revenue and expenditure totals (Fiscal Statistics, Table 1)",
           "url": "https://www.mof.go.jp/policy/budget/reference/statistics/01.xlsx"
         }
-      ]
+      ],
+      "interest": {
+        "trillionYen": 7.948868153,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/account/fy2024/kessan_06_06.pdf#page=1",
+        "decimalPlaces": 2
+      }
     },
     {
       "year": 2025,
@@ -534,7 +1959,12 @@
           "en": "FY2025 final revenue and expenditure totals in yen (summary, p. 2)",
           "url": "https://www.mof.go.jp/policy/budget/budger_workflow/account/fy2025/07kessangaiyou.pdf#page=2"
         }
-      ]
+      ],
+      "interest": {
+        "trillionYen": 9.104799759,
+        "source": "https://www.mof.go.jp/policy/budget/budger_workflow/account/fy2025/kessan_07_05.pdf#page=1",
+        "decimalPlaces": 2
+      }
     }
   ],
   "rounding": {

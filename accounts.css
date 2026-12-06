@@ -132,7 +132,7 @@ body main { padding-block: clamp(1.65rem, 3.8vw, 3.25rem) 3.5rem; }
 .trend-key span + span::before { background: #ecc382; }
 .trend-plot { display: grid; grid-template-columns: 2.45em 1fr; height: 7rem; }
 .trend-scale { display: flex; justify-content: space-between; flex-direction: column; font: .75rem/1 system-ui,sans-serif; color: #d8e8df; }
-.trend-bars { display: flex; align-items: end; gap: 2.4%; padding-inline: 1%; background: linear-gradient(to bottom, #638278 1px, transparent 1px, transparent 49.5%, #638278 50%, transparent 50.8%); border-bottom: 1px solid #88a298; }
+.trend-bars { display: flex; align-items: end; gap: .55%; padding-inline: 1%; background: linear-gradient(to bottom, #638278 1px, transparent 1px, transparent 49.5%, #638278 50%, transparent 50.8%); border-bottom: 1px solid #88a298; }
 .trend-pair { flex: 1; height: 100%; display: flex; align-items: end; justify-content: center; gap: 1px; }
 .trend-pair i { width: 45%; max-width: .8rem; background: #a6dbbd; }
 .trend-pair i + i { background: #ecc382; }

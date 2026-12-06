@@ -2,6 +2,282 @@
   "unit": "100 million yen",
   "years": [
     {
+      "year": 1996,
+      "initial": 210290,
+      "rounds": [
+        {
+          "after": 223680,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/1996/dlpdf/DL199621001.pdf#page=14"
+        }
+      ],
+      "actual": 217483,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/1996/dlpdf/DL199672001.pdf#page=8"
+    },
+    {
+      "year": 1997,
+      "initial": 167070,
+      "rounds": [
+        {
+          "after": 184580,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/1997/dlpdf/DL199721001.pdf#page=13"
+        }
+      ],
+      "actual": 184580,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/1997/dlpdf/DL199772001.pdf#page=7"
+    },
+    {
+      "year": 1998,
+      "initial": 155570,
+      "rounds": [
+        {
+          "after": 216750,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/1998/dlpdf/DL199821001.pdf#page=14"
+        },
+        {
+          "after": 216750,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/1998/dlpdf/DL199821002.pdf"
+        },
+        {
+          "after": 340000,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/1998/dlpdf/DL199821003.pdf#page=18"
+        }
+      ],
+      "actual": 340000,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/1998/dlpdf/DL199872001.pdf#page=8"
+    },
+    {
+      "year": 1999,
+      "initial": 310500,
+      "rounds": [
+        {
+          "after": 310500,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/1999/dlpdf/DL199921001.pdf"
+        },
+        {
+          "after": 386160,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/1999/dlpdf/DL199921002.pdf#page=19"
+        }
+      ],
+      "actual": 375136,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/1999/dlpdf/DL199972001.pdf#page=7"
+    },
+    {
+      "year": 2000,
+      "initial": 326100,
+      "rounds": [
+        {
+          "after": 345980,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2000/dlpdf/DL200021001.pdf#page=21"
+        }
+      ],
+      "actual": 330040,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2000/dlpdf/DL200072001.pdf#page=7"
+    },
+    {
+      "year": 2001,
+      "initial": 283180,
+      "rounds": [
+        {
+          "after": 300000,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2001/dlpdf/DL200121001.pdf#page=14"
+        },
+        {
+          "after": 300000,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2001/dlpdf/DL200121002.pdf"
+        }
+      ],
+      "actual": 300000,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2001/dlpdf/DL200172001.pdf#page=6"
+    },
+    {
+      "year": 2002,
+      "initial": 300000,
+      "rounds": [
+        {
+          "after": 349680,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2002/dlpdf/DL200221001.pdf#page=13"
+        }
+      ],
+      "actual": 349680,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2002/dlpdf/DL200272001.pdf#page=6"
+    },
+    {
+      "year": 2003,
+      "initial": 364450,
+      "rounds": [
+        {
+          "after": 364450,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2003/dlpdf/DL200321001.pdf#page=11"
+        }
+      ],
+      "actual": 353450,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2003/dlpdf/DL200372001.pdf#page=6"
+    },
+    {
+      "year": 2004,
+      "initial": 365900,
+      "rounds": [
+        {
+          "after": 365900,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2004/dlpdf/DL200421001.pdf#page=13"
+        }
+      ],
+      "actual": 354900,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2004/dlpdf/DL200472001.pdf#page=6"
+    },
+    {
+      "year": 2005,
+      "initial": 343900,
+      "rounds": [
+        {
+          "after": 334690,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2005/dlpdf/DL200521001.pdf#page=12"
+        }
+      ],
+      "actual": 312690,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2005/dlpdf/DL200572001.pdf#page=6"
+    },
+    {
+      "year": 2006,
+      "initial": 299730,
+      "rounds": [
+        {
+          "after": 274700,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2006/dlpdf/DL200621001.pdf#page=13"
+        }
+      ],
+      "actual": 274700,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2006/dlpdf/DL200672001.pdf#page=6"
+    },
+    {
+      "year": 2007,
+      "initial": 254320,
+      "rounds": [
+        {
+          "after": 254320,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2007/dlpdf/DL200721001.pdf#page=13"
+        }
+      ],
+      "actual": 253820,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2007/dlpdf/DL200772001.pdf#page=6"
+    },
+    {
+      "year": 2008,
+      "initial": 253480,
+      "rounds": [
+        {
+          "after": 257430,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2008/dlpdf/DL200821001.pdf#page=11"
+        },
+        {
+          "after": 331680,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2008/dlpdf/DL200821002.pdf#page=15"
+        }
+      ],
+      "actual": 331680,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2008/dlpdf/DL200872001.pdf#page=6"
+    },
+    {
+      "year": 2009,
+      "initial": 332940,
+      "rounds": [
+        {
+          "after": 441130,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2009/dlpdf/DL200921001.pdf#page=18"
+        },
+        {
+          "after": 534550,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2009/dlpdf/DL200921002.pdf#page=13"
+        }
+      ],
+      "actual": 519550,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2009/dlpdf/DL200972001.pdf#page=6"
+    },
+    {
+      "year": 2010,
+      "initial": 443030,
+      "rounds": [
+        {
+          "after": 443030,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2010/dlpdf/DL201021001.pdf#page=13"
+        }
+      ],
+      "actual": 423030,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2010/dlpdf/DL201072001.pdf#page=6"
+    },
+    {
+      "year": 2011,
+      "initial": 442980,
+      "rounds": [
+        {
+          "after": 442980,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2011/dlpdf/DL201121001.pdf#page=14"
+        },
+        {
+          "after": 442980,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2011/dlpdf/DL201121002.pdf"
+        },
+        {
+          "after": 558480,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2011/dlpdf/DL201121003.pdf#page=29"
+        },
+        {
+          "after": 558480,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2011/dlpdf/DL201121004.pdf#page=13"
+        }
+      ],
+      "actual": 540480,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2011/dlpdf/DL201172001.pdf#page=7"
+    },
+    {
+      "year": 2012,
+      "initial": 442440,
+      "rounds": [
+        {
+          "after": 520492,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2012/dlpdf/DL201221001.pdf#page=15"
+        }
+      ],
+      "actual": 500492,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2012/dlpdf/DL201272001.pdf#page=6"
+    },
+    {
+      "year": 2013,
+      "initial": 454620,
+      "rounds": [
+        {
+          "after": 454620,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2013/dlpdf/DL201321001.pdf#page=15"
+        }
+      ],
+      "actual": 434545,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2013/dlpdf/DL201372001.pdf#page=6"
+    },
+    {
+      "year": 2014,
+      "initial": 412500,
+      "rounds": [
+        {
+          "after": 404929,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2014/dlpdf/DL201421001.pdf#page=15"
+        }
+      ],
+      "actual": 384929,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2014/dlpdf/DL201472001.pdf#page=6"
+    },
+    {
+      "year": 2015,
+      "initial": 368630,
+      "rounds": [
+        {
+          "after": 364183,
+          "budgetUrl": "https://www.bb.mof.go.jp/server/2015/dlpdf/DL201521001.pdf#page=15"
+        }
+      ],
+      "actual": 349183,
+      "settlementUrl": "https://www.bb.mof.go.jp/server/2015/dlpdf/DL201572001.pdf#page=6"
+    },
+    {
       "year": 2016,
       "initial": 344320,
       "rounds": [

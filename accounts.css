@@ -245,3 +245,26 @@ body main { padding-block: clamp(1.65rem, 3.8vw, 3.25rem) 3.5rem; }
 .rate-dot { stroke: #955113; stroke-width: 8; stroke-linecap: round; }
 .rates-range { margin-left: 2.9rem; justify-content: space-between; }
 @media (max-width: 580px) { .acct-table.rates-table tbody tr { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+
+/* The totals share one zero-based scale. All category changes share a centred scale. */
+.cmp-figures { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 1rem; margin: 1.25rem 0 1.7rem; }
+.cmp-figures figure { margin: 0; min-width: 0; background: #fff; border: 1px solid var(--rule); border-radius: 4px; padding: clamp(.9rem, 2vw, 1.5rem); }
+.cmp-figures figure:first-child { background: #f1f6f2; }
+.cmp-figures figcaption { color: var(--acct-ink); font: 650 1.24rem/1.4 var(--display); }
+.cmp-figures figcaption small { display: inline-block; color: #405752; font: 500 .82rem/1.4 system-ui,sans-serif; }
+.cmp-figures h4 { margin: 1rem 0 .4rem; font: 700 .88rem/1.5 system-ui,sans-serif; color: var(--acct-ink); }
+.cmp-figures ul { list-style: none; margin: 0; padding: 0; }
+.cmp-levels li { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: .16rem .45rem; margin-bottom: .7rem; font-size: .9rem; }
+.cmp-figures b { font-variant-numeric: tabular-nums; }
+.cmp-levels b { font-size: 1.15rem; }
+.cmp-track { grid-column: 1/-1; background: #dde6df; height: .67rem; }
+.cmp-track i { display: block; height: 100%; background: #687e81; }
+.cmp-levels li:nth-child(2) i { background: #236651; }
+.cmp-guide { margin: .45rem 0 .75rem; font-size: .85rem; color: #405752; }
+.cmp-deltas li { display: grid; grid-template-columns: minmax(0,1.12fr) minmax(0,1fr) minmax(4.8rem,auto); align-items: center; gap: .55rem; border-top: 1px solid #e1e8e2; padding: .23rem 0; font-size: .89rem; line-height: 1.4; }
+.cmp-deltas b { text-align: right; }
+@media (max-width: 760px) { .cmp-figures { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 450px) {
+  .cmp-deltas li { grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr) auto; gap: .36rem; }
+  .cmp-deltas b { min-width: 3.65rem; }
+}

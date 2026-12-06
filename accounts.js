@@ -99,6 +99,40 @@
     host.querySelector("#acct-display").addEventListener("change",updateCards);
     updateCards();
   }
+  function comparisonCharts(from, to, captions, format, exact) {
+    const unitLabel = exact ? t("億円","¥100 million") : t("兆円","¥ trillion");
+    const totals = ["revenue", "spending"];
+    const maximum = Math.max(1, ...totals.flatMap(key => [from[key], to[key]]));
+    const totalGroups = totals.map(key => {
+      const bars = [from, to].map((record, i) => `<li>
+        <span>${captions[i]}</span><b>${format(record[key])}</b>
+        <span class="cmp-track" aria-hidden="true"><i style="width:${100 * record[key] / maximum}%"></i></span>
+      </li>`).join("");
+      return `<h4>${labels[key]}</h4><ul class="cmp-levels">${bars}</ul>`;
+    }).join("");
+
+    const keys = [...revenueKeys, ...spendingKeys];
+    const maxChange = Math.max(1, ...keys.map(key => Math.abs(to[key] - from[key])));
+    function changes(group, heading) {
+      const rows = group.map(key => {
+        const delta = to[key] - from[key];
+        const display = !exact && delta !== 0 && Math.abs(delta) < 50
+          ? t(`${signed(delta, precise.format)}億円`, `${signed(delta, precise.format)} × ¥100m`)
+          : signed(delta, format);
+        return `<li><span>${labels[key]}</span>
+          <span class="acct-diverging" aria-hidden="true"><i class="${delta < 0 ? "acct-left" : "acct-right"}" style="width:${50 * Math.abs(delta) / maxChange}%"></i></span>
+          <b>${display}</b></li>`;
+      }).join("");
+      return `<h4>${heading}</h4><ul class="cmp-deltas">${rows}</ul>`;
+    }
+    return `<div class="cmp-figures">
+      <figure><figcaption>${t("歳入・歳出の規模","Revenue and expenditure totals")} <small>${unitLabel}</small></figcaption>
+        ${totalGroups}</figure>
+      <figure><figcaption>${t("内訳別の増減","Change by category")} <small>${unitLabel}</small></figcaption>
+        <p class="cmp-guide">${t("対象の決算から比較元を引いた差額。中央がゼロ、左が減少、右が増加です。","Selected outturn minus the comparison figure. From zero at the centre, decreases extend left and increases right.")}</p>
+        ${changes(revenueKeys,t("歳入","Revenue"))}${changes(spendingKeys,t("歳出","Expenditure"))}</figure>
+    </div>`;
+  }
   function compare(host,years){
     const current=years.at(-1), previous=years.at(-2)||current;
     const byYear=new Map(years.map(r=>[r.year,r]));
@@ -125,6 +159,7 @@
         ? analysisLink("explore", {"detail-year": b.year}, t("この2年度の公債金の増減を分解する","Trace the change in bond proceeds for these years"))
         : "";
       host.querySelector("#acct-comparison").innerHTML=`<section class="acct-section"><h2>${captions.join(t(" と "," and "))}</h2><p>${t(`対象年度の公債金は${money(bb.bonds)}兆円で、比較元との差は${signed(movement)}兆円です。`,`Bond proceeds in the selected outturn were ¥${money(bb.bonds)}tn, a change of ${signed(movement)} trillion yen from the comparison figure.`)}</p>
+        ${comparisonCharts(aa, bb, captions, fmt, exact)}
         ${table(exact?unit100:unit,[t("項目","Category"),...captions,t("差額","Difference")],rows,"acct-compare-table")}${related}</section>${sources([a,b])}`;
     }
     host.querySelectorAll("select").forEach(s=>s.addEventListener("change",update));

@@ -29,6 +29,106 @@
   const unit = t("金額は兆円","Amounts in trillions of yen");
   const unit100 = t("金額は億円","Amounts in hundreds of millions of yen");
   const formatLink = s => `<a href="${esc(s.url)}">${esc(english?s.en:s.ja)}</a>`;
+  const terms = {
+    general: [
+      t("一般会計", "General Account"),
+      t("国の基本的な仕事に使うお金をまとめた会計です。このサイトでは、国の一般会計に入ったお金と、そこから支払ったお金を比べます。", "The central government’s main account. The charts track money received and spent through this account.")
+    ],
+    flows: [
+      t("歳入・歳出", "Revenue and expenditure"),
+      t("歳入は、その年度に国に入るお金です。税金だけでなく、国債で借りたお金も含みます。歳出は、その年度に国が支払うお金です。", "Revenue is money received during the fiscal year, including taxes and borrowing. Expenditure is money paid out during that year.")
+    ],
+    tax: [
+      t("租税及印紙収入（税収）", "Taxes and stamp revenue"),
+      t("所得税・法人税・消費税などと印紙収入を合わせた一般会計の項目です。グラフでは「税収」と略しています。", "This General Account category includes income tax, corporation tax, consumption tax and stamp revenue. The charts shorten it to “tax receipts”.")
+    ],
+    bonds: [
+      t("公債金", "Government bond proceeds"),
+      t("国債を発行して、その年度の一般会計に受け入れたお金です。たとえば、公債金が前年の30兆円から20兆円に減った年も、20兆円を新たに借りています。", "Money the General Account raises by issuing bonds during the year. A fall from the previous year means it raised less through borrowing.")
+    ],
+    balance: [
+      t("歳入歳出差引額", "Closing balance"),
+      t("歳入合計から歳出合計を引いた額です。歳入には借りたお金も含むので、この額がプラスでも借金が減ったとは限りません。", "Total revenue minus total expenditure. Because revenue includes borrowing, a positive closing balance can coexist with an increase in debt.")
+    ],
+    budget: [
+      t("当初予算・決算", "Initial budget and outturn"),
+      t("当初予算は、その年度について国会が最初に決めた収入と支出の計画です。決算は、その年度に実際にいくら入り、いくら支払ったかをまとめた記録です。", "The initial budget is the first revenue and spending plan approved by the Diet for the fiscal year. The outturn records what was actually received and paid.")
+    ],
+    supp: [
+      t("補正予算・最終補正後", "Supplementary budget and final budget"),
+      t("当初予算の成立後に、収入の見込みや支出の計画を国会の議決で変えるのが補正予算です。「最終補正後」は、その年度の最後の補正まで反映した予算額です。", "A supplementary budget revises the plan after the Diet approves the initial budget. The final budget includes every supplement enacted for that fiscal year.")
+    ],
+    service: [
+      t("国債費・利払費", "Debt service and interest costs"),
+      t("国債費には、借りた元本を返すための費用と利子を払うための費用などが含まれます。このうち利子の負担を見るときに使うのが利払費です。", "Debt service covers principal repayments, interest and related costs. Interest costs measure the interest portion.")
+    ],
+    local: [
+      t("地方交付税交付金等", "Local allocation tax grants and related transfers"),
+      t("地域ごとの税収の差があっても自治体が行政サービスを提供できるよう、国から地方に渡すお金です。この集計には1999年度以降、地方特例交付金も含みます。", "Central government transfers that help local governments provide services despite differences in their tax bases. From FY1999 this series also includes special grants to local governments.")
+    ],
+    surplus: [
+      t("前年度剰余金受入", "Receipts from the previous year’s surplus"),
+      t("前の年度の決算で残ったお金のうち、当年度の歳入に入れた額です。補正予算では、追加の支出を賄う財源の一つになります。", "Money left over in the previous year’s accounts and brought into this year’s revenue. It can help pay for additional spending in a supplementary budget.")
+    ],
+    savings: [
+      t("既定経費の減額・歳出不用額", "Spending cuts and unspent appropriations"),
+      t("既定経費の減額は、すでに予算に計上した支出を補正で減らすことです。歳出不用額は、決算で、使わず翌年度にも繰り越さなかった予算額です。", "A spending cut reduces an existing appropriation when the budget is revised. At settlement, an unspent appropriation is an amount that was neither spent nor carried forward.")
+    ],
+    guarantee: [
+      t("政府保証枠", "Government guarantee ceiling"),
+      t("ほかの機関が借りたお金について、返済できなくなった場合に国が支払いを保証する限度額です。枠を広げた額が、そのまま国の支出や公債金に計上されるわけではありません。", "The maximum amount of another borrower’s debt the government can guarantee. Raising the ceiling allows more guarantees. A payment arises if the guarantee is called.")
+    ],
+    construction: [
+      t("建設公債金", "Construction bond proceeds"),
+      t("道路などの公共事業、国の出資や貸付けに必要なお金を、国債の発行で調達した収入です。", "Receipts from bonds issued to finance public works such as roads, government equity investments and loans.")
+    ],
+    deficit: [
+      t("特例公債金（赤字国債）", "Deficit-financing bond proceeds"),
+      t("税収などと建設公債でなお足りない財源を補うため、特別の法律に基づいて国債を発行して得た収入です。", "Receipts from bonds authorised by special legislation to cover a funding gap remaining after taxes, other revenue and construction bonds.")
+    ],
+    special: [
+      t("復興公債金・年金特例公債金", "Reconstruction and special pension bond proceeds"),
+      t("復興公債金は東日本大震災からの復興のために借りたお金です。年金特例公債金は、基礎年金の費用のうち国が負担する割合を2分の1とするために借りたお金です。", "Reconstruction bonds financed recovery from the Great East Japan Earthquake. Special pension bonds financed the increase in the central government’s share of basic pension costs to one half.")
+    ],
+    maturity: [
+      t("平均残存年限", "Average remaining maturity"),
+      t("いま残っている債務が満期を迎えるまでの年数を、金額で重みづけして平均したものです。平均が9年でも、返済期限は毎年別々に来ます。", "The average time left until outstanding debt falls due, weighted by the amount owed. A nine-year average can include bonds due next year and others due decades later.")
+    ],
+    refinance: [
+      t("償還・借換債", "Redemption and refunding bonds"),
+      t("償還は満期などに元本を返すこと。返済資金を新しい国債で調達するとき、その国債を借換債と呼びます。", "Redemption means paying back principal. When the government issues new bonds to pay principal coming due, those new bonds are called refunding bonds.")
+    ],
+    rates: [
+      t("市場利回り・残高の平均利率", "Market yield and average coupon"),
+      t("市場利回りは、いまの価格で国債を買い、満期まで持つ場合の年あたりの収益率です。残高の平均利率は、発行済みの国債の表面利率を残高で重みづけした平均です。", "Market yield is the annualised return from buying a bond at its current price and holding it to maturity. The average coupon weights the stated rates on outstanding bonds by the amount outstanding.")
+    ],
+    cover: [
+      t("応札倍率", "Bid-to-cover ratio"),
+      t("国債の入札に集まった申込額を、落札額で割った値です。たとえば落札額1兆円に対して申込みが3兆円なら3倍です。", "The value of bids submitted at a bond auction divided by the value accepted. Bids of ¥3 trillion for ¥1 trillion accepted give a ratio of 3.")
+    ],
+    contribution: [
+      t("寄与", "Contribution to a change"),
+      t("全体の増減のうち、各項目の変化に対応する金額です。たとえばほかの項目が同じなら、税収が1兆円増えると、必要な公債金は1兆円減ります。図では税収の寄与はマイナス1兆円です。", "How much of the total change corresponds to one item. With all other items held fixed, ¥1 trillion more in tax receipts means ¥1 trillion less in bond proceeds. The chart shows a contribution of −¥1 trillion.")
+    ]
+  };
+  const glossaryGroups = {
+    home: ["general", "flows", "tax", "bonds", "balance", "budget", "service", "local"],
+    compare: ["budget", "flows", "tax", "bonds", "balance", "service", "local"],
+    explore: ["tax", "bonds", "balance", "contribution"],
+    funding: ["budget", "supp", "surplus", "savings", "guarantee", "construction", "deficit", "special"],
+    risk: ["service", "maturity", "refinance", "rates", "cover"]
+  };
+  function glossary(group){
+    const title = group === "funding" ? t("補正の財源と国債の用語", "Terms for supplementary budgets and bonds") : t("このページの用語", "Terms on this page");
+    const rows = glossaryGroups[group].map(key => {
+      const [term, definition] = terms[key];
+      return `<dt>${term}</dt><dd>${definition}</dd>`;
+    }).join("");
+    const reference = group === "risk"
+      ? ["https://www.mof.go.jp/jgbs/reference/appendix/index.htm", t("国債等関係諸資料", "Government bond statistics (Japanese)")]
+      : ["https://www.mof.go.jp/policy/budget/reference/statistics/term.htm", t("予算・決算用語の解説", "Budget and accounts glossary (Japanese)")];
+    return `<details class="acct-glossary"><summary>${title}</summary><dl>${rows}</dl><p>${t("財務省の資料", "Ministry of Finance references")} · <a href="${reference[0]}">${reference[1]}</a>${group === "funding" ? ` · <a href="https://www.mof.go.jp/faq/budget/01aa.htm">${t("建設国債と赤字国債", "Construction and deficit-financing bonds (Japanese)")}</a> · <a href="https://www.mof.go.jp/tax_policy/summary/condition/a02.htm">${t("復興債・年金特例公債を含む財政資料", "Historical bond categories (Japanese)")}</a>` : ""}</p></details>`;
+  }
   let request;
 
   function table(caption, headers, rows, name=""){
@@ -223,7 +323,7 @@
         ? `<p>${t("財務省は、税収・税外収入と使わずに済む歳出の見込みを踏まえ、翌年度6月までに予定していた特例公債3兆円の発行を取りやめたと説明しています。","The Ministry of Finance says that expected tax and non-tax receipts and unspent appropriations allowed it to cancel ¥3 trillion of deficit-financing bonds scheduled for issuance by the following June.")} <a href="https://www.mof.go.jp/public_relations/finance/202607/202607d.html">${t("財務省の説明","Ministry’s account of the decision")}</a></p>`
         : `<p>${t("政府は、出納整理期間に税収や歳出不用の見込みを踏まえて特例公債の発行額を調整すると国会で説明しています。この年度の減額に個々の要因がどれだけ影響したかは未確認です。","The government has explained to the Diet that it adjusts deficit-financing bond issuance during the closing period as estimates of tax receipts and unspent appropriations become clearer. The contribution of each factor to this year’s reduction has not been established.")} <a href="https://kokkai.ndl.go.jp/simple/detail?minId=121114370X00220230309&spkNum=47">${t("制度の説明（参議院）","Government testimony on the process")}</a></p>`;
       panel.innerHTML = `<h2>${t(`${fy(row.year)}の公債金を当初予算から決算までたどる`,`Borrowing from initial budget to outturn in FY${row.year}`)}</h2>
-        <p>${scope}</p>${table(unit,[t("段階","Stage"), labels.bonds, t("直前の段階との差","Change from previous stage")],stages,"policy-stages")}
+        <p>${scope}</p>${glossary("funding")}${table(unit,[t("段階","Stage"), labels.bonds, t("直前の段階との差","Change from previous stage")],stages,"policy-stages")}
         <h3>${t("補正の財源をどう決めたか","How the government financed each supplement")}</h3><ol class="policy-notes">${notes}</ol>
         <h3>${t("決算で確認できること","What the final accounts show")}</h3>${historical ? settlementBreakdown(row) : `<p>${settlement}</p>`}${reason}
         <p class="policy-refs"><a href="${esc(row.settlementUrl)}">${t("歳入歳出決算","Final accounts")} (PDF)</a>${row.settlementDataUrl ? `<a href="${esc(row.settlementDataUrl)}">${t("歳入決算明細","Detailed final revenue accounts")} (CSV / ZIP)</a>` : ""}</p>
@@ -306,7 +406,11 @@
         return [...data.years].sort((a,b)=>a.year-b.year);
       }).catch(error=>{request=undefined;throw error;});
     }
-    return request.then(years=>{if(host.isConnected)render(host,years);}).catch(()=>{
+    return request.then(years=>{
+      if (!host.isConnected) return;
+      render(host,years);
+      host.querySelector(".acct-lead")?.insertAdjacentHTML("afterend", glossary(page));
+    }).catch(()=>{
       if(!host.isConnected)return;
       host.innerHTML=`<p role="alert">${t("決算データを読み込めませんでした。","The accounts could not be loaded.")} <button type="button">${t("再読み込み","Try again")}</button></p>`;
       host.querySelector("button").onclick=()=>showAccounts(page);

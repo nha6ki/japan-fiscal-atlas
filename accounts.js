@@ -165,6 +165,30 @@
     host.querySelectorAll("select").forEach(s=>s.addEventListener("change",update));
     update();
   }
+  function settlementBreakdown(row) {
+    const {bonds, tax} = row.settlementDetail;
+    const names = {
+      construction: t("建設公債金","Construction bonds"), deficit: t("特例公債金","Deficit-financing bonds"),
+      reconstruction: t("復興公債金","Reconstruction bonds"), pension: t("年金特例公債金","Special pension bonds")
+    };
+    const amount = n => t(precise.format(n) + "億円", "¥" + precise.format(n / 10) + " billion");
+    const lower = bonds.filter(b => b.actual < b.budget);
+    const shortfalls = lower.map(b => names[b.kind] + "が" + amount(b.budget - b.actual));
+    const bondText = lower.length
+      ? t(`最終補正後の予算に比べ、${shortfalls.join("、")}少なくなりました。`,
+          `${lower.map(b => names[b.kind] + " came in " + amount(b.budget - b.actual) + " below budget").join(". ")}.`)
+      : t(`建設公債金・特例公債金とも、億円単位では最終補正後の予算と同額でした。円単位では、公債金の決算額は合計${precise.format(row.settlementDetail.shortfallYen)}円、予算を下回りました。`,
+          `To the nearest ¥100 million, both construction and deficit-financing bond proceeds matched the final budget. At source precision, total proceeds were ¥${precise.format(row.settlementDetail.shortfallYen)} below budget.`);
+    const taxChange = tax.actual - tax.budget;
+    const taxText = t(`同じ年度の税収決算は、補正後の見込みを${amount(Math.abs(taxChange))}${taxChange >= 0 ? "上回りました" : "下回りました"}。`,
+      `Tax receipts for the same year were ${amount(Math.abs(taxChange))} ${taxChange >= 0 ? "above" : "below"} the final estimate.`);
+    const items = [...bonds.map(b => [names[b.kind], b]), [labels.tax, tax]];
+    const rows = items.map(([name, b]) => [`<a href="${esc(b.url)}">${name}</a>`,
+      precise.format(b.budget), precise.format(b.actual), signed(b.actual - b.budget, precise.format)]);
+    return `<p>${bondText} ${taxText}</p><details class="settlement-detail"><summary>${t("公債の種類別・税収の決算額を見る","Inspect outturns by bond type and for taxes")}</summary>
+      ${table(t("単位は億円。項目名から決算書の該当ページを開けます。","Amounts in ¥100 million. Each category links to its page in the final accounts."),
+        [t("歳入項目","Receipt"),t("最終補正後","Final budget"),t("決算","Outturn"),t("差額","Difference")], rows)}</details>`;
+  }
   let policyRequest;
   function renderPolicy(host, record){
     const panel = document.createElement("section");
@@ -172,7 +196,7 @@
     host.replaceChildren(panel);
     panel.innerHTML = `<p role="status">${t("補正予算を読み込んでいます。","Loading supplementary budgets…")}</p>`;
     if (!policyRequest) {
-      policyRequest = fetch((english ? "../" : "") + "bond-policy.json?v=30y1").then(response => {
+      policyRequest = fetch((english ? "../" : "") + "bond-policy.json?v=funding1").then(response => {
         if (!response.ok) throw Error("HTTP " + response.status);
         return response.json();
       }).then(data => data.years).catch(error => { policyRequest = undefined; throw error; });
@@ -186,28 +210,27 @@
       const notes = row.rounds.map((round, i) => {
         const before = i ? row.rounds[i - 1].after : row.initial;
         stages.push([roundName(i), money(round.after), signed(round.after - before)]);
-        if (!round.speechUrl) return `<li><a href="${esc(round.budgetUrl)}">${roundName(i)} · ${t("成立した補正予算書","Enacted supplementary budget")} (PDF)</a></li>`;
+        const contextLabel = round.contextUrl ? t("衆議院の予算審議記録","House of Representatives budget record") : t("国会での財政演説","Finance minister’s address to the Diet");
         return `<li><h4>${roundName(i)}</h4><p>${esc(t(round.ja, round.en))}</p>
-          <p class="policy-refs"><a href="${esc(round.speechUrl)}">${t("財務大臣の国会演説","Finance minister’s address")} (${esc(round.date)})</a><a href="${esc(round.budgetUrl)}">${t("成立した補正予算書","Enacted supplementary budget")} (PDF)</a></p></li>`;
+          <p class="policy-refs"><a href="${esc(round.contextUrl ?? round.speechUrl)}">${contextLabel} (${esc(round.date)})</a><a href="${esc(round.budgetUrl)}">${t("成立した補正予算書","Enacted supplementary budget")} (PDF)</a></p></li>`;
       }).join("");
       stages.push([t("決算","Outturn"), money(row.actual), signed(row.actual - row.rounds.at(-1).after)]);
       const scope = t("一般会計の歳入に計上した公債金。補正は各回の成立後の予算額、決算は実際の収入額です。","General-account bond proceeds. Each supplement shows the amount budgeted after enactment. The outturn shows the revenue actually recorded.");
       const settlement = row.deficitBondChange == null ? "" : t(`最終補正後の予算から決算までに、特例公債金が${money(-row.deficitBondChange)}兆円減りました。建設公債金は億円単位で予算どおりでした。`,
         `Deficit-financing bond proceeds came in ¥${money(-row.deficitBondChange)} trillion below the final budget. Construction bond proceeds matched the budget to the nearest ¥100 million.`);
-      const finalBudget = row.rounds.at(-1).after;
-      const historical = row.deficitBondChange == null;
+      const historical = Boolean(row.settlementDetail);
       const reason = historical ? "" : row.year === 2025
         ? `<p>${t("財務省は、税収・税外収入と使わずに済む歳出の見込みを踏まえ、翌年度6月までに予定していた特例公債3兆円の発行を取りやめたと説明しています。","The Ministry of Finance says that expected tax and non-tax receipts and unspent appropriations allowed it to cancel ¥3 trillion of deficit-financing bonds scheduled for issuance by the following June.")} <a href="https://www.mof.go.jp/public_relations/finance/202607/202607d.html">${t("財務省の説明","Ministry’s account of the decision")}</a></p>`
         : `<p>${t("政府は、出納整理期間に税収や歳出不用の見込みを踏まえて特例公債の発行額を調整すると国会で説明しています。この年度の減額に個々の要因がどれだけ影響したかは未確認です。","The government has explained to the Diet that it adjusts deficit-financing bond issuance during the closing period as estimates of tax receipts and unspent appropriations become clearer. The contribution of each factor to this year’s reduction has not been established.")} <a href="https://kokkai.ndl.go.jp/simple/detail?minId=121114370X00220230309&spkNum=47">${t("制度の説明（参議院）","Government testimony on the process")}</a></p>`;
       panel.innerHTML = `<h2>${t(`${fy(row.year)}の公債金を当初予算から決算までたどる`,`Borrowing from initial budget to outturn in FY${row.year}`)}</h2>
         <p>${scope}</p>${table(unit,[t("段階","Stage"), labels.bonds, t("直前の段階との差","Change from previous stage")],stages,"policy-stages")}
-        <h3>${historical ? t("各回の補正予算書","Sources for each supplement") : t("補正の財源をどう決めたか","How the government financed each supplement")}</h3><ol class="policy-notes">${notes}</ol>
-        <h3>${t("決算で確認できること","What the final accounts show")}</h3><p>${historical ? t(`最終補正後の公債金は${money(finalBudget)}兆円、決算は${money(row.actual)}兆円でした。億円単位に丸めた差額は${signed(row.actual - finalBudget, precise.format)}億円です。`,`The final budget provided ¥${money(finalBudget)} trillion in bond proceeds. Actual receipts were ¥${money(row.actual)} trillion. The difference, rounded to the nearest ¥100 million, was ${signed(row.actual - finalBudget, precise.format)} in those units.`) : settlement}</p>${reason}
+        <h3>${t("補正の財源をどう決めたか","How the government financed each supplement")}</h3><ol class="policy-notes">${notes}</ol>
+        <h3>${t("決算で確認できること","What the final accounts show")}</h3>${historical ? settlementBreakdown(row) : `<p>${settlement}</p>`}${reason}
         <p class="policy-refs"><a href="${esc(row.settlementUrl)}">${t("歳入歳出決算","Final accounts")} (PDF)</a>${row.settlementDataUrl ? `<a href="${esc(row.settlementDataUrl)}">${t("歳入決算明細","Detailed final revenue accounts")} (CSV / ZIP)</a>` : ""}</p>
         <details><summary>${t("30年度の当初・最終補正後・決算を見比べる","Compare initial budgets, final budgets and outturns for all 30 years")}</summary>
         ${table(unit,[t("年度","Fiscal year"),t("当初予算","Initial budget"),t("最終補正後","Final budget"),t("決算","Outturn")],years.map(y => [fy(y.year),money(y.initial),money(y.rounds.at(-1).after),money(y.actual)]))}
         <p>${t("億円単位で比べると、公債金の決算額は最終補正後の予算額を24年度で下回り、6年度で同額でした。","At the nearest ¥100 million, actual bond proceeds were below the final budget in 24 years and matched it in six.")}</p>
-        <a href="${english ? "../" : ""}bond-policy.json" download>${t("補正ごとの金額と出典をダウンロード（JSON）","Download figures and sources for every supplement (JSON)")}</a></details>`;
+        <a href="${english ? "../" : ""}bond-policy.json?v=funding1" download="bond-policy.json">${t("補正ごとの金額と出典をダウンロード（JSON）","Download figures and sources for every supplement (JSON)")}</a></details>`;
     }).catch(() => {
       if (!panel.isConnected) return;
       panel.innerHTML = `<p role="alert">${t("補正予算を読み込めませんでした。","The supplementary budgets could not be loaded.")} <button type="button">${t("再読み込み","Try again")}</button></p>`;
